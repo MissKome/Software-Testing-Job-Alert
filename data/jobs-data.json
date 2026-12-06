@@ -1,81 +1,4 @@
 {
-  "c8e9edd2ee6b518882485964042db40ea901e41f": {
-    "title": "Senior Data Engineer",
-    "company": "LiveScore Group",
-    "locationRaw": "London, England, United Kingdom",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/livescore-group/senior-data-engineer-london-423630",
-    "categories": [
-      "Hybrid",
-      "UK",
-      "Senior",
-      "Data / Analytics",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-21T21:46:02.000Z"
-  },
-  "6b925b95eb86a107386fc1db401e3dafc8ff589a": {
-    "title": "Staff Engineer - Telematics",
-    "company": "Samsara",
-    "locationRaw": "United Kingdom",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-engineer-telematics-united-kingdom-235173",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Senior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-21T21:46:02.000Z"
-  },
-  "5b562e8af4e2f3beb10188085aff191ca18e5cc5": {
-    "title": "Staff Engineer - Telematics",
-    "company": "Samsara",
-    "locationRaw": "London, England, United Kingdom",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-engineer-telematics-london-498239",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Senior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-21T21:46:02.000Z"
-  },
-  "7201a84ccfaa456dbe8603fe1d1c74b48c1e37de": {
-    "title": "Senior AI Engineer - Freelance",
-    "company": "Mirakl - Labs",
-    "locationRaw": "Bordeaux, France",
-    "url": "https://www.arbeitnow.fr/jobs/companies/mirakl-labs/senior-ai-engineer-freelance-bordeaux-296181",
-    "categories": [
-      "Onsite",
-      "UK",
-      "USA",
-      "Europe",
-      "Senior",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-21T22:45:30.000Z"
-  },
-  "23c9b627a45241bd87053f2073191101b4109500": {
-    "title": "Senior AI Engineer - Freelance",
-    "company": "Mirakl - Labs",
-    "locationRaw": "Paris, France",
-    "url": "https://www.arbeitnow.fr/jobs/companies/mirakl-labs/senior-ai-engineer-freelance-paris-82276",
-    "categories": [
-      "Onsite",
-      "UK",
-      "USA",
-      "Europe",
-      "Senior",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-21T22:45:30.000Z"
-  },
   "a8fbca7b59acc29882f1ecd02dadc002822910dd": {
     "title": "Senior Rust Developer",
     "company": "workato",
@@ -114,332 +37,6 @@
     ],
     "source": "arbeitnow",
     "postedAt": "2026-10-22T02:55:15.000Z"
-  },
-  "20ccfb987b6b183cb949856371972b6678c9ab23": {
-    "title": "Technical Business Development Intern (Emerging Verticals) (f/m/d)",
-    "company": "Quantumdiamonds",
-    "locationRaw": "Munich HQ",
-    "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/technical-business-development-intern-emerging-verticals-munich-5336",
-    "categories": [
-      "Onsite",
-      "Internship",
-      "Senior",
-      "QA / Testing",
-      "Data / Analytics"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:40:18.000Z"
-  },
-  "bdf33096c9c0e1bd7b2576152cd5d036c768c183": {
-    "title": "Electromagnetic Simulation Intern (f/m/d)",
-    "company": "Quantumdiamonds",
-    "locationRaw": "Munich HQ",
-    "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/electromagnetic-simulation-intern-munich-108911",
-    "categories": [
-      "Onsite",
-      "Internship",
-      "QA / Testing",
-      "Data / Analytics"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:40:18.000Z"
-  },
-  "192476b17bffe331d65254a94f28b9a2c0697bd0": {
-    "title": "Data Science Intern (f/m/d)",
-    "company": "Quantumdiamonds",
-    "locationRaw": "Munich HQ",
-    "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/data-science-intern-munich-336382",
-    "categories": [
-      "Onsite",
-      "Internship",
-      "QA / Testing",
-      "Data / Analytics"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:40:18.000Z"
-  },
-  "91529e361eeafc1924f8a8781691ba243e6e1a4d": {
-    "title": "Graduate Developer - Test-Management - Core Data Services (SAP BTP) (f/d/m)",
-    "company": "Fioneer",
-    "locationRaw": "Potsdam, Germany",
-    "url": "https://www.arbeitnow.com/jobs/companies/fioneer/graduate-developer-test-management-core-data-services-sap-btp-potsdam-131346",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Junior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:20:16.000Z"
-  },
-  "1c565edd1f416821691f7cf7a2eaa827e481c361": {
-    "title": "Graduate Developer - Test-Management - Core Data Services (SAP BTP) (f/d/m)",
-    "company": "Fioneer",
-    "locationRaw": "Berlin, Germany",
-    "url": "https://www.arbeitnow.com/jobs/companies/fioneer/graduate-developer-test-management-core-data-services-sap-btp-berlin-71249",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Junior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:20:16.000Z"
-  },
-  "b720b688b841451b8707be581af369b9a1e4ae55": {
-    "title": "Graduate Developer - Test-Management - Core Data Services (SAP BTP) (f/d/m)",
-    "company": "Fioneer",
-    "locationRaw": "Munich, Germany",
-    "url": "https://www.arbeitnow.com/jobs/companies/fioneer/graduate-developer-test-management-core-data-services-sap-btp-munich-17516",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Junior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:20:16.000Z"
-  },
-  "afcdea946822ebe0053949678f56c6ca97f38555": {
-    "title": "Graduate Developer - Test-Management - Core Data Services (SAP BTP) (f/d/m)",
-    "company": "Fioneer",
-    "locationRaw": "Walldorf, Germany",
-    "url": "https://www.arbeitnow.com/jobs/companies/fioneer/graduate-developer-test-management-core-data-services-sap-btp-walldorf-466976",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Junior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:20:16.000Z"
-  },
-  "a8eeefb4a9f25ebe823725dbcd448791041c8320": {
-    "title": "Graduate Developer - Core Data Services (SAP BTP) (f/d/m)",
-    "company": "Fioneer",
-    "locationRaw": "Potsdam, Germany",
-    "url": "https://www.arbeitnow.com/jobs/companies/fioneer/graduate-developer-core-data-services-sap-btp-potsdam-336879",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Junior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:20:16.000Z"
-  },
-  "069b01559cc4e2436f6b6216b8a429c8d83e181c": {
-    "title": "Graduate Developer - Core Data Services (SAP BTP) (f/d/m)",
-    "company": "Fioneer",
-    "locationRaw": "Berlin, Germany",
-    "url": "https://www.arbeitnow.com/jobs/companies/fioneer/graduate-developer-core-data-services-sap-btp-berlin-302474",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Junior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:20:16.000Z"
-  },
-  "dd26c97b896602f3ab034d1933ac0ffd1d9db1d5": {
-    "title": "Graduate Developer - Core Data Services (SAP BTP) (f/d/m)",
-    "company": "Fioneer",
-    "locationRaw": "Munich, Germany",
-    "url": "https://www.arbeitnow.com/jobs/companies/fioneer/graduate-developer-core-data-services-sap-btp-munich-19323",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Junior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:20:16.000Z"
-  },
-  "203dca761d687ea34a269bc6aee0e96ca1d2d2d7": {
-    "title": "Graduate Developer - Core Data Services (SAP BTP) (f/d/m)",
-    "company": "Fioneer",
-    "locationRaw": "Walldorf, Germany",
-    "url": "https://www.arbeitnow.com/jobs/companies/fioneer/graduate-developer-core-data-services-sap-btp-walldorf-341601",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Junior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:20:16.000Z"
-  },
-  "61c5e026a87923e9ee1fb511a73c431e83d06d7e": {
-    "title": "(Senior) Quality Assurance Engineer (f/m/d)",
-    "company": "Zeal Network",
-    "locationRaw": "Hamburg",
-    "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-quality-assurance-engineer-hamburg-378874",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Senior",
-      "QA / Testing",
-      "Backend",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-21T23:40:16.000Z"
-  },
-  "8af808d2632ddd1f3878072280aacc22f2158573": {
-    "title": "Forward Deployed Engineer (FDE): United Kingdom",
-    "company": "Forgd Ai",
-    "locationRaw": "Remote - UK",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/forgd-ai/remote-forward-deployed-engineer-fde-united-kingdom-493821",
-    "categories": [
-      "Remote",
-      "UK",
-      "Senior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:40:19.000Z"
-  },
-  "1be0504ee25f110220e42c29eb6f81bc7ae6b6ec": {
-    "title": "Email Marketing Executive",
-    "company": "1St%20Formations",
-    "locationRaw": "Covent Garden - Hybrid",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/1st20formations/email-marketing-executive-london-439943",
-    "categories": [
-      "Hybrid",
-      "UK",
-      "Senior",
-      "QA / Testing"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:40:19.000Z"
-  },
-  "d613bf8c8c53c53419254e88f816563a9ced305c": {
-    "title": "Founding Growth Associate",
-    "company": "Odin",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/odin/founding-growth-associate-london-135974",
-    "categories": [
-      "Remote",
-      "UK",
-      "Junior",
-      "Senior",
-      "Full-stack"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:40:18.000Z"
-  },
-  "8b5fe31947794b13fc1e2781749ce83e6546fc34": {
-    "title": "Forward Deployed Engineer (UK)",
-    "company": "Fonio",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/fonio/forward-deployed-engineer-uk-london-361158",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Europe",
-      "Mid-level",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T02:40:17.000Z"
-  },
-  "d01aa203f69440fa834c5b4393507719e6bb925f": {
-    "title": "Staff Product Manager, Generative AI Platform",
-    "company": "Deliveroo",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/staff-product-manager-generative-ai-platform-london-60805",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Europe",
-      "Senior",
-      "Product / Design"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-21T23:55:37.000Z"
-  },
-  "1b90576cf6c7810f06ff4e542e54910aecb11195": {
-    "title": "Senior Electrical Engineer",
-    "company": "Andurilindustries",
-    "locationRaw": "Sydney, Australia",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/senior-electrical-engineer-sydney-australia-59514",
-    "categories": [
-      "Onsite",
-      "Junior",
-      "Senior",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-21T23:55:33.000Z"
-  },
-  "fc6943785a0ea53dac3997086a4c78f84f239d86": {
-    "title": "Senior Software Engineer (Full-Stack)",
-    "company": "Ripple",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/ripple/senior-software-engineer-full-stack-london-443550",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Senior",
-      "Frontend",
-      "Full-stack",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-21T23:55:30.000Z"
-  },
-  "95c56b19a1288443485926a67fbcbadf80257585": {
-    "title": "CRM & Revenue Operations Analyst",
-    "company": "Emagine",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/emagine/crm-revenue-operations-analyst-london-485429",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Mid-level",
-      "QA / Testing"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-21T23:40:17.000Z"
-  },
-  "9323dbd000da027cda62635e302f7e54473f9e23": {
-    "title": "IT Support Specialist (f/m/d)",
-    "company": "Zeal Network",
-    "locationRaw": "Norwich, United Kingdom",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/zeal-network/it-support-specialist-norwich-476721",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Europe",
-      "Senior",
-      "IT / Security"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-21T23:40:16.000Z"
-  },
-  "b30ead677b91213c3f4b44380cedc63a69fdcffc": {
-    "title": "Director, Sales (Nordics & Eastern Europe)",
-    "company": "Ping Identity",
-    "locationRaw": "Amsterdam, North Holland, Netherlands",
-    "url": "https://www.arbeitnow.nl/jobs/companies/ping-identity/director-sales-nordics-eastern-europe-amsterdam-410641",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Mid-level",
-      "IT / Security"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-10-22T00:45:26.000Z"
   },
   "c3cdd163f94dff7f2eee93f0f4281b1db62b5fa2": {
     "title": "Paid Search Consultant",
@@ -133916,5 +133513,409 @@
     ],
     "source": "weworkremotely",
     "postedAt": "2026-11-14T17:00:42.000Z"
+  },
+  "9211f62865b2d0259614bede87002c425638806f": {
+    "title": "Strategic Account Executive, Financial Services - US West",
+    "company": "GitLab",
+    "locationRaw": "US Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-financial-services-us-west-gitlab-1138590",
+    "categories": [
+      "Onsite",
+      "Mid-level",
+      "Engineering"
+    ],
+    "source": "remoteok",
+    "postedAt": "2026-12-05T02:40:08.000Z"
+  },
+  "12b060d8fbac26793096ebc44088cea90015bbaa": {
+    "title": "Data Analyst - Logistics",
+    "company": "All Your BI",
+    "locationRaw": "Berlin",
+    "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-analyst-logistics-berlin-150656",
+    "categories": [
+      "Remote",
+      "Europe",
+      "Mid-level",
+      "Data / Analytics"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-05T22:20:05.000Z"
+  },
+  "1296f7112c4f2122b7b40d06578ac76be04a12f3": {
+    "title": "Forward Deployed Engineering Manager",
+    "company": "Auterion",
+    "locationRaw": "Munich",
+    "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineering-manager-munich-59594",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-05T21:55:26.000Z"
+  },
+  "7c53c16e8a9020a8e175f141ed7ba721bdc58aaa": {
+    "title": "Senior Fullstack Engineer",
+    "company": "Oagaviationworldwide",
+    "locationRaw": "",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/oagaviationworldwide/senior-fullstack-engineer-368140",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:55:23.000Z"
+  },
+  "9d57155e457620e9a729fcc7b1fef0ebd3bdaae8": {
+    "title": "Strategic Account Executive",
+    "company": "Grow Your Career With Us - Pindrop",
+    "locationRaw": "",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/grow-your-career-with-us-pindrop/strategic-account-executive-715",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Europe",
+      "Mid-level",
+      "IT / Security"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:55:23.000Z"
+  },
+  "a83182a3d42dc417f6b024278c8918c8b480ff83": {
+    "title": "Director of Machine Learning (Viator)",
+    "company": "tripadvisor",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tripadvisor/director-of-machine-learning-viator-london-466383",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Mid-level",
+      "Data / Analytics"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:55:22.000Z"
+  },
+  "d6a09034ad40ae55739edb5a1edb4195520eb42e": {
+    "title": "Software Engineer II – AI Infrastructure - Intelligence & Personalisation",
+    "company": "Payward",
+    "locationRaw": "United Kingdom",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/software-engineer-ii-ai-infrastructure-intelligence-personalisation-london-123055",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Mid-level",
+      "Data / Analytics",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:40:15.000Z"
+  },
+  "2f4a94c5132cee66bb594a4938088031aba63f86": {
+    "title": "Senior Software Engineer – AI Infrastructure",
+    "company": "Payward",
+    "locationRaw": "United Kingdom",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/senior-software-engineer-ai-infrastructure-london-276219",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:40:15.000Z"
+  },
+  "ce9de61942a664dba5b0bc3a2e40af45ea767a94": {
+    "title": "Staff Software Engineer – AI Infrastructure",
+    "company": "Payward",
+    "locationRaw": "United Kingdom",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/staff-software-engineer-ai-infrastructure-london-264373",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:40:15.000Z"
+  },
+  "503fee7bc4df244924ee4e771ef5d8aeacd281d9": {
+    "title": "Software Engineer II – AI Infrastructure",
+    "company": "Payward",
+    "locationRaw": "United Kingdom",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/software-engineer-ii-ai-infrastructure-london-230864",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Mid-level",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:40:15.000Z"
+  },
+  "fb3a797be50aa2a91511451f0e9962dcfe6e1bd9": {
+    "title": "Staff Software Engineer – AI Infrastructure - Intelligence & Personalisation",
+    "company": "Payward",
+    "locationRaw": "United Kingdom",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/staff-software-engineer-ai-infrastructure-intelligence-personalisation-london-162404",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Senior",
+      "Data / Analytics",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:40:15.000Z"
+  },
+  "5a9a4228a8b31d9f319a852e49ab9f9390071073": {
+    "title": "Senior Product Designer - L5",
+    "company": "Street Group",
+    "locationRaw": "Manchester",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/senior-product-designer-l5-manchester-202507",
+    "categories": [
+      "Remote",
+      "Hybrid",
+      "UK",
+      "Senior",
+      "QA / Testing",
+      "Product / Design"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:40:14.000Z"
+  },
+  "41493b1a2ce9e5e6b4af0620f0dc04641587ee27": {
+    "title": "Software Engineer, Agentic Systems",
+    "company": "True Talent Solutions Partners",
+    "locationRaw": "United Kingdom",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/software-engineer-agentic-systems-united-kingdom-158652",
+    "categories": [
+      "Hybrid",
+      "UK",
+      "Mid-level",
+      "QA / Testing",
+      "Backend",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:40:13.000Z"
+  },
+  "57e6badb39e78295b1f27884e89a5ec7248b4eeb": {
+    "title": "Data Scientist",
+    "company": "Faculty",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/data-scientist-london-21820",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Senior",
+      "Data / Analytics"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:40:13.000Z"
+  },
+  "e2e8668bc3e322796ffc72131b9b4f224ffc47a2": {
+    "title": "Performance Creative Strategist",
+    "company": "Quantum",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/performance-creative-strategist-london-114411",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Mid-level",
+      "QA / Testing",
+      "Full-stack"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-05T21:40:14.000Z"
+  },
+  "0cf9b56a884e8ad9f447adf1ed3d00a02b24e209": {
+    "title": "Head of Revenue Operations",
+    "company": "Fundingcircle",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fundingcircle/head-of-revenue-operations-london-126192",
+    "categories": [
+      "Hybrid",
+      "UK",
+      "Senior",
+      "QA / Testing",
+      "Product / Design"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-05T21:40:12.000Z"
+  },
+  "823a997c5805cc1ed7a18e5d648af2a6166c39df": {
+    "title": "Senior SI/PI Engineer",
+    "company": "Arago",
+    "locationRaw": "Paris Office",
+    "url": "https://www.arbeitnow.fr/jobs/companies/arago/senior-si-pi-engineer-paris-332226",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:40:15.000Z"
+  },
+  "1256b7e3a0a838b52b0b5f17f16a2726dc018836": {
+    "title": "Electronics Engineer",
+    "company": "Arago",
+    "locationRaw": "Paris Office",
+    "url": "https://www.arbeitnow.fr/jobs/companies/arago/electronics-engineer-paris-312639",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Mid-level",
+      "Data / Analytics",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:40:15.000Z"
+  },
+  "14dbede242c15413312b7743bfea66a4c3c6cb92": {
+    "title": "Staff Mechanical Engineer",
+    "company": "Ledger",
+    "locationRaw": "Paris, France",
+    "url": "https://www.arbeitnow.fr/jobs/companies/ledger/staff-mechanical-engineer-paris-281865",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Europe",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:40:15.000Z"
+  },
+  "d99d070095b74765c4c22a5e6adac12accc03226": {
+    "title": "Senior Product Designer, AI Agents & Assistants",
+    "company": "Dashlane",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/dashlane/senior-product-designer-ai-agents-assistants-paris-485301",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Senior",
+      "Product / Design"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-05T21:55:31.000Z"
+  },
+  "289ca21462e3ea0344f7b39f9f092ec3202a45af": {
+    "title": "Senior Product Designer",
+    "company": "Dashlane",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/dashlane/senior-product-designer-paris-267398",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Senior",
+      "Product / Design"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-05T21:55:31.000Z"
+  },
+  "cdbe784d4717a0aebf73e114d19f983efb382789": {
+    "title": "Senior Customer Success Manager",
+    "company": "Catonetworks",
+    "locationRaw": "Paris, Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/catonetworks/senior-customer-success-manager-paris-paris-112835",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "IT / Security"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-05T21:55:25.000Z"
+  },
+  "f3b8bafcd62b152375dbe2cd1fbb262371ddf290": {
+    "title": "VP Infrastructure",
+    "company": "Arkane Cloud",
+    "locationRaw": "Lyon",
+    "url": "https://www.arbeitnow.fr/jobs/companies/arkane-cloud/vp-infrastructure-lyon-179486",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "DevOps"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-05T21:40:15.000Z"
+  },
+  "f93aae86b939e7cffa106fc9925a5e59b935f5f9": {
+    "title": "AI Applied Engineer",
+    "company": "Artefactjobs",
+    "locationRaw": "Lausanne, Vaud",
+    "url": "https://www.arbeitnow.ch/jobs/companies/artefactjobs/ai-applied-engineer-lausanne-vaud-459681",
+    "categories": [
+      "Onsite",
+      "Junior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-06T00:55:25.000Z"
+  },
+  "7b171ceee39a4f7752b60632fbea0dd311fa38bc": {
+    "title": "Software Engineer, Treasury",
+    "company": "Lithic",
+    "locationRaw": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
+    "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-software-engineer-treasury-21336",
+    "categories": [
+      "Remote",
+      "USA",
+      "Canada",
+      "Europe",
+      "Senior",
+      "Backend",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-05T21:55:32.000Z"
+  },
+  "52099eaa608cc4df01221846271b85e08d85ed03": {
+    "title": "Senior Software Engineer, Product Platform",
+    "company": "Lithic",
+    "locationRaw": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
+    "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-product-platform-334160",
+    "categories": [
+      "Remote",
+      "USA",
+      "Canada",
+      "Europe",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-05T21:55:32.000Z"
+  },
+  "64d4650c3f59a84efb969cf187b228f1104572fa": {
+    "title": "Automation Engineer",
+    "company": "Schubergphilis",
+    "locationRaw": "Schiphol-Rijk",
+    "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/automation-engineer-schiphol-rijk-90397",
+    "categories": [
+      "Onsite",
+      "Mid-level",
+      "QA / Testing",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2026-12-05T21:55:27.000Z"
+  },
+  "1cf9533f3bc5904f03e49dcff1447b154a826e2f": {
+    "title": "Code Reviewer - Golang",
+    "company": "Careerflow.ai",
+    "locationRaw": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "categories": [
+      "Remote",
+      "USA",
+      "Senior",
+      "QA / Testing",
+      "Engineering"
+    ],
+    "source": "weworkremotely",
+    "postedAt": "2026-11-17T18:01:42.000Z"
   }
 }
