@@ -1,1129 +1,4 @@
 {
-  "ba7a1a38f630a0521fd3680564d447e66c1582e0": {
-    "postedAt": "2026-09-19T15:57:13.599Z",
-    "title": "Senior .NET Full-stack Developer",
-    "company": "Lemon.io"
-  },
-  "d3af68f7497a1d5d5956dfa77f15a9b4c156a21b": {
-    "postedAt": "2026-09-19T15:57:13.600Z",
-    "title": "Senior Shopify Developer",
-    "company": "Sanctuary Computer"
-  },
-  "5ad7774e4095ba5c1d591c45d219fdd8819ce0a5": {
-    "postedAt": "2026-09-19T15:57:13.600Z",
-    "title": "Vorarbeiter*in / Teamleiter*in Gebäudereinigung (m/w/d)",
-    "company": "Vebego Facility Services Germany"
-  },
-  "8370bb105ed1592f84d760a9f8348269c235a901": {
-    "postedAt": "2026-09-19T15:57:13.600Z",
-    "title": "Trainee (m/w/d) im Finanzvertrieb – Karriere mit Struktur, Verantwortung und Perspektive (German Speaking)",
-    "company": "Kevin Kehr"
-  },
-  "2061862487f7286ac7e489f41e54bff38c8a1f4e": {
-    "postedAt": "2026-09-19T15:57:13.600Z",
-    "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
-    "company": "Kevin Kehr"
-  },
-  "3cfe519d9b2137fcbe155b363748c4cbf487b1f5": {
-    "postedAt": "2026-09-19T15:57:13.601Z",
-    "title": "Werkstudent (m/w/d) Bauingenieurwesen",
-    "company": "CTS Composite Technologie Systeme GmbH"
-  },
-  "cb8ffc897d6f86902cac9fea3cd56b09fe6c988d": {
-    "postedAt": "2026-09-19T15:57:13.601Z",
-    "title": "Werkstudent im Asset Management Energy (m/w/d)",
-    "company": "CURRENTA GRUPPE"
-  },
-  "de44fd87e77fe0ae176370eff859ca7f51885249": {
-    "postedAt": "2026-09-19T15:57:13.601Z",
-    "title": "AI Strategy & Automation Lead (m/w/d)",
-    "company": "benuta GmbH"
-  },
-  "d1d8b03b82b3ea00fae97076b0814bda2054e169": {
-    "postedAt": "2026-09-19T15:57:13.601Z",
-    "title": "AI Videographer / Filmmaker (m/w/d)",
-    "company": "benuta GmbH"
-  },
-  "4061fa251539a0eb116c8c91fc260a0dd25ba09b": {
-    "postedAt": "2026-09-19T15:57:13.601Z",
-    "title": "Servicemitarbeiter:in (m/w/d) in Teilzeit und Werkstudent:in",
-    "company": "The Bellezza Group"
-  },
-  "becbcb38795a2515854138f8672401bd38f40d72": {
-    "postedAt": "2026-09-19T15:57:13.601Z",
-    "title": "DATEV-Experte/DATEV-Expertin, Fachassistenz Digitalisierung FAIT (w/m/d)",
-    "company": "VRT Partnerschaft mbB Wirtschaftsprüfer Steuerberater Rechtsanwälte"
-  },
-  "1abb66ee846aaf55db9320f5106a7d9a3b5a676b": {
-    "postedAt": "2026-09-19T15:57:13.601Z",
-    "title": "PUMA Retail Sales Associate (m/w/d)",
-    "company": "Designer Outlet Soltau"
-  },
-  "624de77ca7f6471b5f944e5a04ee848e67303bb1": {
-    "postedAt": "2026-09-19T15:57:13.602Z",
-    "title": "Carl Gross Retail GmbH",
-    "company": "Designer Outlet Soltau"
-  },
-  "27722822e5f91f765eb3cacfb29c36426011a60f": {
-    "postedAt": "2026-09-19T15:57:13.602Z",
-    "title": "Verkaufstalent Düsseldorf Airport flex (m/w/d)",
-    "company": "My Jewellery"
-  },
-  "395e0e83f2245e9b4e1a5b2d1567715594ee19ed": {
-    "postedAt": "2026-09-19T15:57:13.602Z",
-    "title": "Polier (m/w/d) - Schlüsselfertigbau - faire Bezahlung, top Ausstattung 60k-80k",
-    "company": "4Chain Consulting"
-  },
-  "983833f10893d8e90e9ee0a1dcbf5d3e25d63ddb": {
-    "postedAt": "2026-09-19T15:57:13.602Z",
-    "title": "Polier (m/w/d) - Schlüsselfertigbau - faire Bezahlung, top Ausstattung 60k-80k",
-    "company": "4Chain Consulting"
-  },
-  "2955e96cb88d2482301f56756c2f74441126b1a7": {
-    "postedAt": "2026-09-19T15:57:13.602Z",
-    "title": "Polier (m/w/d) - Schlüsselfertigbau - faire Bezahlung, top Ausstattung 60k-80k",
-    "company": "4Chain Consulting"
-  },
-  "a1c3984fd53eabf960019d28a11512bc18cfb7ba": {
-    "postedAt": "2026-09-19T15:57:13.602Z",
-    "title": "Polier (m/w/d) - Hochbau/SF - faire Bezahlung, top Ausstattung 60k-80k",
-    "company": "4Chain Consulting"
-  },
-  "89676856807fe8df4be92e6d4b016c9d1030e612": {
-    "postedAt": "2026-09-19T15:57:13.602Z",
-    "title": "Polier (m/w/d) - Hochbau/SF - faire Bezahlung, top Ausstattung 60k-80k",
-    "company": "4Chain Consulting"
-  },
-  "7db12d6aff729ec4550e4962d98734905a4c6e5e": {
-    "postedAt": "2026-09-19T15:57:13.602Z",
-    "title": "Polier (m/w/d) - Hochbau/SF - faire Bezahlung, top Ausstattung 60k-80k",
-    "company": "4Chain Consulting"
-  },
-  "a342a6aa506053ae2001e5ac1b316681d099d80e": {
-    "postedAt": "2026-09-19T15:57:13.602Z",
-    "title": "Polier (m/w/d) - Hochbau/SF - faire Bezahlung, top Ausstattung 60k-80k",
-    "company": "4Chain Consulting"
-  },
-  "ec80010071bead4a28acbf581f7bf153744363a1": {
-    "postedAt": "2026-09-19T15:57:13.602Z",
-    "title": "Polier (m/w/d) - Hochbau/SF - faire Bezahlung, top Ausstattung 55k-75k",
-    "company": "4Chain Consulting"
-  },
-  "5bf32f16220453938830591024730e08e3095144": {
-    "postedAt": "2026-09-19T15:57:13.603Z",
-    "title": "Polier (m/w/d) - Hochbau/SF - faire Bezahlung, top Ausstattung 55k-75k",
-    "company": "4Chain Consulting"
-  },
-  "5fc77cc4253187e3ca32f511ad1ba3afd519d308": {
-    "postedAt": "2026-09-19T15:57:13.603Z",
-    "title": "Polier (m/w/d) - Hochbau/SF - faire Bezahlung, top Ausstattung 55k-75k",
-    "company": "4Chain Consulting"
-  },
-  "a71bee909fea6408fc7ad72588e6b976b1589db6": {
-    "postedAt": "2026-09-19T15:57:13.603Z",
-    "title": "Senior Berater*in und Programm-Manager*in Kooperationen & Collective Impact (m/w/d)",
-    "company": "Phineo"
-  },
-  "4ad1f722c20ec75bb946521062a44d9a8b920403": {
-    "postedAt": "2026-09-19T15:57:13.603Z",
-    "title": "Working Student – Content and Data Management (all genders)",
-    "company": "Ctrl Qs"
-  },
-  "bf4aaacd291a4f6b9f4ab89a489d3596cdb67e19": {
-    "postedAt": "2026-09-19T15:57:13.603Z",
-    "title": "Steuerfachangestellter oder Fachinformatiker (m/w/d) Schwerpunkt Kanzleiorganisation & DATEV",
-    "company": "Ba Tax Gmbh"
-  },
-  "0e0c31e67ff03a1508f6ff8a48c441b950de3374": {
-    "postedAt": "2026-09-19T15:57:13.603Z",
-    "title": "Senior SAP Consultant (m/w/d) - Real Estate Management (RE, RE-FX)",
-    "company": "Promos Consult Gmbh"
-  },
-  "57a696c2ac07baad821410b277a805c0bc6618b8": {
-    "postedAt": "2026-09-19T15:57:13.603Z",
-    "title": "Senior Project Management Officer (m/w/d)",
-    "company": "Promos Consult Gmbh"
-  },
-  "a9efdca4367142ce56426a5a96b50f03b244cf2c": {
-    "postedAt": "2026-09-19T15:57:13.604Z",
-    "title": "Werkstudent:in Business Operations (m/w/d)",
-    "company": "Acture Germany"
-  },
-  "35a4a4534aa19e5818077ecc3c538e12f5723a74": {
-    "postedAt": "2026-09-19T15:57:13.604Z",
-    "title": "Praktikum Gesundheitsförderung und Sporttraining",
-    "company": "Acture Germany"
-  },
-  "27c70f8850b677b5519f4140a65e3faddc8a1af9": {
-    "postedAt": "2026-09-19T15:57:13.604Z",
-    "title": "Managing Director (m/w/d)",
-    "company": "Acture Germany"
-  },
-  "209a836cfadbf6235b896d380759358051332748": {
-    "postedAt": "2026-09-19T15:57:13.604Z",
-    "title": "AI Consultant (all genders) - Hybrid, Berlin/Frankfurt",
-    "company": "Dida"
-  },
-  "d0dd5695d7e3ada4d9de76d8a0e540f668bbc759": {
-    "postedAt": "2026-09-19T15:57:13.604Z",
-    "title": "Werkstudent*in Review Management & Feedbackanalyse (m/w/d)",
-    "company": "Aok Connect"
-  },
-  "ce24b6b0597f3e6c22c4c46431e97bf04f3a06ba": {
-    "postedAt": "2026-09-19T15:57:13.604Z",
-    "title": "Logistics Manager - Retail & D2C (m/f/d)",
-    "company": "Holy"
-  },
-  "d9199066e1d33f3075b00eb488447bfa7bddeadb": {
-    "postedAt": "2026-09-19T15:57:13.605Z",
-    "title": "Procurement Manager",
-    "company": "Andercore"
-  },
-  "55157b943a6f3d948a60bb240aee6be3be44cd1a": {
-    "postedAt": "2026-09-19T15:57:13.605Z",
-    "title": "Senior Finance Manager (f/m/x)",
-    "company": "Lemon Markets"
-  },
-  "1d42425b4a7c80dd4a872dd067039d2b69a850b7": {
-    "postedAt": "2026-09-19T15:57:13.605Z",
-    "title": "Cryogenics Engineer (f/m/d)",
-    "company": "Focused"
-  },
-  "7a20c4c774b56432361e4e43746a1ec7527f73ad": {
-    "postedAt": "2026-09-19T15:57:13.605Z",
-    "title": "Praktikum Fundraising und Campaigning",
-    "company": "GermanZero e.V."
-  },
-  "f898bf78bc8296261c61c12cc6a445b13ef58723": {
-    "postedAt": "2026-09-19T15:57:13.605Z",
-    "title": "Senior System Engineer (m/w/d)",
-    "company": "virtual7 GmbH"
-  },
-  "afd2195c9ce108f634f0362ac65a74bc1c62f4a7": {
-    "postedAt": "2026-09-19T15:57:13.605Z",
-    "title": "Logistiker im Bereich Maintenance / Service (w/m/d)",
-    "company": "encontec GmbH"
-  },
-  "b52ecee03fe80272a7fd05df8f1e2d8cc35dd9fe": {
-    "postedAt": "2026-09-19T15:57:13.605Z",
-    "title": "Qualitätsmanager (m/w/d) Supply Chain",
-    "company": "encontec GmbH"
-  },
-  "732d8cf562e638d2cb91b4e6c60c4e1b1bfef8f6": {
-    "postedAt": "2026-09-19T15:57:13.606Z",
-    "title": "Training-Manager (m/w/d) Service",
-    "company": "encontec GmbH"
-  },
-  "a21a58350e7a1e334e4882d59e49d7ead11e8743": {
-    "postedAt": "2026-09-19T15:57:13.606Z",
-    "title": "Trainee Online-Marketing-Manager/-in - Vollzeit (m/w/d)",
-    "company": "Conesso"
-  },
-  "15ef93aff4d89f913042cfeb507c80df15c10a09": {
-    "postedAt": "2026-09-19T15:57:13.606Z",
-    "title": "Trainee Online-Marketing-Manager/-in - Vollzeit (m/w/d)",
-    "company": "Conesso"
-  },
-  "f5492269a73ba83454eaf8fbe2885f8ae7df28a3": {
-    "postedAt": "2026-09-19T15:57:13.606Z",
-    "title": "Teamleiter für Haushaltshilfen (m/w/d) – Quereinsteiger willkommen!",
-    "company": "Agentur für Haushaltshilfe GmbH"
-  },
-  "b593cbe271907ccee96fe3287d679393c4e7486b": {
-    "postedAt": "2026-09-19T15:57:13.606Z",
-    "title": "Pflegefachkraft als Teamleiter für Haushaltshilfen (m/w/d) – Alternative zur Pflege",
-    "company": "Agentur für Haushaltshilfe GmbH"
-  },
-  "07cfe88d9711b19ac3633085347fa64e13cc8864": {
-    "postedAt": "2026-09-19T15:57:13.606Z",
-    "title": "Pflegefachkraft als Teamleiter für Haushaltshilfen (m/w/d) – Alternative zur Pflege",
-    "company": "Agentur für Haushaltshilfe GmbH"
-  },
-  "93af65bb5f743676595a8250cfea272a149e2cef": {
-    "postedAt": "2026-09-19T15:57:13.606Z",
-    "title": "Pflegefachkraft als Teamleiter für Haushaltshilfen (m/w/d) – Alternative zur Pflege",
-    "company": "Agentur für Haushaltshilfe GmbH"
-  },
-  "1e15af276383982a3031942299eb255aa07efa73": {
-    "postedAt": "2026-09-19T15:57:13.606Z",
-    "title": "Altenpfleger als Teamleiter für Haushaltshilfen (m/w/d) – Alternative zur Pflege",
-    "company": "Agentur für Haushaltshilfe GmbH"
-  },
-  "d596c88f7657f7b11a56e07459013fbe7b1e0e94": {
-    "postedAt": "2026-09-19T15:57:13.607Z",
-    "title": "Krankenpfleger als Teamleiter für Haushaltshilfen (m/w/d) – Alternative zur Pflege",
-    "company": "Agentur für Haushaltshilfe GmbH"
-  },
-  "3c808ab03904d000b429e9a005c704e868f4792b": {
-    "postedAt": "2026-09-19T15:57:13.607Z",
-    "title": "Erzieher als Teamleiter für Haushaltshilfen (m/w/d)",
-    "company": "Agentur für Haushaltshilfe GmbH"
-  },
-  "242cbcb386f9db912707f90e5fb32e23b3258877": {
-    "postedAt": "2026-09-19T15:57:13.607Z",
-    "title": "Pflegefachkraft als Teamleiter (m/w/d) – Gestalte dein Team & deine Arbeitszeiten",
-    "company": "Agentur für Haushaltshilfe GmbH"
-  },
-  "9eea091399d28f0106de085eddd976866bb9a503": {
-    "postedAt": "2026-09-19T15:57:13.607Z",
-    "title": "Expansion Manager, EU Airport transfers (all genders)",
-    "company": "Distribusion Technologies"
-  },
-  "b3f535459bdc5fa15f6d360669cc6208e85c0c86": {
-    "postedAt": "2026-09-19T15:57:13.607Z",
-    "title": "Senior Tech Operations Specialist (all genders)",
-    "company": "Distribusion Technologies"
-  },
-  "026693de4392c93f66f730eea813c016b3d05a8d": {
-    "postedAt": "2026-09-19T15:57:13.607Z",
-    "title": "Public Affairs Manager - digitale Bildung (gn)",
-    "company": "sofatutor GmbH"
-  },
-  "ef03b57c0ce7bfa889521f6ded0dea83da33ca71": {
-    "postedAt": "2026-09-19T15:57:13.607Z",
-    "title": "Praktikant Consulting (w/m/d) | Headquarter Hamburg und Stuttgart",
-    "company": "enomyc GmbH"
-  },
-  "c8b629908766708fdc46d2cabe81e58d614bedcd": {
-    "postedAt": "2026-09-19T15:57:13.607Z",
-    "title": "Interim CRO / Chief Restructuring Officer (m/w/d)",
-    "company": "enomyc GmbH"
-  },
-  "ed893de8220c0cc4b81dad53e6d8175e23ccc626": {
-    "postedAt": "2026-09-19T15:57:13.608Z",
-    "title": "Service Techniker:in Photovoltaik (f/m/x)",
-    "company": "Otovo"
-  },
-  "c77aae3878e1dfe077735de10601b3fe737fe747": {
-    "postedAt": "2026-09-19T15:57:13.608Z",
-    "title": "Service Techniker:in Photovoltaik (f/m/x)",
-    "company": "Otovo"
-  },
-  "77df77fd46d829ae22a83904d7f1e46cf9f99149": {
-    "postedAt": "2026-09-19T15:57:13.608Z",
-    "title": "Service Techniker:in Photovoltaik (f/m/d)",
-    "company": "Otovo"
-  },
-  "1b805446fe7f6e1cedcb5df54e5cf0feb6396979": {
-    "postedAt": "2026-09-19T15:57:13.608Z",
-    "title": "Head of Public Affairs (Germany & EU) @ AI Infrastructure Venture, Dresden",
-    "company": "atlantic.vc"
-  },
-  "a8839e7dde7f65a719c1c4289a780fe7e594be31": {
-    "postedAt": "2026-09-19T15:57:13.608Z",
-    "title": "Founder Associate (gn) @ AI Venture, Berlin",
-    "company": "atlantic.vc"
-  },
-  "84aa74865296aa1c22005a13eac260cf15365828": {
-    "postedAt": "2026-09-19T15:57:13.608Z",
-    "title": "Trainer (m/w/d) für Erwachsene und Kinder (Teilzeit/Minijob)",
-    "company": "Ultimate Gym Königsbrunn"
-  },
-  "396c8d4a89fa16a61ee06921c9644d7366abe577": {
-    "postedAt": "2026-09-19T15:57:13.608Z",
-    "title": "Kampfsporttrainer/in (Minijob)",
-    "company": "Ultimate Gym Königsbrunn"
-  },
-  "71ad9a3f56aa909d9e8f1986e6781a1d10502f81": {
-    "postedAt": "2026-09-19T15:57:13.608Z",
-    "title": "SAP Procurement & Supply Chain Transformation Consultant - Life Sciences Germany",
-    "company": "Infosys Consulting Europe"
-  },
-  "6bedbcd50b49a6d0892a754cee9d68a4b2248863": {
-    "postedAt": "2026-09-19T15:57:13.608Z",
-    "title": "Group Account Director Automotive (w/m/d)",
-    "company": "We Are Social 1"
-  },
-  "6e2a40476a4bbdcafde2426c55393ed995bbe0dc": {
-    "postedAt": "2026-09-19T15:57:13.609Z",
-    "title": "Azure Infrastructure Engineer (m/w/d) in Köln",
-    "company": "GRÜNE'S LEIHHÄUSER GmbH & Co. KG"
-  },
-  "1fd9209674c52aaa174b2ad32ea238333d5e0b21": {
-    "postedAt": "2026-09-19T15:57:13.609Z",
-    "title": "Azure Infrastructure Engineer (m/w/d) in Frankfurt",
-    "company": "GRÜNE'S LEIHHÄUSER GmbH & Co. KG"
-  },
-  "59577473f78b814c253a211f05240b3ecb626f42": {
-    "postedAt": "2026-09-19T15:57:13.609Z",
-    "title": "(Senior) Accountant (all genders)",
-    "company": "YOSHI"
-  },
-  "5e58ba7e4cba30c55a967720b490d795171f67c7": {
-    "postedAt": "2026-09-19T15:57:13.609Z",
-    "title": "Senior Business Development & Strategy Manager (m/w/d)",
-    "company": "Studyflix Gmbh"
-  },
-  "92523bb2a9c4ffa8477d32c964be8d9d690acf3a": {
-    "postedAt": "2026-09-19T15:57:13.609Z",
-    "title": "Teamleiter IT Infrastructure (m/w/d)",
-    "company": "IPG Automotive - Personio"
-  },
-  "722e454fadca89d52422ac1c4f287321f1c86e73": {
-    "postedAt": "2026-09-19T15:57:13.609Z",
-    "title": "Praktikant/Werkstudent „Forschung & Innovation – Datengetriebene Entwicklung autonomer Systeme“ (m/w/d)",
-    "company": "IPG Automotive - Personio"
-  },
-  "367e15459c7eb966f00ee4e3f189c7fd9aa961ed": {
-    "postedAt": "2026-09-19T15:57:13.609Z",
-    "title": "Praktikant/Werkstudent „Automatisiertes Infotainment Testing“ (m/w/d)",
-    "company": "IPG Automotive - Personio"
-  },
-  "533538401a3b6fdf32875559264c5a5f3e1ba112": {
-    "postedAt": "2026-09-19T15:57:13.610Z",
-    "title": "Praktikant/Werkstudent „AI based passenger simulation“ (m/w/d)",
-    "company": "IPG Automotive - Personio"
-  },
-  "82e180d3a9840bd77cd3532b4929c17536f704f4": {
-    "postedAt": "2026-09-19T15:57:13.610Z",
-    "title": "(Senior) Compliance & Legal Manager (m/w/d)",
-    "company": "IPG Automotive - Personio"
-  },
-  "3abfeca8a0634bc378d0508418ae82032ed32f68": {
-    "postedAt": "2026-09-19T15:57:13.610Z",
-    "title": "Data Protection Specialist (m/w/d)",
-    "company": "Coeo Group Gmbh"
-  },
-  "267d63fbe8e0d72853e4be7b1b30a5e730fa0d0e": {
-    "postedAt": "2026-09-19T15:57:13.610Z",
-    "title": "Channel Account Executive - Surveillance (m/w/d)",
-    "company": "Synology - Personio"
-  },
-  "1ab3cc7fc10783ec2c2f3a8d8fee1b2e9e8c9bd2": {
-    "postedAt": "2026-09-19T15:57:13.610Z",
-    "title": "Senior Digital Creative (gn) AI Focus",
-    "company": "Bikeleasing"
-  },
-  "cdfb52c5add080b3c98990758d473384e684863f": {
-    "postedAt": "2026-09-19T15:57:13.610Z",
-    "title": "(Senior) Sales Operations Manager (gn)",
-    "company": "Bikeleasing"
-  },
-  "6365588571c8040623899427cef7da8d360560b3": {
-    "postedAt": "2026-09-19T15:57:13.611Z",
-    "title": "Werkstudent:in Public Sector Consulting / Projektmanagement",
-    "company": "Imap Gmbh 1"
-  },
-  "ff324a9091db61ce1f0c73704915207f197903aa": {
-    "postedAt": "2026-09-19T15:57:13.611Z",
-    "title": "Senior Fullstack Developer (m/w/d)",
-    "company": "Techpilot"
-  },
-  "1f79e9c1db079949998ca69fa3ed61750e734f12": {
-    "postedAt": "2026-09-19T15:57:13.611Z",
-    "title": "Chemical Laboratory Assistant / Lab Technician (f/m/d) Analytics & Synthesis",
-    "company": "Career Site bei aevoloop - Personio"
-  },
-  "2863f03999d16d533d5de181f274efdd430a4fe9": {
-    "postedAt": "2026-09-19T15:57:13.611Z",
-    "title": "Senior PR Manager (m/w/d) – Remote oder Berlin",
-    "company": "Getpress Gmbh"
-  },
-  "2b0b78d2a3a2c36c2799323979f08637eea915f4": {
-    "postedAt": "2026-09-19T15:57:13.611Z",
-    "title": "Backend Engineer - Agentic AI (m/w/d)",
-    "company": "Getpress Gmbh"
-  },
-  "35164b7c6c8ec03819697e25a4920bdbd9ca26ec": {
-    "postedAt": "2026-09-19T15:57:13.611Z",
-    "title": "IT-Systemadministrator (m/w/d) – Windows Server",
-    "company": "Reservix GmbH"
-  },
-  "7a871dda02924b56c729ce9537e577d909e4ba58": {
-    "postedAt": "2026-09-19T15:57:13.611Z",
-    "title": "Working Student - Junior Solutions Consultant (m/f/d)",
-    "company": "AMX Consulting - Personio"
-  },
-  "a91b6341b2886e2ba2525cf43796867a7fa3fc3d": {
-    "postedAt": "2026-09-19T15:57:13.612Z",
-    "title": "Founding Engineer Intern",
-    "company": "SCAILE Technologies GmbH"
-  },
-  "14846168c532ff9555b721debbcf87083274aa18": {
-    "postedAt": "2026-09-19T15:57:13.612Z",
-    "title": "Business / Industry Co-Founder (F/M/D) Role At Startup Guardsphere",
-    "company": "SouthwestX"
-  },
-  "60fdb069faa7a52f968c0c883f970de5154cd66a": {
-    "postedAt": "2026-09-19T15:57:13.612Z",
-    "title": "Account Executive | Fund Administration | VC | DE (f/m/d)",
-    "company": "bunch"
-  },
-  "b9906ce6f4085b53490bb343485beb897f5b28ab": {
-    "postedAt": "2026-09-19T15:57:13.612Z",
-    "title": "Talent Acquisition Manager | Tech (f/m/d)",
-    "company": "bunch"
-  },
-  "dc556fd1ede86a1e338318874654891f79ceb2d6": {
-    "postedAt": "2026-09-19T15:57:13.612Z",
-    "title": "(Senior) Full-Stack Engineer | Frontend-leaning | Platform Team (f/m/d) | Berlin",
-    "company": "bunch"
-  },
-  "0673611222169dd00855f5b55a8a023b67887e9a": {
-    "postedAt": "2026-09-19T15:57:13.612Z",
-    "title": "Engineering Lead (m/w/d)",
-    "company": "GALVANY"
-  },
-  "aa787de1bd2a40e236902e2ee9b580c2427fa5b1": {
-    "postedAt": "2026-09-19T15:57:13.612Z",
-    "title": "Process Engineer (m/f/d)",
-    "company": "Rohlik"
-  },
-  "60f5a6ace95c55fd72e55518d2a53e212e66e9c1": {
-    "postedAt": "2026-09-19T15:57:13.613Z",
-    "title": "Junior Category Manager – Frische (m/w/d)",
-    "company": "Rohlik"
-  },
-  "8be024eb1defcd8e8750ebf342e8876cf3ec2155": {
-    "postedAt": "2026-09-19T15:57:13.613Z",
-    "title": "Standortleitung (m/w/d) Frankfurt am Main / Branch Manager (m/f/d) Frankfurt am Main",
-    "company": "Customs Support Group"
-  },
-  "276af0523d0ed3f7f0bde3e5407a1c71f6ae185f": {
-    "postedAt": "2026-09-19T15:57:13.613Z",
-    "title": "Data Scientist (m/w/d)",
-    "company": "Rewire"
-  },
-  "6e36a0aa90d9a92719cb8e2c72944eef225938cc": {
-    "postedAt": "2026-09-19T15:57:13.613Z",
-    "title": "Cloud Engineer (m/w/d)",
-    "company": "Rewire"
-  },
-  "332b2d6f71c0ef92b69683c5f507ca84c33cb75f": {
-    "postedAt": "2026-09-19T15:57:13.613Z",
-    "title": "Projektmanager (gn)",
-    "company": "Broeder Ruckh Consulting GmbH"
-  },
-  "f4b297a5be1c8cf5766bdf4785682717e575be9f": {
-    "postedAt": "2026-09-19T15:57:13.613Z",
-    "title": "Field Trainer Süddeutschland (befristet für 18 Monate)",
-    "company": "Van de Velde"
-  },
-  "9cf29ec4193baea95e5e629eb285c8c4d2474a99": {
-    "postedAt": "2026-09-19T15:57:13.613Z",
-    "title": "Field Trainer Nordrhein-Westfalen",
-    "company": "Van de Velde"
-  },
-  "fca70c1d9e59237ce8ea477120974a80bc2b81d6": {
-    "postedAt": "2026-09-19T15:57:13.614Z",
-    "title": "Mitarbeiter in der Backstube (m/w/d) in Leupoldishain bei Königstein",
-    "company": "Landbäckerei Schmidt GmbH"
-  },
-  "96b98577c7d079f9e69d5876f55a1883dac2e84a": {
-    "postedAt": "2026-09-19T15:57:13.614Z",
-    "title": "Regional Sales Director, Strategic Enterprise - UK",
-    "company": "Samsara"
-  },
-  "9379644e2e5b69810e4e0aaba952207fdca5335a": {
-    "postedAt": "2026-09-19T15:57:13.614Z",
-    "title": "Principal GSI Partner Manager - Accenture (EMEA)",
-    "company": "Datadog"
-  },
-  "81baa20a9e6539b924f470e8735087317a3d39cf": {
-    "postedAt": "2026-09-19T15:57:13.614Z",
-    "title": "Senior Trust Security Analyst",
-    "company": "nice"
-  },
-  "bfc306a1ba3b9f6a344ad5ad5ba4a92006fea556": {
-    "postedAt": "2026-09-19T15:57:13.614Z",
-    "title": "Manager, Solutions Consultants, UKI",
-    "company": "Notion"
-  },
-  "1dc6563ec627c53ef577145777ebf5067d24d47e": {
-    "postedAt": "2026-09-19T15:57:13.614Z",
-    "title": "Business Development Representative, EMEA - UK",
-    "company": "Menlosecurity"
-  },
-  "1a48b01a5e45c2a055fa8d0f88bab6f4d160de22": {
-    "postedAt": "2026-09-19T15:57:13.614Z",
-    "title": "International Data Acquisition Manager",
-    "company": "Socure"
-  },
-  "7e5af6d954bd6a3979f85850daf367d04c9097e4": {
-    "postedAt": "2026-09-19T15:57:13.614Z",
-    "title": "Sales Manager",
-    "company": "Mitti"
-  },
-  "f9dff48fa83cfc7d9bd7d6b03e49ac88e3aeb23a": {
-    "postedAt": "2026-09-19T15:57:13.615Z",
-    "title": "Principal Software Engineer",
-    "company": "Cytix"
-  },
-  "c28c9c3e7d553aa0dfe2f7658b2905f00c0788de": {
-    "postedAt": "2026-09-19T15:57:13.615Z",
-    "title": "Ecommerce Director, EMEA",
-    "company": "fanaticscollectibles"
-  },
-  "5ad11f682e0c10d2e59007bc9367c9bbc4caa700": {
-    "postedAt": "2026-09-19T15:57:13.615Z",
-    "title": "Senior Staff UX Writer, International",
-    "company": "airbnb"
-  },
-  "2673f3e1713a28298f45a3c2b38f3aac1cbe24f9": {
-    "postedAt": "2026-09-19T15:57:13.615Z",
-    "title": "Engineering Manager, Guest & Host",
-    "company": "airbnb"
-  },
-  "bc0411c39bab4b4a89773a3ca048379d87663d22": {
-    "postedAt": "2026-09-19T15:57:13.615Z",
-    "title": "Wealth & Asset Management Consultant - Managing Principal / Director level",
-    "company": "capco"
-  },
-  "0685bf5f5e1ae6558d71feb9bbe7aea5438d7127": {
-    "postedAt": "2026-09-19T15:57:13.615Z",
-    "title": "Senior Security Engineer",
-    "company": "capco"
-  },
-  "5263ec4f0274277e83971745ea54f737c4121ca8": {
-    "postedAt": "2026-09-19T15:57:13.615Z",
-    "title": "Security Architect",
-    "company": "capco"
-  },
-  "145798d97f700ef4ac9621178d17f49d139a38ed": {
-    "postedAt": "2026-09-19T15:57:13.616Z",
-    "title": "Principal Security Engineer",
-    "company": "capco"
-  },
-  "c40987473f3ba844bddc7f9b1ecbf7025f905ff6": {
-    "postedAt": "2026-09-19T15:57:13.616Z",
-    "title": "AI Programme Manager - Wealth & Asset Management",
-    "company": "capco"
-  },
-  "af8fd183d8abdc82171cd459a913a1210cbec475": {
-    "postedAt": "2026-09-19T15:57:13.616Z",
-    "title": "AI Business Consulting Lead- Wealth & Asset Management",
-    "company": "capco"
-  },
-  "497905acb665278dfa86c30986a8dafc7a7badc5": {
-    "postedAt": "2026-09-19T15:57:13.616Z",
-    "title": "AI Business Analyst - Wealth & Asset Management",
-    "company": "capco"
-  },
-  "987d8ef91d652548d796c42a72d3680723a88412": {
-    "postedAt": "2026-09-19T15:57:13.616Z",
-    "title": "Connectivity Director",
-    "company": "tripadvisor"
-  },
-  "2b835e683b00d3b07b7935db4e58ae027cc7004d": {
-    "postedAt": "2026-09-19T15:57:13.616Z",
-    "title": "AI & Business Intelligence Program Manager",
-    "company": "tripadvisor"
-  },
-  "3f20e21f67e9151b4612bfdb260d1971efdedcd1": {
-    "postedAt": "2026-09-19T15:57:13.616Z",
-    "title": "Senior Account Executive - Enterprise Sales - New Business (Nordics)",
-    "company": "newrelic"
-  },
-  "8114544ce449f189badbca4889153e9233851556": {
-    "postedAt": "2026-09-19T15:57:13.616Z",
-    "title": "Director, Global Employee Experience",
-    "company": "Senior Software Engineer (Typescript / Backend) - AI/ML"
-  },
-  "6627d4ac3c789d3cf8573b3e31384023865695ff": {
-    "postedAt": "2026-09-19T15:57:13.617Z",
-    "title": "Sr. Software Engineer, Cloud Platform",
-    "company": "Samsara"
-  },
-  "a47dc13cf9ee91f845c84ab255507efe6a7ff148": {
-    "postedAt": "2026-09-19T15:57:13.617Z",
-    "title": "Sr. Software Engineer, Cloud Platform",
-    "company": "Samsara"
-  },
-  "5f0539bc0b1cef7d56c9ad01376e9f3693246599": {
-    "postedAt": "2026-09-19T15:57:13.617Z",
-    "title": "Senior Software Engineer - AI Safety Detection Precision",
-    "company": "Samsara"
-  },
-  "773f423f70051020dc783f7ce4f53999d3233871": {
-    "postedAt": "2026-09-19T15:57:13.617Z",
-    "title": "Enterprise Core Account Executive, UK",
-    "company": "Samsara"
-  },
-  "4e2f2a1c29bcc28063c38a6437a6b30332f6f190": {
-    "postedAt": "2026-09-19T15:57:13.617Z",
-    "title": "Account Executive, Select (Majors), UK",
-    "company": "Samsara"
-  },
-  "fb1e1a08497f69c86a4003dfd96ffb4108dcd6fa": {
-    "postedAt": "2026-09-19T15:57:13.617Z",
-    "title": "Account Executive, Select (Majors), UK",
-    "company": "Samsara"
-  },
-  "e5b4ad700d809bac409b0fb199ab2bf01ca8d9c8": {
-    "postedAt": "2026-09-19T15:57:13.617Z",
-    "title": "Mid Market Account Executive - DACH",
-    "company": "Samsara"
-  },
-  "1d4f667a4f5311446b15e417dc9d97ad553be6a8": {
-    "postedAt": "2026-09-19T15:57:13.617Z",
-    "title": "Senior Counsel, Strategic Partnerships",
-    "company": "Udemy"
-  },
-  "ab287f729fae8180f39989a10958f888c788ed39": {
-    "postedAt": "2026-09-19T15:57:13.618Z",
-    "title": "Principal Software Engineer - Search Infra - Elasticsearch",
-    "company": "Elastic"
-  },
-  "46142b152df405658be4ccdda05761c41fcb8b11": {
-    "postedAt": "2026-09-19T15:57:13.618Z",
-    "title": "Senior Asset Pipeline Engineer, Sim-Ready Content",
-    "company": "Genesis"
-  },
-  "e5fb9601b1c99d004cdb96fe1e2010c8622719ec": {
-    "postedAt": "2026-09-19T15:57:13.618Z",
-    "title": "Integrity Operations Specialist",
-    "company": "Bumble Inc."
-  },
-  "233b27d2175715074a91f2e5acf587176d13b694": {
-    "postedAt": "2026-09-19T15:57:13.618Z",
-    "title": "IT Manager",
-    "company": "Artificial Labs"
-  },
-  "faa28f4a99ae6be75e5dc78fb606e47667825f74": {
-    "postedAt": "2026-09-19T15:57:13.618Z",
-    "title": "Security Operations Manager",
-    "company": "Artificial Labs"
-  },
-  "a82f259dfa82aa39c5ade11b60e9d1cea6cb7062": {
-    "postedAt": "2026-09-19T15:57:13.618Z",
-    "title": "Lead Forward Deployed Engineer",
-    "company": "Artificial Labs"
-  },
-  "7e0df33df42f119ed97dbf69cf2426327972942c": {
-    "postedAt": "2026-09-19T15:57:13.619Z",
-    "title": "Staff Backend Engineer, Integrations",
-    "company": "Vibe"
-  },
-  "8a8924f90a8190558fcbe1f94b3b2b7bf9901b58": {
-    "postedAt": "2026-09-19T15:57:13.619Z",
-    "title": "Principal Security Engineer",
-    "company": "Vibe"
-  },
-  "fd20d1545f89022acd981ef817044b45356643bb": {
-    "postedAt": "2026-09-19T15:57:13.619Z",
-    "title": "CENTRALE LYON ENISE - Ingénieur de Recherche",
-    "company": "CENTRALE LYON"
-  },
-  "529ce6a0cef1ff2a225e2daabc48c8e936c5e99d": {
-    "postedAt": "2026-09-19T15:57:13.619Z",
-    "title": "CENTRALE LYON - PhD Silicon Photonics for Scalable Energy-Efficient AI Hardware Accelerators",
-    "company": "CENTRALE LYON"
-  },
-  "8e61c1cedad4f4197e5e888dd69fcfb5a3910de1": {
-    "postedAt": "2026-09-19T15:57:13.619Z",
-    "title": "Senior Regulatory CMC Project lead",
-    "company": "Excelya"
-  },
-  "c04986c40288ea43df09726accdc4d74a904726a": {
-    "postedAt": "2026-09-19T15:57:13.619Z",
-    "title": "Responsable Affaires réglementaires / Dispositif Médical",
-    "company": "Excelya"
-  },
-  "ae1ea3b165d97a40544728eb3171367a69d0f9ea": {
-    "postedAt": "2026-09-19T15:57:13.619Z",
-    "title": "Ingénieur Qualité - Design Control / V&V",
-    "company": "Excelya"
-  },
-  "c8e4a8b4c87a275b179815f737497dfe345ede4d": {
-    "postedAt": "2026-09-19T15:57:13.620Z",
-    "title": "Ingénieur Automatisme et Informatique Industrielle",
-    "company": "Excelya"
-  },
-  "dfd63d8978c35a0dbf3d12b59078777b9f923e0a": {
-    "postedAt": "2026-09-19T15:57:13.620Z",
-    "title": "Business Process Manager (Réglementaire)",
-    "company": "Excelya"
-  },
-  "f1baad3ae5b8b603c9a63dc1004a0e5db71379cd": {
-    "postedAt": "2026-09-19T15:57:13.620Z",
-    "title": "Finance & AI Automation Intern (Remote Part-time)",
-    "company": "Soda Data Nv"
-  },
-  "399e35691dad15c9fe06dcd2b9bb21d577d5101c": {
-    "postedAt": "2026-09-19T15:57:13.620Z",
-    "title": "Finance & AI Automation Intern (Remote Full-time)",
-    "company": "Soda Data Nv"
-  },
-  "40053202337f83817cfd830d13ff63c748c6f010": {
-    "postedAt": "2026-09-19T15:57:13.620Z",
-    "title": "International Key Account Manager (H/F)",
-    "company": "Withings"
-  },
-  "5bfe3b7a81199a22b582723b48ed9a6565f47eaf": {
-    "postedAt": "2026-09-19T15:57:13.620Z",
-    "title": "Lead Employment Counsel",
-    "company": "Camunda"
-  },
-  "bc1f54eedc22fc6ee4dd4c499c4bbb7d92e7e348": {
-    "postedAt": "2026-09-19T15:57:13.620Z",
-    "title": "Sales Account Executive - Cybersecurity",
-    "company": "Crowdsec"
-  },
-  "2de6bd1b4968fcea5109cf461de4b6a4964f18f0": {
-    "postedAt": "2026-09-19T15:57:13.621Z",
-    "title": "Account Manager",
-    "company": "TransPerfect"
-  },
-  "9437592df1120c208277e7b99eb3f980dd36dad2": {
-    "postedAt": "2026-09-19T15:57:13.621Z",
-    "title": "Account Manager",
-    "company": "TransPerfect"
-  },
-  "d81de8267c5585e5dd8609559fdfd108b385254f": {
-    "postedAt": "2026-09-19T15:57:13.621Z",
-    "title": "Account Manager",
-    "company": "TransPerfect"
-  },
-  "9d35828830f0d581a9699c845f40c785ba07ce2e": {
-    "postedAt": "2026-09-19T15:57:13.621Z",
-    "title": "Doctorant : “Experimental Geomechanics for Induced Seismicity and Control”",
-    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES"
-  },
-  "458389427f9cff20be3a4c33f4a15e6d2b422ffd": {
-    "postedAt": "2026-09-19T15:57:13.621Z",
-    "title": "Post-doctorant : « Artificial Intelligence for Sustainable Renewable Energy Production and Storage in Subsurface Reservoirs”",
-    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES"
-  },
-  "d8e593c3e5f2f2f86c98726a544fcd1c08dbee45": {
-    "postedAt": "2026-09-19T15:57:13.621Z",
-    "title": "Ingénieur de Recherche",
-    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES"
-  },
-  "84d64edbbb2fa57786d1a627d77eade585329e6c": {
-    "postedAt": "2026-09-19T15:57:13.621Z",
-    "title": "opérateur de maintenance",
-    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES"
-  },
-  "5cdbfc015ba7aacfffc67cce621ef4395a463032": {
-    "postedAt": "2026-09-19T15:57:13.621Z",
-    "title": "Doctorant",
-    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES"
-  },
-  "07ea630e7895ca07ae0b10cdfcfe30627aee7a57": {
-    "postedAt": "2026-09-19T15:57:13.622Z",
-    "title": "Gestionnaire budgétaire et financière",
-    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES"
-  },
-  "6d3395cd525d4eb5e0ecf2ccef7ec1781e01d301": {
-    "postedAt": "2026-09-19T15:57:13.622Z",
-    "title": "Ingénieur de recherche / post-doctorant dans le cadre du projet Searenity",
-    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES"
-  },
-  "9e4998af9ca4dc3f0d50d06958e73408d386bcf0": {
-    "postedAt": "2026-09-19T15:57:13.622Z",
-    "title": "Responsable des Ressources Humaines / Adjoint à la DRH",
-    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES"
-  },
-  "b2acf710e801cde577d62df1ab715e1a6fa6f14a": {
-    "postedAt": "2026-09-19T15:57:13.622Z",
-    "title": "Gestionnaire RH et paie",
-    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES"
-  },
-  "4c6f61d4005d66b218db117a0cf742a61958dcc2": {
-    "postedAt": "2026-09-19T15:57:13.622Z",
-    "title": "Gestionnaire financier et budgétaire, en charge des Recettes",
-    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES"
-  },
-  "84ca618192829e990f93ff0f82741554ac11a06d": {
-    "postedAt": "2026-09-19T15:57:13.622Z",
-    "title": "Responsable Scientifique et Technique pour le projet européen AMRIT",
-    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES"
-  },
-  "f0e635d6d444389ca9e8e320dc201ea1805c08a8": {
-    "postedAt": "2026-09-19T15:57:13.622Z",
-    "title": "Responsable de communication événementielle (remplacement congé maternité)",
-    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES"
-  },
-  "4bd71d1b96adf9b63d63ab25a8a8b49985b46d3e": {
-    "postedAt": "2026-09-19T15:57:13.622Z",
-    "title": "Responsable Métrologie – Transport de Biologie H/F/X",
-    "company": "TopChrono"
-  },
-  "f35ffcecd4a0a9bedfff4c54c4f0c82faa42fe52": {
-    "postedAt": "2026-09-19T15:57:13.623Z",
-    "title": "Gestionnaire de Paie et ADP CDD  H/F/X",
-    "company": "TopChrono"
-  },
-  "b249ba50283b9da70029e0c0daf36d70d889f5eb": {
-    "postedAt": "2026-09-19T15:57:13.623Z",
-    "title": "Alternance Chargé de recouvrement H/F",
-    "company": "TopChrono"
-  },
-  "6c277384080109942f3c2f9cdce05e90f6703ac4": {
-    "postedAt": "2026-09-19T15:57:13.623Z",
-    "title": "Chauffeur Livreur 4 roues 35H/SEM - CDD  - (74) Thonon-les-Bains H/F/X",
-    "company": "TopChrono"
-  },
-  "204c66cc5b57630720d8a5a3b4bd4a287c17b3da": {
-    "postedAt": "2026-09-19T15:57:13.623Z",
-    "title": "Senior Advertising Sales Manager, France (Paris based)",
-    "company": "Taboola"
-  },
-  "9750320c7b17966b895f256611740f350f8d62ec": {
-    "postedAt": "2026-09-19T15:57:13.623Z",
-    "title": "Principal Infrastructure Engineer",
-    "company": "Sezzle"
-  },
-  "a3e7a170fa602ed57dbb30ea092c28250fa64ce4": {
-    "postedAt": "2026-09-19T15:57:13.623Z",
-    "title": "Staff Product Manager, Machine Learning",
-    "company": "Overstory"
-  },
-  "4d11f373d31a42275e64be26ef1f65ea66c8a9f2": {
-    "postedAt": "2026-09-19T15:57:13.623Z",
-    "title": "Staff Data Engineer",
-    "company": "Overstory"
-  },
-  "f9518863e2324b0d0f1e0132e66138fb1c8d468b": {
-    "postedAt": "2026-09-19T15:57:13.623Z",
-    "title": "Engineering Manager, Machine Learning",
-    "company": "Overstory"
-  },
-  "f09c7134d4a27706da18c0f1dbe3b9af4eace3a9": {
-    "postedAt": "2026-09-19T15:57:13.624Z",
-    "title": "Head of IT & Systems",
-    "company": "Aninebing"
-  },
-  "7f6b11820dc19bbccc0433ac79739e4a66e59fe3": {
-    "postedAt": "2026-09-19T15:57:13.624Z",
-    "title": "Senior Support engineer [Digital] (f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "70075976937cae79c375a94ba68a4a4cfd7cdc8b": {
-    "postedAt": "2026-09-19T15:57:13.624Z",
-    "title": "Senior Software Engineer Back-end Shopping App (f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "51ce87ef6265a0e828e44ac6edfd777f32163243": {
-    "postedAt": "2026-09-19T15:57:13.624Z",
-    "title": "Senior Platform Engineer",
-    "company": "Decathlontechnology"
-  },
-  "b83d764d140858602629a544984cdd4df7ca8db5": {
-    "postedAt": "2026-09-19T15:57:13.624Z",
-    "title": "Senior IoT/Cloud Engineer (f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "2cb0a1547141020f8dbf3d93b98bcb34e1654a96": {
-    "postedAt": "2026-09-19T15:57:13.624Z",
-    "title": "Senior Digital Product Designer - Value Chain (f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "845c6e61b891fc30c03a475c7a944ae133cf23a3": {
-    "postedAt": "2026-09-19T15:57:13.624Z",
-    "title": "Senior Data & AI manager - New Business Models",
-    "company": "Decathlontechnology"
-  },
-  "46b76b821c372722317f7f85fecc0c1df4b425c6": {
-    "postedAt": "2026-09-19T15:57:13.625Z",
-    "title": "Senior Cloud Ops Engineer (AWS/GCP)",
-    "company": "Decathlontechnology"
-  },
-  "a9b037dcb9fa3c33fd26cc2ee9f87e067c0e1dc1": {
-    "postedAt": "2026-09-19T15:57:13.625Z",
-    "title": "Senior AI Engineer -  AI Accelerator (f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "791b0af7564969f2a398596f15cdfecfa5274422": {
-    "postedAt": "2026-09-19T15:57:13.625Z",
-    "title": "Security Engineer - Tech Lead (f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "79651edebf6893e5433e4c52095cdb22703109fe": {
-    "postedAt": "2026-09-19T15:57:13.625Z",
-    "title": "Security Engineer - Tech Lead (f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "931187fce8178c38cc6331bbbcff72b1fd346335": {
-    "postedAt": "2026-09-19T15:57:13.625Z",
-    "title": "Offensive Security Engineer (f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "7d3b7561e7270e4b9026a1265b3e3ffcc39c5153": {
-    "postedAt": "2026-09-19T15:57:13.625Z",
-    "title": "Offensive Security Engineer (f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "0a68abcb119e738d841328b3183ab8cbd7cce5cf": {
-    "postedAt": "2026-09-19T15:57:13.626Z",
-    "title": "Junior Ops Engineer - Apprenticeship (f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "6bee59e85da03beae995706c5bf134b3741624a2": {
-    "postedAt": "2026-09-19T15:57:13.626Z",
-    "title": "Full Stack Analytics - Digital Unit Sports (f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "3b1cfe6be2cf5fd0eab95a404e94c77639893300": {
-    "postedAt": "2026-09-19T15:57:13.626Z",
-    "title": "Digital Product Manager SAP HR (f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "97b3dc9f829a16f2043f4c6c387e1d1101241c16": {
-    "postedAt": "2026-09-19T15:57:13.626Z",
-    "title": "Data Engineering Manager",
-    "company": "Decathlontechnology"
-  },
-  "0effeeb0a01a95f6393f12738588e9bd59ba0b75": {
-    "postedAt": "2026-09-19T15:57:13.626Z",
-    "title": "Data Engineer Confirmed - Core Data Product(f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "c96d5ba32c02d19b11e8b157ac322fd14a5cb8d6": {
-    "postedAt": "2026-09-19T15:57:13.626Z",
-    "title": "Cloud Platform - Senior Digital Product Manager (f/m/d)",
-    "company": "Decathlontechnology"
-  },
-  "18bc544815fbb36b6a5ebeac72bf1df2d7ae228c": {
-    "postedAt": "2026-09-19T15:57:13.626Z",
-    "title": "Senior Algorithm Engineer",
-    "company": "Beaconbiosignals"
-  },
-  "5b1b4b5f599b4cd5262e9748adad87df9b8284d4": {
-    "postedAt": "2026-09-19T15:57:13.627Z",
-    "title": "Algorithm Engineer",
-    "company": "Beaconbiosignals"
-  },
-  "1c00f289cf5f448cf7cbc3f3c4ef998bbfbf8631": {
-    "postedAt": "2026-09-19T15:57:13.627Z",
-    "title": "Forward Deployment Strategist",
-    "company": "ILLUIN Technology"
-  },
-  "7f1837772d2ffb7e0feb9b4394278d44081316a7": {
-    "postedAt": "2026-09-19T15:57:13.627Z",
-    "title": "Consultant·e Confirmé·e Stratégie & Transformation Data / IA",
-    "company": "ILLUIN Technology"
-  },
-  "96c22c1a953fe399e1cd302bc0590b6e849bd1c6": {
-    "postedAt": "2026-09-19T15:57:13.627Z",
-    "title": "Senior Fullstack Software Engineer (Ruby/React & TS)",
-    "company": "Pennylane SAS"
-  },
-  "fd74aa9eb985952219edc143bfe3979551fded9f": {
-    "postedAt": "2026-09-19T15:57:13.627Z",
-    "title": "Senior Backend Software Engineer (Ruby on Rails)",
-    "company": "Pennylane SAS"
-  },
-  "076e91262597421a797bde717c8cb866afa59fc0": {
-    "postedAt": "2026-09-19T15:57:13.627Z",
-    "title": "SEO & AI Content Specialist",
-    "company": "Pennylane SAS"
-  },
-  "55ca87ada67691b54f30da508f5333c57eaa4781": {
-    "postedAt": "2026-09-19T15:57:13.627Z",
-    "title": "Senior Design Manager",
-    "company": "Pennylane SAS"
-  },
-  "e17024e2c8d4932983a95b9b6d4323cef9ef92e7": {
-    "postedAt": "2026-09-19T15:57:13.628Z",
-    "title": "SEO & AI Content Specialist",
-    "company": "Pennylane SAS"
-  },
-  "85e1c610a77a54968785d2491ebc48a7b2e993f1": {
-    "postedAt": "2026-09-19T15:57:13.628Z",
-    "title": "Head of People Partnering & Development",
-    "company": "Pennylane SAS"
-  },
-  "0f13d3ab8f66501ab2999f38facbfb406d9682ce": {
-    "postedAt": "2026-09-19T15:57:13.628Z",
-    "title": "Product Manager (Protocol)",
-    "company": "Morpho"
-  },
-  "5675ba2c0a9b726a6100e0ff5154de061d372fab": {
-    "postedAt": "2026-09-19T15:57:13.628Z",
-    "title": "GTM Engineer",
-    "company": "Vocca"
-  },
-  "31278bd0bfc1ae3574bace62ec0fa89d66b42123": {
-    "postedAt": "2026-09-19T15:57:13.628Z",
-    "title": "Account Manager - 60 to 70K€ package + BSPCE",
-    "company": "Vocca"
-  },
-  "34e11c9db382538fd05bb14846943375a14639a5": {
-    "postedAt": "2026-09-19T15:57:13.628Z",
-    "title": "Data Annotator",
-    "company": "Signal Processing Engineer (RF Processing & Analytics)"
-  },
-  "ec4023fd3b8884fe2a86dbf924410c6461e6cdac": {
-    "postedAt": "2026-09-19T15:57:13.628Z",
-    "title": "Automated Testing Module Lead",
-    "company": "Signal Processing Engineer (RF Processing & Analytics)"
-  },
-  "79ce8db419b802f74a5d844fab6c76ca199a458b": {
-    "postedAt": "2026-09-19T15:57:13.629Z",
-    "title": "Technicien Qualité (Quality Technician)",
-    "company": "Signal Processing Engineer (RF Processing & Analytics)"
-  },
-  "2ab40c71877a7ce0f2381c6939fb547be3ad62ce": {
-    "postedAt": "2026-09-19T15:57:13.629Z",
-    "title": "Customer Success Specialist",
-    "company": "Payflows"
-  },
-  "11adab92ea2d6613f6675749159497a5e7552104": {
-    "postedAt": "2026-09-19T15:57:13.629Z",
-    "title": "Customer Success Manager",
-    "company": "Payflows"
-  },
-  "1838bc076e1d0b444ad80d59b1ae945d5919918b": {
-    "postedAt": "2026-09-19T16:54:37.306Z",
-    "title": "Data Engineer",
-    "company": "prolific"
-  },
-  "b0af1d3be62aae84b678860445727654f16747a3": {
-    "postedAt": "2026-09-19T16:54:37.307Z",
-    "title": "Data Analyst - Supply",
-    "company": "prolific"
-  },
-  "8634fda469c86de41c4d893e3887bcce9e5af813": {
-    "postedAt": "2026-09-19T16:54:37.307Z",
-    "title": "Social Media Director",
-    "company": "oliver"
-  },
-  "83ae225b03dad94d88ac61494a3560f2558bdff6": {
-    "postedAt": "2026-09-19T16:54:37.307Z",
-    "title": "Campaign Marketing Manager",
-    "company": "oliver"
-  },
-  "379b78c2b8a3e5e097ed5f1c94b451f5790d1646": {
-    "postedAt": "2026-09-19T16:54:37.307Z",
-    "title": "Head of Product Management, Forward Deployed & Strategy",
-    "company": "scaleai"
-  },
-  "7c47f13036f3c32a0d6a7c3aea05540f40c4f899": {
-    "postedAt": "2026-09-19T16:54:37.307Z",
-    "title": "Principal Product Manager (Consulting & Banking or Fintech)",
-    "company": "thoughtworks"
-  },
-  "bc465b6a08880158ed6eebc568b029c1cc0a1f54": {
-    "postedAt": "2026-09-19T16:54:37.308Z",
-    "title": "Mathematical Software Engineer",
-    "company": "spire"
-  },
-  "70c3e1b99a00139cb27c7bca2e1e992f66be68ba": {
-    "postedAt": "2026-09-19T16:54:37.308Z",
-    "title": "Senior Manager, Global Procurement",
-    "company": "Quince"
-  },
-  "40bb85b1fd7471ca490cd85b71c98c1284ee98ac": {
-    "postedAt": "2026-09-19T16:54:37.309Z",
-    "title": "Senior Software Engineer | Full-Stack | Media Translation",
-    "company": "Deepl"
-  },
-  "adb1d376ce811ece830a9f6a7ee794115dd68386": {
-    "postedAt": "2026-09-19T16:54:37.309Z",
-    "title": "Senior Software Engineer | API Enterprise",
-    "company": "Deepl"
-  },
-  "f7b8b9ca500c742e7fe5ec2403ffd1d0556c430b": {
-    "postedAt": "2026-09-19T16:54:37.309Z",
-    "title": "Risk & Control Manager",
-    "company": "Pleo"
-  },
-  "f89ec5cc6bbcf20d1cbf96add35bfc71a095c436": {
-    "postedAt": "2026-09-19T16:54:37.309Z",
-    "title": "Account Manager UKI",
-    "company": "Pleo"
-  },
   "fc9e383faba409b36f7923086d6547eba3fde4e4": {
     "postedAt": "2026-09-20T01:04:54.142Z",
     "title": "VP Pricing & Packaging",
@@ -220198,5 +219073,1265 @@
     "postedAt": "2026-12-18T13:29:58.301Z",
     "title": "Client Services Analyst - Swedish",
     "company": "Bybit"
+  },
+  "ddbf0a4fe37e7204dc2620380b22764d478d12b9": {
+    "postedAt": "2026-12-18T18:30:33.499Z",
+    "title": "Head of Marketing & Communications",
+    "company": "garden3d"
+  },
+  "133c5b839bedd4524a3c7c362d94379e07e61087": {
+    "postedAt": "2026-12-18T18:30:33.499Z",
+    "title": "Senior Product Manager - AI Services",
+    "company": "CDW"
+  },
+  "502d581675703e530183be31957bc047496b37fe": {
+    "postedAt": "2026-12-18T18:30:33.500Z",
+    "title": "Performance Marketing Manager (m/w/d)",
+    "company": "Cyrus Digital GmbH"
+  },
+  "959974d603562238fedd694ee20986ffa83aee32": {
+    "postedAt": "2026-12-18T18:30:33.500Z",
+    "title": "Junior Digital Marketing Manager",
+    "company": "Cyrus Digital GmbH"
+  },
+  "ea2616d17347f5cdbceadf4848c7634799764b61": {
+    "postedAt": "2026-12-18T18:30:33.500Z",
+    "title": "Art Director (m/f/d)",
+    "company": "MORE MONEY MORE LOVE"
+  },
+  "4340ffd0534f18c2749838afb150fb223cb8e26c": {
+    "postedAt": "2026-12-18T18:30:33.500Z",
+    "title": "Werkstudent Business Development (m/w/d)",
+    "company": "Norentec GmbH"
+  },
+  "b50ce6c596c6c482e2b9c7c15c8dac7d66e4fc54": {
+    "postedAt": "2026-12-18T18:30:33.501Z",
+    "title": "Senior Flight Control Law Engineer (m/f/d)",
+    "company": "Quantum-Systems GmbH"
+  },
+  "5deb14637dbeb2b3195c59c49bb6f761a96e075d": {
+    "postedAt": "2026-12-18T18:30:33.501Z",
+    "title": "Werkstudent/-in (m/w/d) Finanzbuchhaltung (Schwerpunkt Forderungsmanagement)",
+    "company": "Immo-Marketer"
+  },
+  "da746eacad7f98600f6524d369d21e22a820223d": {
+    "postedAt": "2026-12-18T18:30:33.501Z",
+    "title": "Wirtschaftsinformatiker/-in - Vollzeit (m/w/d)",
+    "company": "Immo-Marketer"
+  },
+  "47ba3467fb590731117e4007ed816cb51baf507f": {
+    "postedAt": "2026-12-18T18:30:33.501Z",
+    "title": "Automation Engineer (m/w/d)",
+    "company": "group24 AG"
+  },
+  "248a52fa37a6435f9b04b990f0b4bc4974451707": {
+    "postedAt": "2026-12-18T18:30:33.501Z",
+    "title": "Werkstudent Softwareentwicklung (w/m/d) - Startup für sichere KI",
+    "company": "Edgeless Systems GmbH"
+  },
+  "cf309cab45eb0a5a58d2322814692314ae572aa6": {
+    "postedAt": "2026-12-18T18:30:33.502Z",
+    "title": "Werkstudent / Minijobber (m/w/d) technischer Planer Photovoltaik",
+    "company": "ad fontes Solartechnik"
+  },
+  "51e2be47ba10cec9856321854811c68cb45a4361": {
+    "postedAt": "2026-12-18T18:30:33.502Z",
+    "title": "Senior Backend Engineer - Marketing Automation (all genders)",
+    "company": "hellofresh"
+  },
+  "717f20be2d1d83e9115e284ea5a9eeae1a60c40e": {
+    "postedAt": "2026-12-18T18:30:33.502Z",
+    "title": "Director, Performance Marketing ( all genders)",
+    "company": "hellofresh"
+  },
+  "76b805cdf623bc4313de63a94f1847574a09b62d": {
+    "postedAt": "2026-12-18T18:30:33.502Z",
+    "title": "Director, Global Logistics Standards",
+    "company": "hellofresh"
+  },
+  "ae0f52df469342516937c7ce8076c466d0f341f2": {
+    "postedAt": "2026-12-18T18:30:33.502Z",
+    "title": "Solutions Architect - Digital Natives and Startups",
+    "company": "databricks"
+  },
+  "6239f5d626e41bd5d346ddd1e4af1d3fcad99836": {
+    "postedAt": "2026-12-18T18:30:33.502Z",
+    "title": "Senior Tech Recruiter (m/f/d)",
+    "company": "Codesphere"
+  },
+  "b1e83b38bb15b9cc6d246a721fdf0197c7c41226": {
+    "postedAt": "2026-12-18T18:30:33.502Z",
+    "title": "Prozessanalyst/in (m/w/d)",
+    "company": "argus-Riskmanagement GmbH"
+  },
+  "59c37b83f6eef6bbaefd4bc6f9d67f4a2ff31961": {
+    "postedAt": "2026-12-18T18:30:33.503Z",
+    "title": "Fraud Analyst",
+    "company": "spotixx GmbH"
+  },
+  "272ffd0c59109a840dee14952bcd0b1b1cde5230": {
+    "postedAt": "2026-12-18T18:30:33.503Z",
+    "title": "Konstrukteur (m/w/d)",
+    "company": "Velco Gesellschaft für Förder-, Spritz- und Silo- Anlagen mbH"
+  },
+  "49635c83e4f1ac29a32bc2ed75b8bea37930c38c": {
+    "postedAt": "2026-12-18T18:30:33.503Z",
+    "title": "Creative Strategist – Performance Marketing (m/w/d)",
+    "company": "VF Nutrition GmbH"
+  },
+  "6dcabe92d48d4a66eecc42784cd2883982d27017": {
+    "postedAt": "2026-12-18T18:30:33.503Z",
+    "title": "Berater/in Risiko- und Qualitätsmanagement (m/w/d)",
+    "company": "argus-Riskmanagement GmbH"
+  },
+  "5f0b46b21163be807d78bc586467ed6393b63675": {
+    "postedAt": "2026-12-18T18:30:33.503Z",
+    "title": "Incident Responder (CERT) (m/w/d)",
+    "company": "c.cure - Geschäftsbereich der Megamaris GmbH"
+  },
+  "49971d10ec21d91c2ca0b59ba43c7f014407ca10": {
+    "postedAt": "2026-12-18T18:30:33.503Z",
+    "title": "Creative Director Concept Automotive (m/w/d)",
+    "company": "We Are Social 1"
+  },
+  "f764848916e2af89b3d93af2b131639ae2589dea": {
+    "postedAt": "2026-12-18T18:30:33.503Z",
+    "title": "Research Consultant im Bereich Marktforschung (w/m/d)",
+    "company": "Civey GmbH"
+  },
+  "dc34fb632a597414be80400be5297500ff4c7cd4": {
+    "postedAt": "2026-12-18T18:30:33.504Z",
+    "title": "Praktikant Sales Events (m/w/d)",
+    "company": "MSC Cruises GmbH"
+  },
+  "4d8e6d591fc5e2e155b5bcb85db2f82a951c0fe6": {
+    "postedAt": "2026-12-18T18:30:33.504Z",
+    "title": "Personalreferent (m/w/d)",
+    "company": "OPTO-MST Sensoren und Systeme GmbH"
+  },
+  "bc76f8a2b9ed2e1184bcca58b9e1a72cca59b808": {
+    "postedAt": "2026-12-18T18:30:33.504Z",
+    "title": "Paid Media / Performance Marketing Manager (m/w/d)",
+    "company": "VF Nutrition GmbH"
+  },
+  "f08f1a82899fc119824f7069b2b4e0084ed5b1f3": {
+    "postedAt": "2026-12-18T18:30:33.504Z",
+    "title": "Werkstudent User Support (m/w/d), 15 bis 20 Std./Woche, deutschlandweit im Home Office",
+    "company": "Hrmony GmbH"
+  },
+  "830359c07fdd50aed1fab17343ac6e05fff16918": {
+    "postedAt": "2026-12-18T18:30:33.504Z",
+    "title": "Technical Support Specialist (m/w/d)",
+    "company": "fleetster"
+  },
+  "00bfe3239b1e42248cc9c942e50c208d865bef3d": {
+    "postedAt": "2026-12-18T18:30:33.504Z",
+    "title": "Produktmanager (m/w/d)",
+    "company": "OPTO-MST Sensoren und Systeme GmbH"
+  },
+  "6f53be1242894b595d3b160874c291b3ace6ed4f": {
+    "postedAt": "2026-12-18T18:30:33.504Z",
+    "title": "Praktikum Private Equity & Operations (m/w/d)",
+    "company": "Berliner Nachfolgewerk (BLNWRK)"
+  },
+  "2f60787d666ee29be0a7ff71b65602a26f3b3f56": {
+    "postedAt": "2026-12-18T18:30:33.505Z",
+    "title": "(Junior) Data Engineer & Consultant (m/w/d)",
+    "company": "neonto"
+  },
+  "126eb86f5e14933c882d0c4251426ab34defa380": {
+    "postedAt": "2026-12-18T18:30:33.505Z",
+    "title": "Junior Customer Success Manager (m/w/d)",
+    "company": "fleetster"
+  },
+  "d8fc6858f8e27a2dc3ff00d289c599ddccd3f5aa": {
+    "postedAt": "2026-12-18T18:30:33.505Z",
+    "title": "HR Manager (m/w/d) – Performance & Talent Development",
+    "company": "AMACURO"
+  },
+  "12cc68b7c571c282a50bf759e4fb1faa85caba61": {
+    "postedAt": "2026-12-18T18:30:33.505Z",
+    "title": "Leiter Finanzen (m/w/d)",
+    "company": "OPTO-MST Sensoren und Systeme GmbH"
+  },
+  "8b5b82e9da5ed649f2e1b16fad5660f29dc5b04e": {
+    "postedAt": "2026-12-18T18:30:33.505Z",
+    "title": "Senior People Manager (m/w/d)",
+    "company": "easybill GmbH"
+  },
+  "6c5d178cf9bc770b0d63e0022662939a3d37b660": {
+    "postedAt": "2026-12-18T18:30:33.505Z",
+    "title": "Validierungsingenieur m/w/d",
+    "company": "HAWE Micro Fluid GmbH"
+  },
+  "44bb24c1c580f27f2635dc7f3f3cc2d5adde859d": {
+    "postedAt": "2026-12-18T18:30:33.505Z",
+    "title": "HR Manager (m/w/d) - Compensation & Benefits",
+    "company": "AMACURO"
+  },
+  "16d8356b7ce0d93efd14fa08e2860a4657bfa131": {
+    "postedAt": "2026-12-18T18:30:33.506Z",
+    "title": "Vorführfahrer (m/w/d)",
+    "company": "S&L Connect GmbH"
+  },
+  "10acca01c0a11f372431435740069dfb35404eb9": {
+    "postedAt": "2026-12-18T18:30:33.506Z",
+    "title": "Vorführfahrer (m/w/d)",
+    "company": "S&L Connect GmbH"
+  },
+  "043d2771eef368e3ed967cfa493d12c685e7df34": {
+    "postedAt": "2026-12-18T18:30:33.506Z",
+    "title": "Senior Business Development Manager:in – Service & Support (m/w/d)",
+    "company": "Brandenburger Liner GmbH & Co. KG"
+  },
+  "4982e2df17dc8e5d3fd94efa8e28addbbb699416": {
+    "postedAt": "2026-12-18T18:30:33.506Z",
+    "title": "Customer Support / Care Agent (in Teilzeit)",
+    "company": "FENKA Robotics GmbH"
+  },
+  "9c113c931ee827cecb16b4a7f9374ba7f535853e": {
+    "postedAt": "2026-12-18T18:30:33.506Z",
+    "title": "Consultant für Informationssicherheit (gn*)",
+    "company": "TÜV TRUST IT Unternehmensgruppe TÜV AUSTRIA"
+  },
+  "7dfd5f366c7cfee8fadcb480b202af9688bfcf1c": {
+    "postedAt": "2026-12-18T18:30:33.506Z",
+    "title": "Forward Deployed Engineer (Audio & Voice AI)",
+    "company": "ai-coustics"
+  },
+  "8211788e2a9e9b0d92808838d4cbb5b49c3ca50a": {
+    "postedAt": "2026-12-18T18:30:33.506Z",
+    "title": "Site Reliability Engineer (w/m/d)",
+    "company": "IONOS SE"
+  },
+  "f917c34148a82126e94010da6d926efdb858180e": {
+    "postedAt": "2026-12-18T18:30:33.507Z",
+    "title": "Arabic Financial Consulting & Entrepreneurship Trainee (m/w/d)",
+    "company": "Horbach Beratungen Berlin"
+  },
+  "f178b7885382d6532baedfcbaba2882961afb652": {
+    "postedAt": "2026-12-18T18:30:33.507Z",
+    "title": "Spanish Financial Consulting & Entrepreneurship - Trainee (m/w/d)",
+    "company": "Horbach Beratungen Berlin"
+  },
+  "b88946f8df4c5689841bce49af7d402775e65936": {
+    "postedAt": "2026-12-18T18:30:33.507Z",
+    "title": "Software-Entwickler Plattform (m/w/x) (Vollzeit)",
+    "company": "AISLER"
+  },
+  "e6b7afa154afac2d4a973ada697e38a58cb31617": {
+    "postedAt": "2026-12-18T18:30:33.507Z",
+    "title": "Kundenberater (m/w/d) Geldtransfer & Währungsservice in TZ",
+    "company": "Western Union Retail Services Germany GmbH"
+  },
+  "2202c17da82366b9f2bd77848c42a4740bed8808": {
+    "postedAt": "2026-12-18T18:30:33.507Z",
+    "title": "Werkstudent Content Marketing (m/w/d)",
+    "company": "PIERDREI Hotel HafenCity Hamburg"
+  },
+  "ed3a0fc6ed53191233915c555973956f78917c87": {
+    "postedAt": "2026-12-18T18:30:33.507Z",
+    "title": "MDM Consultant",
+    "company": "Xtentio Consulting GmbH"
+  },
+  "46d90bd5fceba8db4f43014c473d35cfea375982": {
+    "postedAt": "2026-12-18T18:30:33.507Z",
+    "title": "Senior Product Manager:in - Schlauchliner (m/w/d)",
+    "company": "Brandenburger Liner GmbH & Co. KG"
+  },
+  "e37f58b6db787a42661d2627015ee5219a380581": {
+    "postedAt": "2026-12-18T18:30:33.507Z",
+    "title": "SAP SuccessFactors Berater (m/w/d)",
+    "company": "MY Humancapital GmbH"
+  },
+  "c34eb3dffa7be28734eafc05371b05471d29c533": {
+    "postedAt": "2026-12-18T18:30:33.508Z",
+    "title": "IT-Administrator (m/w/d)",
+    "company": "OPTO-MST Sensoren und Systeme GmbH"
+  },
+  "c8ece25101cdc4258760b3865263a3ae4be751a6": {
+    "postedAt": "2026-12-18T18:30:33.508Z",
+    "title": "OT-WS Werkstudent Entwicklung",
+    "company": "OPTITOOL GmbH"
+  },
+  "da37ace3a25e7d015d833a8e34f75dd3856e348c": {
+    "postedAt": "2026-12-18T18:30:33.508Z",
+    "title": "Technischer Berater (m/w/d) für CCMS / Redaktionssysteme",
+    "company": "Expert Communication Systems GmbH"
+  },
+  "aa827efeb82c0b92b1cdc49ba1c83434e80281ee": {
+    "postedAt": "2026-12-18T18:30:33.508Z",
+    "title": "Projektmanager (m,w,d) für Polizei / innere Sicherheit",
+    "company": "Codefy GmbH"
+  },
+  "56c268acc2f7f79e7b346ba71fde855a8ac05ef5": {
+    "postedAt": "2026-12-18T18:30:33.508Z",
+    "title": "Customer Success Engineer (m/w/d) – Digitalisierung von Recyclinganlagen",
+    "company": "Eggersmann - Gruppe"
+  },
+  "06d660a95b8f6f879d6913bd9b9c1ee7a1d5c2f9": {
+    "postedAt": "2026-12-18T18:30:33.508Z",
+    "title": "Junior / Professional Consultant Ivalua – Test & Training (m/w/d)",
+    "company": "parasus GmbH"
+  },
+  "b97799ad155693b1b48a7702f0304e61844f41db": {
+    "postedAt": "2026-12-18T18:30:33.508Z",
+    "title": "Außendienstmitarbeiter (m/w/d) Kleb- und Dichtlösungen | PLZ: 2,3,4,5 & Benelux",
+    "company": "Impledio GmbH"
+  },
+  "9d13150ded0126be0b5661031807148370e9a973": {
+    "postedAt": "2026-12-18T18:30:33.508Z",
+    "title": "Working Student – Hardware Engineering (UAS Propulsion & Power) (All Genders)",
+    "company": "Skdse"
+  },
+  "b3bd7fb6c8cab020740b7bfe4da467d8f3c56ff1": {
+    "postedAt": "2026-12-18T18:30:33.509Z",
+    "title": "Senior Frontend Engineer (All Genders)",
+    "company": "Skdse"
+  },
+  "aff4c7ba1a0bb845802105ff2125374fbbbdc177": {
+    "postedAt": "2026-12-18T18:30:33.509Z",
+    "title": "Senior EW Direction Finding & Estimation Engineer (All Genders)",
+    "company": "Skdse"
+  },
+  "edc1548bdf072e8e59b93dbd28a2e581702ec7b6": {
+    "postedAt": "2026-12-18T18:30:33.509Z",
+    "title": "Senior Accountant (All genders)",
+    "company": "Skdse"
+  },
+  "60956f91a66373489206e3b87af8051d6451a1d7": {
+    "postedAt": "2026-12-18T18:30:33.509Z",
+    "title": "EW Network & Embedded Software Engineer (All Genders)",
+    "company": "Skdse"
+  },
+  "acad111610c45b45ec50090359d1cdb0b0f0c15c": {
+    "postedAt": "2026-12-18T18:30:33.509Z",
+    "title": "Data Operations & Labeling Specialist (All Genders)",
+    "company": "Skdse"
+  },
+  "53ad642e800f4ef48b0429477019fafe38d8627e": {
+    "postedAt": "2026-12-18T18:30:33.509Z",
+    "title": "Senior Media Consultant (Mensch) Gaming & Entertainment",
+    "company": "wppmedia"
+  },
+  "4af70702a512438ab729ce6f908c0f3c040b26bb": {
+    "postedAt": "2026-12-18T18:30:33.509Z",
+    "title": "Senior Media Consultant (Mensch) Finance",
+    "company": "wppmedia"
+  },
+  "dad5e675a262bf81715290f8e042e3b3eba04a6d": {
+    "postedAt": "2026-12-18T18:30:33.509Z",
+    "title": "Senior Data Scientist (Mensch)",
+    "company": "wppmedia"
+  },
+  "7835677ff0800c64aa068ef9f9e180732641a3b2": {
+    "postedAt": "2026-12-18T18:30:33.509Z",
+    "title": "Senior Consultant Data Strategy  (Mensch)",
+    "company": "wppmedia"
+  },
+  "9c70b76ec02fb7b05841a7e972cfda90b44dc840": {
+    "postedAt": "2026-12-18T18:30:33.510Z",
+    "title": "Director Data Strategy (Mensch)",
+    "company": "wppmedia"
+  },
+  "a38a095daf8311f83d575fd44583523ff5060f20": {
+    "postedAt": "2026-12-18T18:30:33.510Z",
+    "title": "Associate Director / Team Lead Media Consulting (Mensch) Gaming & Entertainment",
+    "company": "wppmedia"
+  },
+  "bbfc565fc8c4ee09d414136fd38a75010c61020f": {
+    "postedAt": "2026-12-18T18:30:33.510Z",
+    "title": "Working Student - Quality Management (m/f/d)",
+    "company": "isaraerospace"
+  },
+  "b8173a47bdc2ad2dc61afc427e8eb5b683759b00": {
+    "postedAt": "2026-12-18T18:30:33.510Z",
+    "title": "Working Student - Quality Engineering (m/f/d)",
+    "company": "isaraerospace"
+  },
+  "38b0e6481441fc543fe5680911ac1647e85a7126": {
+    "postedAt": "2026-12-18T18:30:33.510Z",
+    "title": "Senior Safety & Compliance Engineer (f/m/d)",
+    "company": "isaraerospace"
+  },
+  "b27f9466a41280e8bf3a406a1326b2713f26d46a": {
+    "postedAt": "2026-12-18T18:30:33.510Z",
+    "title": "Senior Propulsion Development Engineer (m/f/d)",
+    "company": "isaraerospace"
+  },
+  "c8582f5c1f82e16ce11a70f799f44e7c1fb16280": {
+    "postedAt": "2026-12-18T18:30:33.510Z",
+    "title": "Senior Fluid System Engineer (f/m/d)",
+    "company": "isaraerospace"
+  },
+  "e9a63e1c30675e4724e8b33fe904865a7b0d384a": {
+    "postedAt": "2026-12-18T18:30:33.510Z",
+    "title": "(Senior) Accounts Payable Specialist (f/m/d)",
+    "company": "isaraerospace"
+  },
+  "1456536bc1c119cdd3bff06f842a0ca6c1ab8e2a": {
+    "postedAt": "2026-12-18T18:30:33.510Z",
+    "title": "Director Marketing & Branding (f/m/d)",
+    "company": "isaraerospace"
+  },
+  "f55962dcc5113938bea17fbfd29bfec22c9c323b": {
+    "postedAt": "2026-12-18T18:30:33.511Z",
+    "title": "Working Student Mechanical Engineering - Drone Defense (m/w/d)",
+    "company": "Alpineeagle"
+  },
+  "638bbf3b0d5b9c432f5661017ef62f651c9753f9": {
+    "postedAt": "2026-12-18T18:30:33.511Z",
+    "title": "(Junior) Radar Software Engineer for Drone Systems (m/w/d)",
+    "company": "Alpineeagle"
+  },
+  "2d26ec954dee1692f3f8e60938b0934aafbfeb54": {
+    "postedAt": "2026-12-18T18:30:33.511Z",
+    "title": "(Junior) Embedded Software Engineer – Platform (m/w/d)",
+    "company": "Alpineeagle"
+  },
+  "693e4ed7c9d33a1c4e1bdf04b5c937400d4d6678": {
+    "postedAt": "2026-12-18T18:30:33.511Z",
+    "title": "Full Stack Engineer – Frontend Focus (m/f/d)",
+    "company": "Alpineeagle"
+  },
+  "86364ee658705ee16584ecea8d0df35177392bbc": {
+    "postedAt": "2026-12-18T18:30:33.511Z",
+    "title": "Account Executive, Commercial Accounts",
+    "company": "veeamsoftware"
+  },
+  "3449debe86ad242f44fb804f426811c375b543ff": {
+    "postedAt": "2026-12-18T18:30:33.511Z",
+    "title": "(Senior) Marketing & Communications Manager - Head of Change.org, Germany",
+    "company": "Change.org"
+  },
+  "2bce625275696b049e669a87bcc703c3ff8174bc": {
+    "postedAt": "2026-12-18T18:30:33.511Z",
+    "title": "Projektmanager - QA&RA",
+    "company": "Kijimea"
+  },
+  "78b63215234df4204646a824980cedc6542ec778": {
+    "postedAt": "2026-12-18T18:30:33.511Z",
+    "title": "Engineering Manager (f/m/d)",
+    "company": "bunch"
+  },
+  "ebb0d86f66c0bb07f1acd9f9350944a64d56837f": {
+    "postedAt": "2026-12-18T18:30:33.512Z",
+    "title": "Data Scientist",
+    "company": "Superhuman"
+  },
+  "fc05ab40c111249269e02dad49280557cf8ca187": {
+    "postedAt": "2026-12-18T18:30:33.512Z",
+    "title": "Director Operations – Procurement | Strategischer & Operativer Einkauf (w/m/d)",
+    "company": "enomyc GmbH"
+  },
+  "80030afa1b2499a1029cfc46f4a034dd1b599fa3": {
+    "postedAt": "2026-12-18T18:30:33.512Z",
+    "title": "Account Executive Retail (all genders)",
+    "company": "BSI Software"
+  },
+  "0f3d7efb83c752004980525ec987345c057e8cd4": {
+    "postedAt": "2026-12-18T18:30:33.512Z",
+    "title": "Senior Export Control Manager - Defense (m/f/d)",
+    "company": "TYTAN Technologies GmbH"
+  },
+  "99b1738779fbbaef7b719ef25ed8eb08592257ee": {
+    "postedAt": "2026-12-18T18:30:33.512Z",
+    "title": "📈 Senior Sales Excellence Manager (m|w|d) | Enablement & Coaching",
+    "company": "ANGEHEUERT GmbH"
+  },
+  "41713c02336da5726d6d4cefdd24a4150210c5ee": {
+    "postedAt": "2026-12-18T18:30:33.512Z",
+    "title": "📈 Senior Sales Excellence Manager (m|w|d) 🧩 Enablement & Coaching",
+    "company": "ANGEHEUERT GmbH"
+  },
+  "c0ed3766787963299f5e0bc001751aa446914b1b": {
+    "postedAt": "2026-12-18T18:30:33.512Z",
+    "title": "📈 Senior Sales Excellence Manager (m|w|d) 🧩 Enablement & Coaching",
+    "company": "ANGEHEUERT GmbH"
+  },
+  "e44c6f28e18b23724cba569398204bd0c3d3799c": {
+    "postedAt": "2026-12-18T18:30:33.512Z",
+    "title": "📈 Senior Sales Enablement & Training Manager (m|w|d) 💪 B2B SaaS",
+    "company": "ANGEHEUERT GmbH"
+  },
+  "dd969c9b003e79b0a7cdff7caa3fbe1367219207": {
+    "postedAt": "2026-12-18T18:30:33.512Z",
+    "title": "📈 Senior Sales Enablement & Training Manager (m|w|d) 💪 B2B SaaS",
+    "company": "ANGEHEUERT GmbH"
+  },
+  "3e3d26f11fd3d6a880b1268d862ec6bb7cee0a19": {
+    "postedAt": "2026-12-18T18:30:33.513Z",
+    "title": "Bankkaufmann (m/w/d) für Asset Servicing und Repoting",
+    "company": "Fürst Fugger Privatbank Aktiengesellschaft"
+  },
+  "76428a65aadaa609e2c5f08e70a32f310c26529d": {
+    "postedAt": "2026-12-18T18:30:33.513Z",
+    "title": "AI Engineer / KI-Entwickler (m/w/d)",
+    "company": "actago GmbH"
+  },
+  "5e55f71b2cc12ec5980dbdf61808297fe0ecf995": {
+    "postedAt": "2026-12-18T18:30:33.513Z",
+    "title": "Junior Business Analyst / Functional Consultant Ivalua – SRM & S2C (m/w/d)",
+    "company": "parasus GmbH"
+  },
+  "b93327be5eeb38e4c62759e5ebda57e1a168037f": {
+    "postedAt": "2026-12-18T18:30:33.513Z",
+    "title": "Founder's Associate (m/w/d) | Vollzeit",
+    "company": "PALU"
+  },
+  "f22473e92a2c01593e6b8a0e1bf489838712dc8d": {
+    "postedAt": "2026-12-18T18:30:33.513Z",
+    "title": "Projektmanager Konstruktion / Investrealisierung",
+    "company": "Qemetica Deutschland GmbH"
+  },
+  "6926f935ee7e52d987d380301357ce9afd7b927b": {
+    "postedAt": "2026-12-18T18:30:33.513Z",
+    "title": "Python AI Dev Engineer (Contract)",
+    "company": "Xdesign"
+  },
+  "d1fdff40d32e890ea50e6573ff127ef1c4822e0c": {
+    "postedAt": "2026-12-18T18:30:33.513Z",
+    "title": "Python AI Cloud Engineer (Contract)",
+    "company": "Xdesign"
+  },
+  "fb146f325ba8864ac226fa6335bd49ce5641ee72": {
+    "postedAt": "2026-12-18T18:30:33.513Z",
+    "title": "Principal Software Engineer (Hybrid)",
+    "company": "8Thlightrebuild"
+  },
+  "bdd669d9773031014b0e704fc65460248b124c14": {
+    "postedAt": "2026-12-18T18:30:33.514Z",
+    "title": "Lead Software Engineer (Hybrid)",
+    "company": "8Thlightrebuild"
+  },
+  "ad7d23fa050a159bc844fba1aaf6dcc1ee2cc900": {
+    "postedAt": "2026-12-18T18:30:33.514Z",
+    "title": "Director of Product Development & Strategy",
+    "company": "hellofresh"
+  },
+  "36b1337f9b87aab4a22149b81718971ebce28249": {
+    "postedAt": "2026-12-18T18:30:33.514Z",
+    "title": "Director, Global Logistics Standards",
+    "company": "hellofresh"
+  },
+  "b6adbfa8e33972a17b5b70c30cfe9e9c86c5fdc7": {
+    "postedAt": "2026-12-18T18:30:33.514Z",
+    "title": "Senior Forward Deployed Engineer (Full Stack Engineer)",
+    "company": "databricks"
+  },
+  "f78a1d1bbc33c6dff9bf78bcf94d9253fd081b26": {
+    "postedAt": "2026-12-18T18:30:33.514Z",
+    "title": "Enterprise Sales Director, Retail",
+    "company": "databricks"
+  },
+  "fb993faf6cd1364051e7286e2e00661c25505448": {
+    "postedAt": "2026-12-18T18:30:33.514Z",
+    "title": "Growth Marketing",
+    "company": "Axle Careers"
+  },
+  "0a1f211d9413994677545a8fd46a2a8f738c7f5c": {
+    "postedAt": "2026-12-18T18:30:33.514Z",
+    "title": "Senior Oracle Database Admin",
+    "company": "Verint"
+  },
+  "e48ed741dacd7b83d29a2d1e13166a46a0429c07": {
+    "postedAt": "2026-12-18T18:30:33.514Z",
+    "title": "Senior Research Engineer",
+    "company": "Frontier Health"
+  },
+  "a55ee7593c81cbe6c331b09aa7cc5d0ac140edc5": {
+    "postedAt": "2026-12-18T18:30:33.515Z",
+    "title": "Commercial Lead",
+    "company": "Frontier Health"
+  },
+  "58cd062994441264ed0e8609fffb91689c7d4446": {
+    "postedAt": "2026-12-18T18:30:33.515Z",
+    "title": "Marketing & Growth Lead",
+    "company": "Frontier Health"
+  },
+  "ab99170018ed640e537f2aab745a25f38650d1bc": {
+    "postedAt": "2026-12-18T18:30:33.515Z",
+    "title": "Account Executive",
+    "company": "Frontier Health"
+  },
+  "d253a52932c77fe0ccee91592c5eb995acdd0c59": {
+    "postedAt": "2026-12-18T18:30:33.515Z",
+    "title": "Agentic Sales Specialist",
+    "company": "Swap"
+  },
+  "dd5a50338defb7a89a9f4d42985858fe7398ac76": {
+    "postedAt": "2026-12-18T18:30:33.515Z",
+    "title": "Head of Strategic Projects",
+    "company": "Encord"
+  },
+  "0239ed8c7e1db10a3333cdbd7abce0c169ed7773": {
+    "postedAt": "2026-12-18T18:30:33.515Z",
+    "title": "ABM Manager",
+    "company": "Perk"
+  },
+  "8d54a1667e9ea756445900bcc2583f58f1dce118": {
+    "postedAt": "2026-12-18T18:30:33.515Z",
+    "title": "Senior Email Marketing Manager",
+    "company": "Perk"
+  },
+  "3e1dd372f1464c9e731ecce0219a6864ba01d722": {
+    "postedAt": "2026-12-18T18:30:33.515Z",
+    "title": "Senior Event Manager, Europe",
+    "company": "Perk"
+  },
+  "8d5acdb074e2246879a9abcad2abcd5750f4982e": {
+    "postedAt": "2026-12-18T18:30:33.516Z",
+    "title": "Integrated Marketing Lead",
+    "company": "Lyrebird Health"
+  },
+  "657de14262dc54d5bf9c39f12f7256a09706473e": {
+    "postedAt": "2026-12-18T18:30:33.516Z",
+    "title": "AI Software Engineer",
+    "company": "TrustFlight"
+  },
+  "9efd4b19d03d5ca6ca15ca78f2c6f916383cad42": {
+    "postedAt": "2026-12-18T18:30:33.516Z",
+    "title": "Software Engineer (Application Platform/Tech Lead)",
+    "company": "TrustFlight"
+  },
+  "dc2f8f9c804d99a2840930ef5d08fb2b1b62a181": {
+    "postedAt": "2026-12-18T18:30:33.516Z",
+    "title": "SQL Developer – AI Prompting & Context Engineering",
+    "company": "Bromcom Computers Plc"
+  },
+  "77f385bbd13461b3e0a78ff32c852111259e4e3a": {
+    "postedAt": "2026-12-18T18:30:33.516Z",
+    "title": "PR Account Director",
+    "company": "Ogilvy"
+  },
+  "2844b5e4241d6fd8c9e91b49d7f5324723919b6e": {
+    "postedAt": "2026-12-18T18:30:33.516Z",
+    "title": "Product Manager - UK Emerging Payments",
+    "company": "Form3"
+  },
+  "4f1de2cb172dc5b1d0e726352eb6b0bea3b06b35": {
+    "postedAt": "2026-12-18T18:30:33.516Z",
+    "title": "Senior Associate, Social, UK",
+    "company": "wppmedia"
+  },
+  "e3162e4faee0e119b66712a3f482776420e61bc9": {
+    "postedAt": "2026-12-18T18:30:33.516Z",
+    "title": "Senior Associate, Social - Paid, UK",
+    "company": "wppmedia"
+  },
+  "12e7b40d82b7e917251b5cdc76985c62ce20c458": {
+    "postedAt": "2026-12-18T18:30:33.517Z",
+    "title": "Director, People Partnering, UK (12 Month FTC)",
+    "company": "wppmedia"
+  },
+  "f09806bdaeb86218dea19ce3ab5f7dd95876d055": {
+    "postedAt": "2026-12-18T18:30:33.517Z",
+    "title": "Director, Influencer, EMEA",
+    "company": "wppmedia"
+  },
+  "9fd9757bd0414b292af194c621106877ae0ea2f2": {
+    "postedAt": "2026-12-18T18:30:33.517Z",
+    "title": "Associate Director, Search - Organic, UK",
+    "company": "wppmedia"
+  },
+  "e8e51350c439ddf05dc2486b0eefcc30eace1d4b": {
+    "postedAt": "2026-12-18T18:30:33.517Z",
+    "title": "Associate Director, Creative Strategy – Sports & Entertainment, UK",
+    "company": "wppmedia"
+  },
+  "671d2df67a44d7631cd2414d414ec65c194d9089": {
+    "postedAt": "2026-12-18T18:30:33.517Z",
+    "title": "Lead Enterprise Account Executive, MOD UK&I",
+    "company": "veeamsoftware"
+  },
+  "8c5ef8b5cfe13e7120d4fe27260854d11b704d0f": {
+    "postedAt": "2026-12-18T18:30:33.517Z",
+    "title": "Senior Software Engineer",
+    "company": "dept"
+  },
+  "1f0f6ecc7fd9ea94ecab8478f6de759ba7987bc6": {
+    "postedAt": "2026-12-18T18:30:33.517Z",
+    "title": "AI Engineer Traineeship",
+    "company": "dept"
+  },
+  "fe1cc3d92faef7b230d0b30fc9c74b70e9131363": {
+    "postedAt": "2026-12-18T18:30:33.517Z",
+    "title": "Account Director, Media",
+    "company": "dept"
+  },
+  "6191ab3dba077656f90d6051d9d1e00dd2521d2d": {
+    "postedAt": "2026-12-18T18:30:33.517Z",
+    "title": "Account Director, Creative",
+    "company": "dept"
+  },
+  "c255cb7fd3ef88f75efd0dcad8a1257d187304ed": {
+    "postedAt": "2026-12-18T18:30:33.518Z",
+    "title": "Learning Architect, AI Readiness",
+    "company": "reddit"
+  },
+  "c7184ee783ba28ad900c98342cc7819318c6803c": {
+    "postedAt": "2026-12-18T18:30:33.518Z",
+    "title": "Engineering Manager, Ads Product Catalogs",
+    "company": "reddit"
+  },
+  "5bbe94d50d77c3d524bccb335fd47cd47cd0bc78": {
+    "postedAt": "2026-12-18T18:30:33.518Z",
+    "title": "TPRM Risk Analyst",
+    "company": "Hargreaves Lansdown"
+  },
+  "86522f3c9658f8df64e50e274860aafc6b10e520": {
+    "postedAt": "2026-12-18T18:30:33.518Z",
+    "title": "Cleaning Operative",
+    "company": "Hargreaves Lansdown"
+  },
+  "1a99886d60673d63aebe7456ef656de1ea1f458c": {
+    "postedAt": "2026-12-18T18:30:33.518Z",
+    "title": "Facilities Operative",
+    "company": "Hargreaves Lansdown"
+  },
+  "02eae9980e6c8bffa8e94acfed26def656b51b74": {
+    "postedAt": "2026-12-18T18:30:33.518Z",
+    "title": "TPRM Risk Lead",
+    "company": "Hargreaves Lansdown"
+  },
+  "f5b20b1f3c985595a4c85f3dfde0aab5aef4e17d": {
+    "postedAt": "2026-12-18T18:30:33.518Z",
+    "title": "Lead Business Creation Manager",
+    "company": "Hargreaves Lansdown"
+  },
+  "81a1e790df513524b8158a66b8a30c48726ef3c1": {
+    "postedAt": "2026-12-18T18:30:33.518Z",
+    "title": "Marketing Generalist",
+    "company": "Flow Engineering"
+  },
+  "129093bb14a1e078a682008cd89f1b2562ee51ac": {
+    "postedAt": "2026-12-18T18:30:33.519Z",
+    "title": "Senior Analytics Engineer",
+    "company": "Zable"
+  },
+  "882afc0439e91df6b951db035daa21789456c001": {
+    "postedAt": "2026-12-18T18:30:33.519Z",
+    "title": "Senior Product Manager",
+    "company": "Zable"
+  },
+  "a7c6143b258827dce071caa740c4c33ce0d6051a": {
+    "postedAt": "2026-12-18T18:30:33.519Z",
+    "title": "Data Scientist - UK Cards",
+    "company": "Zable"
+  },
+  "1db726ee0c11322d70c2a5d0b48bbe5cc5532d74": {
+    "postedAt": "2026-12-18T18:30:33.519Z",
+    "title": "Associate Account Manager",
+    "company": "Kayak"
+  },
+  "c361e0978622f0986427e55913bdb396726c13f1": {
+    "postedAt": "2026-12-18T18:30:33.519Z",
+    "title": "Senior Analyst - SE Asia Focus",
+    "company": "Extrac.ai"
+  },
+  "1c08d763bc810c8cde0bdb312fdb0607e7df0110": {
+    "postedAt": "2026-12-18T18:30:33.519Z",
+    "title": "Portfolio Growth Marketing Expert",
+    "company": "Multiplier Holdings"
+  },
+  "1c255bd5984d544e8e8d953b75300e43e5b3db65": {
+    "postedAt": "2026-12-18T18:30:33.519Z",
+    "title": "Software Engineer",
+    "company": "Artefact"
+  },
+  "523c212e6822caf5c3b31c4117bd1ed27b46cdc8": {
+    "postedAt": "2026-12-18T18:30:33.519Z",
+    "title": "AI Applied Engineer",
+    "company": "Artefact"
+  },
+  "21f59f797242d54077d0e81f5f9e8207f1f336ef": {
+    "postedAt": "2026-12-18T18:30:33.520Z",
+    "title": "Director, Global Logistics Standards",
+    "company": "hellofresh"
+  },
+  "47b533ea9150aea9982605b6399581318c9ac8e8": {
+    "postedAt": "2026-12-18T18:30:33.520Z",
+    "title": "Strategic Hunter Account Executive",
+    "company": "databricks"
+  },
+  "2452d6d7f9c8cee02efd15b22b0b164798342338": {
+    "postedAt": "2026-12-18T18:30:33.520Z",
+    "title": "Sr. Manager, Field Engineering - CustomerLake",
+    "company": "databricks"
+  },
+  "f38782f7cc4d862a5def5825b1978df563c56553": {
+    "postedAt": "2026-12-18T18:30:33.520Z",
+    "title": "Account Executive, Mid-Market",
+    "company": "Verint"
+  },
+  "45352bb3cd165d9c9f8a1565e2c8c0b44e4f8933": {
+    "postedAt": "2026-12-18T18:30:33.520Z",
+    "title": "Ingénieur expert réseaux et télécommunications",
+    "company": "SIDEN SIAN NOREADE"
+  },
+  "e4d3e88215f9f11ab389e9e38fcaa498fc48a794": {
+    "postedAt": "2026-12-18T18:30:33.520Z",
+    "title": "Responsable Paie F/H",
+    "company": "Armatis"
+  },
+  "0b0910d3ed658198a62745c76b9ea46dc24790ba": {
+    "postedAt": "2026-12-18T18:30:33.520Z",
+    "title": "Chef d'équipe métreur poseur (68) H/F",
+    "company": "UNAFERM"
+  },
+  "49cadebc1acbcf5639fd14d6ddf503ca506cf13f": {
+    "postedAt": "2026-12-18T18:30:33.520Z",
+    "title": "Métreur Poseur futur Chef d'équipe (25) H/F",
+    "company": "UNAFERM"
+  },
+  "edaa65fa9aca6ae362cd2bf64e87d6203a0cc2f6": {
+    "postedAt": "2026-12-18T18:30:33.521Z",
+    "title": "Métreur Poseur futur Chef d'équipe H/F (77)",
+    "company": "UNAFERM"
+  },
+  "4661f877a950546a2b26a4a336e0f35d685493db": {
+    "postedAt": "2026-12-18T18:30:33.521Z",
+    "title": "Métreur Poseur futur Chef d'équipe H/F (68)",
+    "company": "UNAFERM"
+  },
+  "60a0d0232f4b39990349fda5862b72e69c41a6f2": {
+    "postedAt": "2026-12-18T18:30:33.521Z",
+    "title": "Commercial débutant futur cadre manager (55) H/F",
+    "company": "UNAFERM"
+  },
+  "a67a7c68819a5016be9abb905e9e7c3dd225be38": {
+    "postedAt": "2026-12-18T18:30:33.521Z",
+    "title": "Commercial débutant futur cadre manager (21) H/F",
+    "company": "UNAFERM"
+  },
+  "ab9b3e5fa82649b46fad4bad7df975ccb04c1acb": {
+    "postedAt": "2026-12-18T18:30:33.521Z",
+    "title": "Commercial débutant futur cadre manager (89) H/F",
+    "company": "UNAFERM"
+  },
+  "7865b19be7dd2e1fd585cc5cca78d68d1dce3371": {
+    "postedAt": "2026-12-18T18:30:33.521Z",
+    "title": "Commercial débutant futur cadre manager (51) H/F",
+    "company": "UNAFERM"
+  },
+  "f60d780cd47596067bca8fa78b2009a446d2b452": {
+    "postedAt": "2026-12-18T18:30:33.521Z",
+    "title": "Commercial débutant futur cadre manager (52) H/F",
+    "company": "UNAFERM"
+  },
+  "4092087b254f72a61a572a9d87f35cceb8f9dcd0": {
+    "postedAt": "2026-12-18T18:30:33.521Z",
+    "title": "Commercial débutant futur cadre manager (77) H/F",
+    "company": "UNAFERM"
+  },
+  "7ce5b66f2ce573bebf71772f2f65f469cdef02b5": {
+    "postedAt": "2026-12-18T18:30:33.521Z",
+    "title": "Commercial débutant futur cadre manager (10) H/F",
+    "company": "UNAFERM"
+  },
+  "adffacbc6a49128389cb2bcfd25dba0ec00f1d3d": {
+    "postedAt": "2026-12-18T18:30:33.521Z",
+    "title": "Commercial débutant futur cadre manager (68) H/F",
+    "company": "UNAFERM"
+  },
+  "4d01b4d14cdaef5aa958ad15e6341b9343cdd943": {
+    "postedAt": "2026-12-18T18:30:33.522Z",
+    "title": "Commercial débutant futur cadre manager (71) H/F",
+    "company": "UNAFERM"
+  },
+  "fb58594ded526691eff442360ef85fa06e72f554": {
+    "postedAt": "2026-12-18T18:30:33.522Z",
+    "title": "Commercial débutant futur cadre manager (39) H/F",
+    "company": "UNAFERM"
+  },
+  "04addd5537d5341001c6079d1d745df9a0609d4f": {
+    "postedAt": "2026-12-18T18:30:33.522Z",
+    "title": "Commercial débutant futur cadre manager (67) H/F",
+    "company": "UNAFERM"
+  },
+  "d4f2ab0becff59f0924ba2aff491b2d9de5cf161": {
+    "postedAt": "2026-12-18T18:30:33.522Z",
+    "title": "Commercial débutant futur cadre manager (01) H/F",
+    "company": "UNAFERM"
+  },
+  "212c807b302193d899c5814f0ec43000f3be3697": {
+    "postedAt": "2026-12-18T18:30:33.522Z",
+    "title": "Commercial débutant futur cadre manager (74) H/F",
+    "company": "UNAFERM"
+  },
+  "c5c3a0f0a2df25117054cfcd84ff49a959fb4c82": {
+    "postedAt": "2026-12-18T18:30:33.522Z",
+    "title": "Commercial débutant futur cadre manager (57) H/F",
+    "company": "UNAFERM"
+  },
+  "6643c6aa905b4e0b25ac134ea5655906bcab0254": {
+    "postedAt": "2026-12-18T18:30:33.522Z",
+    "title": "Commercial débutant futur cadre manager (70) H/F",
+    "company": "UNAFERM"
+  },
+  "152c68ec67154e250c9d03147447baa0eefd6074": {
+    "postedAt": "2026-12-18T18:30:33.522Z",
+    "title": "Content Creator - Alternance",
+    "company": "CULINARY AGENCY"
+  },
+  "508623bd18d5ceadbae75701cc13899b9dace702": {
+    "postedAt": "2026-12-18T18:30:33.522Z",
+    "title": "Stage- Assistant Relations Presse & Influence F/H",
+    "company": "Ogilvy"
+  },
+  "29c13ed665b00a9d8b347ed77b9b4eb1bbaf7696": {
+    "postedAt": "2026-12-18T18:30:33.522Z",
+    "title": "Directeur de clientèle/ Account Director F/H",
+    "company": "Ogilvy"
+  },
+  "71f23aef79f1d7794e7b153fcb7fb7546d647abd": {
+    "postedAt": "2026-12-18T18:30:33.523Z",
+    "title": "Business Development Representative",
+    "company": "Dust"
+  },
+  "49ad7f141f1f5edea75cbe9098a5bdb8ae8067e3": {
+    "postedAt": "2026-12-18T18:30:33.523Z",
+    "title": "Partnership Manager - Accountant Sector",
+    "company": "Alan"
+  },
+  "3a5697ec7ba515662149494a9aa407391345479a": {
+    "postedAt": "2026-12-18T18:30:33.523Z",
+    "title": "Video Ads Producer",
+    "company": "Alan"
+  },
+  "a8a636d992300ac5df9eb8112b939482c87d454d": {
+    "postedAt": "2026-12-18T18:30:33.523Z",
+    "title": "Pre-Sales / Sales Engineer",
+    "company": "Alan"
+  },
+  "6e79676e78194a12e437d931041471f7b24626a4": {
+    "postedAt": "2026-12-18T18:30:33.523Z",
+    "title": "Partnership Manager - Accountant Sector",
+    "company": "Alan"
+  },
+  "69f5cfaad070b58a5dd872763c896180e7dbbed4": {
+    "postedAt": "2026-12-18T18:30:33.523Z",
+    "title": "Enterprise Account Executive",
+    "company": "Alan"
+  },
+  "17e1d005767d962c885f30b701c0a79b50fef796": {
+    "postedAt": "2026-12-18T18:30:33.523Z",
+    "title": "Account Executive 🇫🇷 (Small Businesses)",
+    "company": "Alan"
+  },
+  "a73b5c5fe3d33fb3d1339ce536166247d99d920f": {
+    "postedAt": "2026-12-18T18:30:33.523Z",
+    "title": "Account Executive 🇫🇷 (Mid-market)",
+    "company": "Alan"
+  },
+  "ccc5669645d9874c68f1d6d96f0c5626bff2f0d6": {
+    "postedAt": "2026-12-18T18:30:33.523Z",
+    "title": "Key Account Manager 🇫🇷",
+    "company": "Alan"
+  },
+  "2603fd36c57ed6f8ab45cafe3b6c89c540c08779": {
+    "postedAt": "2026-12-18T18:30:33.524Z",
+    "title": "Account Executive 🇫🇷 (Small Businesses)",
+    "company": "Alan"
+  },
+  "09b09592a1d3968913b7d779833008951ede7531": {
+    "postedAt": "2026-12-18T18:30:33.524Z",
+    "title": "Inbound Sales 🇫🇷",
+    "company": "Alan"
+  },
+  "29aa2b6a841bd607f29e6bc60da4323501a956e3": {
+    "postedAt": "2026-12-18T18:30:33.524Z",
+    "title": "Key Account Manager 🇫🇷",
+    "company": "Alan"
+  },
+  "dada0a45d8ba7c3725c69844a66fb58daf3e197b": {
+    "postedAt": "2026-12-18T18:30:33.524Z",
+    "title": "Enterprise Account Executive",
+    "company": "Alan"
+  },
+  "9e1be5b4e288ace5cf55cd23ca8796054f75fe6a": {
+    "postedAt": "2026-12-18T18:30:33.524Z",
+    "title": "Founding Product Marketing - Alan Precision",
+    "company": "Alan"
+  },
+  "29122afac58e6eeb09473f4125f89346d1657364": {
+    "postedAt": "2026-12-18T18:30:33.524Z",
+    "title": "Senior Revenue Ops",
+    "company": "Alan"
+  },
+  "a0d19478db9165f7388bd2b3892d216e9f62e5ba": {
+    "postedAt": "2026-12-18T18:30:33.524Z",
+    "title": "CDD Ingénieur de recherche et innovation réalité étendue XR (H/F)",
+    "company": "CESI"
+  },
+  "1ff98d44d0e4daa752b5ff5ca18938b7d4d879b4": {
+    "postedAt": "2026-12-18T18:30:33.524Z",
+    "title": "Stage recherche réalité étendue XR H/F",
+    "company": "CESI"
+  },
+  "70ba6cb7c8718881e45f24828bd3617274899e8a": {
+    "postedAt": "2026-12-18T18:30:33.524Z",
+    "title": "Senior AI Engineer / GenAI Engineer (m/w/d) - RAG & Azure (Ref.Nr.: 48631)",
+    "company": "Wavestone Germany AG"
+  },
+  "89bed8858dc93a209e0a0d419e7f482503146c1f": {
+    "postedAt": "2026-12-18T18:30:33.525Z",
+    "title": "Robotics & Calibration Engineer",
+    "company": "CDDS AG"
+  },
+  "7b5b52431a6174cd52eb2ea2fd46213e094792f2": {
+    "postedAt": "2026-12-18T18:30:33.525Z",
+    "title": "Senior Consultant Operational Risk (m/w/d) - OpRisk-Methodik, Solvency II & FINMA (Ref.Nr.: 48626)",
+    "company": "Wavestone Germany AG"
+  },
+  "2529e97e11120da8c27bfe235492d0a6aa1a5211": {
+    "postedAt": "2026-12-18T18:30:33.525Z",
+    "title": "Praktikum Projektleitung Marketing/Kommunikation",
+    "company": "PULSCOM !"
+  },
+  "588ce27688ea966187b6059f4696a9cacf15aec8": {
+    "postedAt": "2026-12-18T18:30:33.525Z",
+    "title": "Senior Fullstack Engineer – Java, Angular & GenAI",
+    "company": "PROSTAFF Schweiz GmbH"
+  },
+  "52e132dbc6988f206a482dc576cad23975bca9ae": {
+    "postedAt": "2026-12-18T18:30:33.525Z",
+    "title": "Senior AI Engineer – Python, RAG, Azure & LLMOps",
+    "company": "PROSTAFF Schweiz GmbH"
+  },
+  "d002b7015d68d3f9590dda0bb588ac7f2eb52bb6": {
+    "postedAt": "2026-12-18T18:30:33.525Z",
+    "title": "Head of Product Security (a)",
+    "company": "cyberunity AG"
+  },
+  "433cb42d906477f9030b9ef59ed9b45961dd0170": {
+    "postedAt": "2026-12-18T18:30:33.525Z",
+    "title": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI (Ref.Nr.: 48619)",
+    "company": "Wavestone Germany AG"
+  },
+  "578510d0457c63e0e31ca9592c8c06897dd09d97": {
+    "postedAt": "2026-12-18T18:30:33.525Z",
+    "title": "Senior Expert DLP Security Spezialist (m/w/d) - Incident Management (40-50%) (Ref.Nr.: 48610)",
+    "company": "Wavestone Germany AG"
+  },
+  "375eec7d23f0d4cf5dad28a3e8d22b431b6f7608": {
+    "postedAt": "2026-12-18T18:30:33.526Z",
+    "title": "Senior Java/JEE Entwickler:in",
+    "company": "Coopers Group AG"
+  },
+  "a5c1e1fc5d05fac155b52aca78e9d49edf3167eb": {
+    "postedAt": "2026-12-18T18:30:33.526Z",
+    "title": "Leitung Digital Business 80-100%",
+    "company": "two.jobs"
+  },
+  "a6c5c86c3332f9f8509c72e51ef8c99da835887d": {
+    "postedAt": "2026-12-18T18:30:33.526Z",
+    "title": "Senior Business Analyst (m/w/d) - SAP BW / Data Analytics (Ref.Nr.: 48609)",
+    "company": "Wavestone Germany AG"
+  },
+  "0262edc4ac4480edd7be085de74fd3d4d803cc31": {
+    "postedAt": "2026-12-18T18:30:33.526Z",
+    "title": "Senior Projektleiter (m/w/d) - ICS & Operational Risk (Ref.Nr.: 48608)",
+    "company": "Wavestone Germany AG"
+  },
+  "c2e4538134e2f813a9d360fd7caa5c694894e211": {
+    "postedAt": "2026-12-18T18:30:33.526Z",
+    "title": "Ingénieur Assurance Qualité Fournisseurs – Horlogerie (H/F)",
+    "company": "Enova Consulting"
+  },
+  "3a5dc63732c1e8f1265f3d170cc1a7882bac4736": {
+    "postedAt": "2026-12-18T18:30:33.526Z",
+    "title": "Business Information Security Officer (BISO) (a)",
+    "company": "cyberunity AG"
+  },
+  "bf08fec82b6b65f59c791d7118209387552e9fa1": {
+    "postedAt": "2026-12-18T18:30:33.526Z",
+    "title": "26031 Senior Process Engineer (A)",
+    "company": "Gut Personal Consulting GmbH"
+  },
+  "999710868cfc10fe1ddbac8e4a7c7f256f267479": {
+    "postedAt": "2026-12-18T18:30:33.527Z",
+    "title": "Senior Account Executive, Commercial Accounts",
+    "company": "veeamsoftware"
+  },
+  "0d6bdfffe61bf21b2f833a04fc88b68278bed6de": {
+    "postedAt": "2026-12-18T18:30:33.527Z",
+    "title": "Senior Mechatronics Systems Engineer",
+    "company": "OnTarget Communications"
+  },
+  "ff5ac1364a3e8457f87e2c15b9b4da0a389c7de7": {
+    "postedAt": "2026-12-18T18:30:33.527Z",
+    "title": "Senior .NET Developer",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "08b0ff10ed6c46bc0551216ca8ddcd664c9a4840": {
+    "postedAt": "2026-12-18T18:30:33.527Z",
+    "title": "Senior Java Developer (Performance Focused)",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "88f3f87c7b8bac86123f83b1ec2ff2aedae5f463": {
+    "postedAt": "2026-12-18T18:30:33.527Z",
+    "title": "IoT Embedded Systems Engineer",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "3ee9d697ab2aaf87bcac31ef882d86fa16ace098": {
+    "postedAt": "2026-12-18T18:30:33.527Z",
+    "title": "Consultant in Public Sector",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "98532e51e0f2cf974bf30e497ea901ce1223789b": {
+    "postedAt": "2026-12-18T18:30:33.527Z",
+    "title": "Dynamics 365 CRM Solution Architect",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "5d60f620ab8679f2fd637b9b35df3cf50d588803": {
+    "postedAt": "2026-12-18T18:30:33.527Z",
+    "title": "SAP S/4HANA Solution Architect – Logistics",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "5e8b258caa52fe1078c9bd1108d1a16ef0a78908": {
+    "postedAt": "2026-12-18T18:30:33.527Z",
+    "title": "IT Solution Architect",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "1abda1c6242d264eb05eba813983a9e398007807": {
+    "postedAt": "2026-12-18T18:30:33.527Z",
+    "title": "Software Test Engineer",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "5d1b01bc7cd9651ee613d29dd4ddd9e7f7459b4a": {
+    "postedAt": "2026-12-18T18:30:33.528Z",
+    "title": "Senior Network Engineer",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "c4f23c9e723816335fe6553fa7512b276c5c98d3": {
+    "postedAt": "2026-12-18T18:30:33.528Z",
+    "title": "Senior Java/Angular Engineer",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "1492d06596f52758c95b51760386a5ce9343047e": {
+    "postedAt": "2026-12-18T18:30:33.528Z",
+    "title": "Business Analyst Processes and Data",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "bb9975e83d90bc8dab502c24c4bcdda574488852": {
+    "postedAt": "2026-12-18T18:30:33.528Z",
+    "title": "Solution Architect",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "a578867cac5c3e28a3c7c92298900722bb169ca0": {
+    "postedAt": "2026-12-18T18:30:33.528Z",
+    "title": "Cloud and Platform Engineer",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "35c7311f54c32c605c2e8cf5ab9125487f20b04b": {
+    "postedAt": "2026-12-18T18:30:33.528Z",
+    "title": "Senior Infrastructure Engineer",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "dd82a0fa0331710e8079032bf589bc72c3edd925": {
+    "postedAt": "2026-12-18T18:30:33.528Z",
+    "title": "Interim CTO / COO (m/w/d)",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "09fdfd5fcbcdb14e9cc7a9bd3b0644a6e4b6f10e": {
+    "postedAt": "2026-12-18T18:30:33.529Z",
+    "title": "Head of Indirekter Einkauf – Professional Services (m/w/d)",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "6255793d04c3c52d7e91c87326f578291dd19bd7": {
+    "postedAt": "2026-12-18T18:30:33.529Z",
+    "title": "Senior Network Engineer",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "2b588ed87e56de51c9245ae1b74b9007025ba252": {
+    "postedAt": "2026-12-18T18:30:33.529Z",
+    "title": "Business Analyst, Client Data and Onboarding",
+    "company": "SwissPeak Partners GmbH"
+  },
+  "6f76dac954b0312b4f2fb89230a15b8e207044a1": {
+    "postedAt": "2026-12-18T18:30:33.529Z",
+    "title": "Senior Product Manager",
+    "company": "Finom"
+  },
+  "4f821bad4c8558833817357b132d507fe84505c6": {
+    "postedAt": "2026-12-18T18:30:33.529Z",
+    "title": "Senior Compliance Officer",
+    "company": "Finom"
+  },
+  "e1a793125928a758d04d597926f4e1e220c7f3d9": {
+    "postedAt": "2026-12-18T18:30:33.529Z",
+    "title": "Director, Global Logistics Standards",
+    "company": "hellofresh"
+  },
+  "7af9dafa8576edc50701b9f79a0c2fb00a2321fa": {
+    "postedAt": "2026-12-18T18:30:33.529Z",
+    "title": "Strategic Account Executive, Medtech",
+    "company": "databricks"
+  },
+  "67413d097708709e860676b0626dd49747a56fb8": {
+    "postedAt": "2026-12-18T18:30:33.530Z",
+    "title": "Forward Deployed Engineer - full Stack",
+    "company": "databricks"
+  },
+  "b82e5a88cc69e9f8735a7ff1f3b9197f0c19885b": {
+    "postedAt": "2026-12-18T18:30:33.530Z",
+    "title": "Account Executive - Belgian Market",
+    "company": "Perk"
+  },
+  "a2e716cc950b64e6092b9e26ab3191ca7e43c035": {
+    "postedAt": "2026-12-18T18:30:33.530Z",
+    "title": "Senior logistiek medewerker Meppel",
+    "company": "DPD"
+  },
+  "8e78a3ce22dc30b0143749fe46425998ae0b0ea4": {
+    "postedAt": "2026-12-18T18:30:33.530Z",
+    "title": "Senior logistiek medewerker",
+    "company": "DPD"
+  },
+  "1d7c838989715f4913c6f54a2a2ef1394ca0b456": {
+    "postedAt": "2026-12-18T18:30:33.530Z",
+    "title": "Meewerkend teamleider Dagcentrum gehandicaptenzorg – Amsterdam-Noord",
+    "company": "Cordaan"
+  },
+  "ba9d7a466ee2cfddf5e25b23e330ff8aec943fe5": {
+    "postedAt": "2026-12-18T18:30:33.530Z",
+    "title": "Test Engineer",
+    "company": "Payter B.V."
+  },
+  "dc39959e5d57d70516394289f1a48039f0b316c6": {
+    "postedAt": "2026-12-18T18:30:33.530Z",
+    "title": "Senior (Key) Account Executive – CSP, Utilities & Datacenter",
+    "company": "Nomios"
+  },
+  "1081b98e6ffd982d362e7bfd3553c49fb4cbd2b2": {
+    "postedAt": "2026-12-18T18:30:33.531Z",
+    "title": "Architect (with experience in Taiwanese projects)",
+    "company": "MVRDV"
+  },
+  "aff5a0203f43422bff842ddff7f560fd8dc9c620": {
+    "postedAt": "2026-12-18T18:30:33.531Z",
+    "title": "AI Engineer Traineeship",
+    "company": "dept"
+  },
+  "af34bb5f3c50e4eee977e4123cca8125000773c7": {
+    "postedAt": "2026-12-18T18:30:33.531Z",
+    "title": "Engineering Manager, Ads Product Catalogs",
+    "company": "reddit"
+  },
+  "becdd04a1e0c397d59a0554d502fcff6b56a012c": {
+    "postedAt": "2026-12-18T18:30:33.531Z",
+    "title": "Senior Consultant Energietransitie (Publieke fikser)",
+    "company": "Berenschot Groep B.V."
+  },
+  "c62cf7269da0b42963d744bb35989beff5e78036": {
+    "postedAt": "2026-12-18T18:30:33.531Z",
+    "title": "Projectsecretaresse Business & Data Solutions",
+    "company": "Berenschot Groep B.V."
+  },
+  "d24d6c6146bd203b8ffd3dcb25c5b5252059ddcd": {
+    "postedAt": "2026-12-18T18:30:33.531Z",
+    "title": "Tech Lead – Terminal.exe",
+    "company": "All Your BI"
   }
 }
