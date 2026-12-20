@@ -1,294 +1,4 @@
 {
-  "3d8272fed03a674996d28f265104582631dd593e": {
-    "postedAt": "2026-09-21T01:58:59.502Z",
-    "title": "Senior .NET Software Engineer",
-    "company": "OkWhen"
-  },
-  "353cd40b8a3b6dc65ed66f8a4ff1c5c26fbb0c07": {
-    "postedAt": "2026-09-21T01:58:59.503Z",
-    "title": "Frontend Engineer",
-    "company": "Bjak"
-  },
-  "27b1c6eefa61c026bbc5126bfd963073701f6eb8": {
-    "postedAt": "2026-09-21T01:58:59.503Z",
-    "title": "Backend Software Engineer",
-    "company": "Airspace Link"
-  },
-  "e884476286a6a2b91860086bdd4d4e4e8f341cac": {
-    "postedAt": "2026-09-21T01:58:59.504Z",
-    "title": "Senior Java Fullstack Developer (m/w/d)",
-    "company": "virtual7 GmbH"
-  },
-  "393f25f024dce91cd0d65296e47a7179b3208433": {
-    "postedAt": "2026-09-21T01:58:59.505Z",
-    "title": "Senior Accountant",
-    "company": "Rivada Space Networks Gmbh"
-  },
-  "94c0f097e7f435c5a9dc71aca1b543877c1da19b": {
-    "postedAt": "2026-09-21T01:58:59.505Z",
-    "title": "Working Student Sales Support (m/f/d)",
-    "company": "Checkmk GmbH"
-  },
-  "bb46adaa530dbfd3ffcb659a820e0d1f3571ed59": {
-    "postedAt": "2026-09-21T01:58:59.505Z",
-    "title": "Teamlead Software Development (m/f/d)",
-    "company": "Checkmk GmbH"
-  },
-  "4b6e2cfb10a47980c14e08b8be3249350b217870": {
-    "postedAt": "2026-09-21T01:58:59.506Z",
-    "title": "Werkstudent*In Data & Automation (M/W/D)",
-    "company": "Ramp106 Gmbh"
-  },
-  "0aa621731c51e8e63a10df7d39625bca23d63a11": {
-    "postedAt": "2026-09-21T01:58:59.506Z",
-    "title": "PRODUCT MANAGER*IN (m/w/d) FESTIVAL & EVENTS",
-    "company": "Ramp106 Gmbh"
-  },
-  "c063b2635561c21c3d63ab81d863adb523a48997": {
-    "postedAt": "2026-09-21T01:58:59.506Z",
-    "title": "Praktikant*In (M/W/D) E-Mail Marketing, Crm & Performance Marketing",
-    "company": "Ramp106 Gmbh"
-  },
-  "68d877ef7c64296434fa8787df08d8df538fc762": {
-    "postedAt": "2026-09-21T01:58:59.506Z",
-    "title": "JUNIOR PRODUCT MANAGER*IN (m/w/d) FESTIVAL & EVENTS",
-    "company": "Ramp106 Gmbh"
-  },
-  "36237c1a4519d064f1cb3887d411b7be506b0f6a": {
-    "postedAt": "2026-09-21T01:58:59.507Z",
-    "title": "DATA ENGINEER*IN (m/w/d)",
-    "company": "Ramp106 Gmbh"
-  },
-  "f635398666b6733b4efe7a9adffb8f55d82ad7e0": {
-    "postedAt": "2026-09-21T01:58:59.507Z",
-    "title": "ANALYTICS ENGINEER*IN (m/w/d)",
-    "company": "Ramp106 Gmbh"
-  },
-  "fb0b0e452ddff08b828ef5f46911874288279957": {
-    "postedAt": "2026-09-21T01:58:59.507Z",
-    "title": "(Senior) Marketing Operations Manager*In (M/W/D) Crm, Growth, Hubspot",
-    "company": "Ramp106 Gmbh"
-  },
-  "b8f7a63e583597df464bd94ccfa90642bf0ddcfb": {
-    "postedAt": "2026-09-21T01:58:59.507Z",
-    "title": "(SENIOR) ACCOUNT MANAGER*IN (m/w/d)",
-    "company": "Ramp106 Gmbh"
-  },
-  "2d452162a23a076ee3395b340d5abc7bab07ff23": {
-    "postedAt": "2026-09-21T01:58:59.507Z",
-    "title": "Senior Fullstack Entwickler PHP/Laravel (m/w/d) - Remote, 4-Tage-Woche",
-    "company": "Händlerbund Management AG"
-  },
-  "77140d047f565de1a6566d333b83efc92f8ff100": {
-    "postedAt": "2026-09-21T01:58:59.508Z",
-    "title": "(Senior) Business Analyst (m/w/d) - Banking / Insurance",
-    "company": "Globalct"
-  },
-  "53fe8046cb112c51f48814ec17349423e63fe9eb": {
-    "postedAt": "2026-09-21T01:58:59.508Z",
-    "title": "Senior Microsoft Dynamics 365 Business Central Specialist (gn)",
-    "company": "Workidentity"
-  },
-  "3608a4f71536283257fa02d723fcde4ff6b1be4c": {
-    "postedAt": "2026-09-21T01:58:59.508Z",
-    "title": "Senior IT Security Administrator (gn)",
-    "company": "Workidentity"
-  },
-  "6d3b6c8f32c96f8fba145b00ed5e61c467626ede": {
-    "postedAt": "2026-09-21T01:58:59.508Z",
-    "title": "Senior IT & OT Systems Specialist (gn)",
-    "company": "Workidentity"
-  },
-  "078a7f761dff4bccd9dae52e0745d627bdeb35d7": {
-    "postedAt": "2026-09-21T01:58:59.509Z",
-    "title": "Senior Cloud Engineer (gn)",
-    "company": "Workidentity"
-  },
-  "6637461b02a6b2f513fd7324ee500aa34716d540": {
-    "postedAt": "2026-09-21T01:58:59.509Z",
-    "title": "Network & Infrastructure Engineer (gn)",
-    "company": "Workidentity"
-  },
-  "c206d95592031c5c7d363bf7df5b2c1e0a1569dc": {
-    "postedAt": "2026-09-21T01:58:59.509Z",
-    "title": "IT-Security Engineer (gn)",
-    "company": "Workidentity"
-  },
-  "8568e9f2c7b01b0ddda06d0673b90be66d958dd7": {
-    "postedAt": "2026-09-21T01:58:59.509Z",
-    "title": "IT Infrastructure Engineer (gn)",
-    "company": "Workidentity"
-  },
-  "44a1a206bf0e32e20c1131dac0ef619d045625cd": {
-    "postedAt": "2026-09-21T01:58:59.509Z",
-    "title": "Senior Finanzbuchhalter (m/w/d)",
-    "company": "Ee Fabrik"
-  },
-  "663309a188b99a6a2960a4e4608a686fba0582e3": {
-    "postedAt": "2026-09-21T01:58:59.510Z",
-    "title": "Embedded Software Engineer IoT & Connectivity (m/w/d)",
-    "company": "Wirelane"
-  },
-  "d381f83fe97fbcb3d3e2b09bc2672d5f527a2212": {
-    "postedAt": "2026-09-21T01:58:59.510Z",
-    "title": "Lead Product Engineer (a)",
-    "company": "Meondi"
-  },
-  "b247c21f7abc447794edb661c08d145916f54e27": {
-    "postedAt": "2026-09-21T01:58:59.510Z",
-    "title": "Berater digitale Produktentwicklung & AI (a)",
-    "company": "Meondi"
-  },
-  "f6ac0ce22a7f75a5b747b2d37071f06032131514": {
-    "postedAt": "2026-09-21T01:58:59.510Z",
-    "title": "Project Manager or Project Officer Biomass Value Chains (f/m/d)",
-    "company": "Agora Thinktanks"
-  },
-  "2833c2bcd58b92785c5dd51fff91cc882c7978ed": {
-    "postedAt": "2026-09-21T01:58:59.511Z",
-    "title": "Senior Quality Engineer (m/f/d)",
-    "company": "isaraerospace"
-  },
-  "8c2ae2aee948b35a7f9f68e674168498c6432c6d": {
-    "postedAt": "2026-09-21T01:58:59.511Z",
-    "title": "Account Executive, Enterprise Sales - DACH",
-    "company": "pendo"
-  },
-  "6f74c48af3c9b14f6d3c6763123bba80fab8d212": {
-    "postedAt": "2026-09-21T01:58:59.511Z",
-    "title": "Senior Consultant (m/w/d)",
-    "company": "European IT Consultancy EITCO GmbH"
-  },
-  "7ec5e63bab67776bbcc11548d0eb4631854a8f92": {
-    "postedAt": "2026-09-21T01:58:59.511Z",
-    "title": "Division Director arveo services (m/w/d)",
-    "company": "European IT Consultancy EITCO GmbH"
-  },
-  "6a6c02751dba46e38775ca7e7319a1f36e292120": {
-    "postedAt": "2026-09-21T01:58:59.511Z",
-    "title": "DevOps Engineer Application Management Services (m/w/d)",
-    "company": "European IT Consultancy EITCO GmbH"
-  },
-  "2bad5366c12982990fc1e7478347ef0340d0a0d1": {
-    "postedAt": "2026-09-21T01:58:59.512Z",
-    "title": "Senior Business Operations Manager (m/w/d)",
-    "company": "LANCH"
-  },
-  "588a52d7f65adeff040466f1b31790aa33f2263e": {
-    "postedAt": "2026-09-21T01:58:59.512Z",
-    "title": "Produktentwickler:in (w/m/d)",
-    "company": "emma & noah GmbH"
-  },
-  "fce454b209159a8d846c838109316c98c22a91aa": {
-    "postedAt": "2026-09-21T01:58:59.512Z",
-    "title": "Strategy Manager Krankentransport (m/w/d) – Business Development & Go-to-Market",
-    "company": "DMRZ"
-  },
-  "7e392217a831dab6a3c36b3066b4402fdaeac98b": {
-    "postedAt": "2026-09-21T01:58:59.512Z",
-    "title": "Werkstudent (m/w/d) RevOps / Sales Operations - voll remote",
-    "company": "Digital Career Institute"
-  },
-  "bb83f614434da9134b965287f39e89557c4f173b": {
-    "postedAt": "2026-09-21T01:58:59.512Z",
-    "title": "Trainer / Subject Matter Expert – Digital Business Fundamentals (m/w/d) - 100% remote",
-    "company": "Digital Career Institute"
-  },
-  "4b083e124c1560cbbf08a60a3b1336056cde62d5": {
-    "postedAt": "2026-09-21T01:58:59.513Z",
-    "title": "Senior Scaled Enablement Manager (m/w/d)",
-    "company": "Maltego"
-  },
-  "1c9231b4a617b20d93c306848a120c20a47b4ba5": {
-    "postedAt": "2026-09-21T01:58:59.513Z",
-    "title": "Account Executive - Mittelstand (Remote in Germany)",
-    "company": "Everbridge"
-  },
-  "37bfef957424719894c0074116b571b45724a4fe": {
-    "postedAt": "2026-09-21T01:58:59.513Z",
-    "title": "Commercial Senior Manager, Expansion Markets",
-    "company": "eucalyptus"
-  },
-  "0915a011546f0b15b7c3f55acc3f02f0e7f72e93": {
-    "postedAt": "2026-09-21T01:58:59.513Z",
-    "title": "Software Engineer",
-    "company": "Ping Identity"
-  },
-  "73d0abc12201f55d3106ce6976b58b853f738783": {
-    "postedAt": "2026-09-21T01:58:59.513Z",
-    "title": "People Operations Lead",
-    "company": "Goodlord"
-  },
-  "f417e2983cfad19ea910ee216c1e1987ba4bd38f": {
-    "postedAt": "2026-09-21T01:58:59.513Z",
-    "title": "Senior Research Associate",
-    "company": "More In Common"
-  },
-  "d20fc1cbe8419842f246e641b6351fa40b78124e": {
-    "postedAt": "2026-09-21T01:58:59.513Z",
-    "title": "Business Development Manager (AI Data Solutions)",
-    "company": "TransPerfect"
-  },
-  "b4294a3498eb207dfc3d75971c19da19ae10da4e": {
-    "postedAt": "2026-09-21T01:58:59.514Z",
-    "title": "Business Development Manager - AI Data Solutions (Paris)",
-    "company": "TransPerfect"
-  },
-  "03782fb54899b520f8fd3c780eb82fc12f55279f": {
-    "postedAt": "2026-09-21T01:58:59.514Z",
-    "title": "Director, Business Development - TransPerfect Life Sciences",
-    "company": "TransPerfect"
-  },
-  "798ad3f64150a80c2c98e3fba5a815a9ad6d136b": {
-    "postedAt": "2026-09-21T01:58:59.514Z",
-    "title": "Director, Business Development - Corporate Division",
-    "company": "TransPerfect"
-  },
-  "9588321709e0755573f7e6d64640121a5e511d71": {
-    "postedAt": "2026-09-21T01:58:59.514Z",
-    "title": "Sterling Account Executive",
-    "company": "TransPerfect"
-  },
-  "64b6d135650b0d28f642cea358732892de423565": {
-    "postedAt": "2026-09-21T01:58:59.514Z",
-    "title": "Sterling Account Executive",
-    "company": "TransPerfect"
-  },
-  "439afb034340f4a0a6a06314dd0d49209997ddf3": {
-    "postedAt": "2026-09-21T01:58:59.515Z",
-    "title": "Director of Strategic Accounts (Paris)",
-    "company": "TransPerfect"
-  },
-  "20d6ea34698735b9eb3c8cce250cd239e3d778bc": {
-    "postedAt": "2026-09-21T01:58:59.515Z",
-    "title": "Director, Business Development",
-    "company": "TransPerfect"
-  },
-  "3193b46b750c3b3fff61d5172a287c6d910c90af": {
-    "postedAt": "2026-09-21T01:58:59.515Z",
-    "title": "Marketing Manager - Partner Engagement & Advocacy",
-    "company": "Treatwell"
-  },
-  "e4a2788cb179deee2ccf009aea0fe5703e731e41": {
-    "postedAt": "2026-09-21T01:58:59.515Z",
-    "title": "Marketing Lead - B2B",
-    "company": "Treatwell"
-  },
-  "89f75f9b0c8d81341322f64ba3cc2dce3c98c140": {
-    "postedAt": "2026-09-21T01:58:59.515Z",
-    "title": "Head of Growth Marketing & GTM",
-    "company": "Treatwell"
-  },
-  "4a01c4441730d7b93ba7de541f3cf6d03b5c6efc": {
-    "postedAt": "2026-09-21T01:58:59.516Z",
-    "title": "AI scientist for Quantum Computing (Massy)",
-    "company": "Quandela"
-  },
-  "f2268d48013c6ab652e3267c1165720846807bef": {
-    "postedAt": "2026-09-21T01:58:59.516Z",
-    "title": "Retail Manager - Travel Retail, Northern Europe",
-    "company": "Charlotte Tilbury"
-  },
   "3ec838c7365dbda99c69cd29804820d0e1619bc5": {
     "postedAt": "2026-09-21T23:41:11.698Z",
     "title": "Senior Site Reliability Engineer / SRE – Kubernetes & Hybrid Cloud (m/f/d)",
@@ -220528,5 +220238,760 @@
     "postedAt": "2026-12-19T23:38:54.012Z",
     "title": "Sustainability Compliance Manager",
     "company": "Skynrg"
+  },
+  "1035755f34887b63e3445d6c9d3417c867d95cb0": {
+    "postedAt": "2026-12-20T08:52:27.672Z",
+    "title": "People Operations Lead",
+    "company": "HighLevel"
+  },
+  "60c5d1b8f24b8863daf577a7d1307706beb2d88b": {
+    "postedAt": "2026-12-20T08:52:27.672Z",
+    "title": "AI Solutions Specialist Editor",
+    "company": "Thomson Reuters"
+  },
+  "382b5f14aecd399da0d5d2400ffe2910febb9dbd": {
+    "postedAt": "2026-12-20T08:52:27.673Z",
+    "title": "Senior Recruiter",
+    "company": "Directive"
+  },
+  "421504996ca3c5c899e273601cec14a496b91e75": {
+    "postedAt": "2026-12-20T08:52:27.673Z",
+    "title": "Product Manager",
+    "company": "Super Dispatch"
+  },
+  "14a1c68e42939838727d6978571350b3b213dcd6": {
+    "postedAt": "2026-12-20T08:52:27.673Z",
+    "title": "Senior Manager, Technical Accounting",
+    "company": "NielsenIQ"
+  },
+  "c0fc55c37ee2427ee00449fbaaa5b4b50e124cc6": {
+    "postedAt": "2026-12-20T08:52:27.673Z",
+    "title": "Enterprise Account Executive - United Kingdom",
+    "company": "ClickHouse"
+  },
+  "1d6cd2c636ef6874b9ba13043746f4b4a3b00908": {
+    "postedAt": "2026-12-20T08:52:27.673Z",
+    "title": "Strategic Account Executive - United Kingdom",
+    "company": "ClickHouse"
+  },
+  "ab68447de37a8b0351b89cfd4544da7349c6f48e": {
+    "postedAt": "2026-12-20T08:52:27.674Z",
+    "title": "Enterprise Account Executive - Netherlands",
+    "company": "ClickHouse"
+  },
+  "ae87d91688186a200927fe9f4e9899bc5bb6bfe9": {
+    "postedAt": "2026-12-20T08:52:27.674Z",
+    "title": "Senior Business Engineer - Ads",
+    "company": "Reddit"
+  },
+  "82a27b32746eace2169ecab3abd09b267dbc9fa9": {
+    "postedAt": "2026-12-20T08:52:27.674Z",
+    "title": "Lifecycle Value Manager, Metca",
+    "company": "Everpure"
+  },
+  "dfcdc168ffeeb3508db7a43477b4805a72866f7f": {
+    "postedAt": "2026-12-20T08:52:27.674Z",
+    "title": "AMER: Senior Analyst Relations Manager",
+    "company": "Algolia"
+  },
+  "83071e473ed8728621f9040e998dee80d413da1b": {
+    "postedAt": "2026-12-20T08:52:27.675Z",
+    "title": "IT & Compliance Operations Lead",
+    "company": "Ethena"
+  },
+  "091c542e6b93daf6469698ba85bc703c7df333ea": {
+    "postedAt": "2026-12-20T08:52:27.675Z",
+    "title": "Senior Accounting Manager",
+    "company": "Lemnis"
+  },
+  "299815bfe1818b0ac98ac9b59efd08cdb5dac67c": {
+    "postedAt": "2026-12-20T08:52:27.675Z",
+    "title": "Project Coordinator",
+    "company": "VergeSense"
+  },
+  "b11b43cdf638bcfe7ea4a81a2deb50213b8ce294": {
+    "postedAt": "2026-12-20T08:52:27.675Z",
+    "title": "Director of M&A Accounting and Integration",
+    "company": "Karman Space & Defense"
+  },
+  "3be3534421320cb1c3e84ae054305e59b574b9c7": {
+    "postedAt": "2026-12-20T08:52:27.675Z",
+    "title": "Advanced Support Lead",
+    "company": "Cloudbeds"
+  },
+  "cf2bc33067316226be07e0bc78742a39b2e8a97d": {
+    "postedAt": "2026-12-20T08:52:27.677Z",
+    "title": "Hardware Test Engineer (m/f/d)",
+    "company": "Agilerobotsse"
+  },
+  "8ae5d306d78215dda865853f3a16e52893438eac": {
+    "postedAt": "2026-12-20T08:52:27.677Z",
+    "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+    "company": "ecosio"
+  },
+  "af2abc7403cb51970a406e113487e98789a4c982": {
+    "postedAt": "2026-12-20T08:52:27.677Z",
+    "title": "Regional Sales Director",
+    "company": "gitlab"
+  },
+  "28dd05478cc99c1f4a493c2d23270a8f286d8ab5": {
+    "postedAt": "2026-12-20T08:52:27.678Z",
+    "title": "(Senior) QA Engineer - Mobile (x/f/m)",
+    "company": "dkbcodefactory"
+  },
+  "e649091b8812f0993a734d1943dbc6ea910ce264": {
+    "postedAt": "2026-12-20T08:52:27.678Z",
+    "title": "(Senior) QA Engineer - Backend (x/f/m)",
+    "company": "dkbcodefactory"
+  },
+  "191ba3a2d5bb5496240ca743d5eaec5d863fad17": {
+    "postedAt": "2026-12-20T08:52:27.678Z",
+    "title": "Tax and Accuonting Team Assistant (m/w/d)",
+    "company": "bunch"
+  },
+  "8c43aacf6001425b18d18e40ded01f626e9b5a95": {
+    "postedAt": "2026-12-20T08:52:27.678Z",
+    "title": "Team Assistant - Tax and Accounting (f/m/d)",
+    "company": "bunch"
+  },
+  "b6deaf2f28a30456a09b5a936f802cc946f7e5f9": {
+    "postedAt": "2026-12-20T08:52:27.678Z",
+    "title": "Software Engineer, Intern, Summer 2027",
+    "company": "Superhuman"
+  },
+  "8e053c761b32036cad33f47b41a6de1a121819d0": {
+    "postedAt": "2026-12-20T08:52:27.679Z",
+    "title": "Web Analytics & Marketing Technology Lead (w/m/d)",
+    "company": "Enpal"
+  },
+  "56ad1e6b9301242c6a69c0714ff5b19ea01131af": {
+    "postedAt": "2026-12-20T08:52:27.679Z",
+    "title": "Senior Growth Development Manager:in (w/m/d)",
+    "company": "Enpal"
+  },
+  "a286eb3cbab729946d1282a740c39ced9db6c376": {
+    "postedAt": "2026-12-20T08:52:27.679Z",
+    "title": "Tecnichal Communications Expert (w/m/d)",
+    "company": "Enpal"
+  },
+  "bbe1c8454d7a23c5a551439a46fbaf7ee6ac753d": {
+    "postedAt": "2026-12-20T08:52:27.679Z",
+    "title": "Go-to-Market Manager:in – Commercial Energy Solutions (w/m/d)",
+    "company": "Enpal"
+  },
+  "119763dd97642cecab45d2b2a886f624f8c483e8": {
+    "postedAt": "2026-12-20T08:52:27.680Z",
+    "title": "Strategic Account Manager Public Sector (m/w/d)",
+    "company": "virtual7 GmbH"
+  },
+  "332fde171e9fd15b87cb26587eb4ce05417d330b": {
+    "postedAt": "2026-12-20T08:52:27.680Z",
+    "title": "Werkstudent IT-System-Management / IT & Business (m/w/d)",
+    "company": "OctoGate IT Security Systems GmbH"
+  },
+  "c8a419d17dc54a0ac45616c7a9a2d8cf5f43ccd6": {
+    "postedAt": "2026-12-20T08:52:27.680Z",
+    "title": "Digitalisierungs-Lotse/-Lotsin (m/w/d)",
+    "company": "Project Bay Workation Hotel UG (haftungsbeschränkt)"
+  },
+  "7d26c6e5343f6e6602919c8d17706edb47510f55": {
+    "postedAt": "2026-12-20T08:52:27.680Z",
+    "title": "Social Media Manager m/w/d",
+    "company": "Evolution AI"
+  },
+  "c59ffad7e647bfdc6e7ea8b66bccfa53a9c40f7c": {
+    "postedAt": "2026-12-20T08:52:27.680Z",
+    "title": "Social Media Manager - Remote - Quereinsteiger",
+    "company": "Evolution AI"
+  },
+  "131c953134577f091121225b4da690f2ce147b80": {
+    "postedAt": "2026-12-20T08:52:27.681Z",
+    "title": "Staff AI Engineer, Grafana AI/ML | Germany | Remote",
+    "company": "grafanalabs"
+  },
+  "1cf151ddfe70bad1a53fee9b53e7a05fff4e9cb4": {
+    "postedAt": "2026-12-20T08:52:27.681Z",
+    "title": "Senior Technical Program Manager, Solutions",
+    "company": "planetlabs"
+  },
+  "0d59d9b9960a33fae2b4bf7f0999af383d019b30": {
+    "postedAt": "2026-12-20T08:52:27.681Z",
+    "title": "Senior Product Manager, Sovereign & Hybrid Deployments",
+    "company": "planetlabs"
+  },
+  "91d2106a525d20b766a25c30fdb869aaba40ee58": {
+    "postedAt": "2026-12-20T08:52:27.681Z",
+    "title": "Security Compliance Architect",
+    "company": "planetlabs"
+  },
+  "af7a47f557281d3e1de64c71291354a221720d4f": {
+    "postedAt": "2026-12-20T08:52:27.681Z",
+    "title": "Technical Recruiter",
+    "company": "intercom"
+  },
+  "7d9370ce93448c0681ddec2e39f883282bddc6b4": {
+    "postedAt": "2026-12-20T08:52:27.682Z",
+    "title": "CRM Content Assistant – Working Student",
+    "company": "wolt"
+  },
+  "010477bb085369cb391db7bcd793cff5a1690d01": {
+    "postedAt": "2026-12-20T08:52:27.682Z",
+    "title": "Senior Performance Marketing Manager B2B (f/m/x)",
+    "company": "Auto1Group"
+  },
+  "b75cfb3a1f19dad78375844a117af98dcc98b16b": {
+    "postedAt": "2026-12-20T08:52:27.682Z",
+    "title": "Security Engineer – Offensive Automation & WAF (m/f/d)",
+    "company": "Auto1Group"
+  },
+  "5d85b771358196e12088e71c81c848712194b7e8": {
+    "postedAt": "2026-12-20T08:52:27.682Z",
+    "title": "Security Engineer – Detection & Response (m/f/d)",
+    "company": "Auto1Group"
+  },
+  "0a0b8527c3ec51c35904c06e7dacf56705df8cb5": {
+    "postedAt": "2026-12-20T08:52:27.682Z",
+    "title": "Security Engineer – Cloud Security & Vulnerability Management (m/f/d)",
+    "company": "Auto1Group"
+  },
+  "afc297d0407d038d68e4e36f1dfe6ac8be44d248": {
+    "postedAt": "2026-12-20T08:52:27.683Z",
+    "title": "Data Protection and Compliance Consultant (m/f/d)",
+    "company": "commercetools"
+  },
+  "ca1e272e79adbf09b232922e0f121c1fd5e1355e": {
+    "postedAt": "2026-12-20T08:52:27.683Z",
+    "title": "Product Owner – Trust Services (eIDAS2, EUDI Wallet & Trust Platform) (f/m/d)",
+    "company": "idnow"
+  },
+  "a4817d3e986330c04f6e43ff4748073fd1d51b5e": {
+    "postedAt": "2026-12-20T08:52:27.683Z",
+    "title": "Enterprise Account Executive - DACH",
+    "company": "Clickup"
+  },
+  "42fe99ae7c72c645cf4ebfd7abc7bf408ee4a9f4": {
+    "postedAt": "2026-12-20T08:52:27.683Z",
+    "title": "Senior Customer Success Manager - DACH",
+    "company": "Saviynt"
+  },
+  "696cefc464414da9d960072782e5cef7aaa0f4f0": {
+    "postedAt": "2026-12-20T08:52:27.683Z",
+    "title": "(Senior) Business Development Manager (m/f/x)",
+    "company": "FINN"
+  },
+  "caf2c8d2dba010fc675f0e876fd85b766105ba44": {
+    "postedAt": "2026-12-20T08:52:27.683Z",
+    "title": "Working Student - Brand Communications",
+    "company": "Clovirtualfashion"
+  },
+  "5427924abcf71a91fe993b63446198b05b2dd657": {
+    "postedAt": "2026-12-20T08:52:27.684Z",
+    "title": "Senior Product Owner/ Forward Deployed Executive - AI Delivery",
+    "company": "Provectus"
+  },
+  "05b220c3b12ecac48474ee734482951fefda0508": {
+    "postedAt": "2026-12-20T08:52:27.684Z",
+    "title": "Senior CQV Engineer",
+    "company": "Cagents"
+  },
+  "2e146f08353eb90795aa41e2710d5c7cca3df93d": {
+    "postedAt": "2026-12-20T08:52:27.684Z",
+    "title": "Sales Account Executive",
+    "company": "Appsamurai"
+  },
+  "2de08399b607d6f21496f94442b5d82afc08cf4d": {
+    "postedAt": "2026-12-20T08:52:27.684Z",
+    "title": "Software Engineer/Architect",
+    "company": "orcristtechnologies"
+  },
+  "543d180c95660d42a547470a423cffa4771d4646": {
+    "postedAt": "2026-12-20T08:52:27.685Z",
+    "title": "Data Platform Engineer",
+    "company": "orcristtechnologies"
+  },
+  "d98b4ae02f901c8078e9f522528d2542ba7e6987": {
+    "postedAt": "2026-12-20T08:52:27.685Z",
+    "title": "Senior System Engineer (Storage Virtualization Team)",
+    "company": "Nebius"
+  },
+  "5bd561dbfc5f1292c555f77aba085a23545f8f86": {
+    "postedAt": "2026-12-20T08:52:27.685Z",
+    "title": "Lead Software Engineer (YDB Team)",
+    "company": "Nebius"
+  },
+  "5e4e123b995cad62177ffdd2e56817ad9e2fb9cd": {
+    "postedAt": "2026-12-20T08:52:27.685Z",
+    "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+    "company": "ElevenLabs"
+  },
+  "67ef097d927e176ddadf742b3d5420f916eea758": {
+    "postedAt": "2026-12-20T08:52:27.685Z",
+    "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+    "company": "ElevenLabs"
+  },
+  "39b070a5342d0bea140c7ef3beff9c0a310e4d5a": {
+    "postedAt": "2026-12-20T08:52:27.686Z",
+    "title": "Customer Success Partnerships Manager",
+    "company": "Pencil"
+  },
+  "8942e4d4cf2604057d1ab88e04c6c0db287834a0": {
+    "postedAt": "2026-12-20T08:52:27.686Z",
+    "title": "Client Delivery Lead - German Speaking (m/w/d)",
+    "company": "Kraken"
+  },
+  "64feab6ba57260523e4e0b1cc369f5ecf43544ee": {
+    "postedAt": "2026-12-20T08:52:27.686Z",
+    "title": "PR & Communications Manager - Germany",
+    "company": "Cohere"
+  },
+  "1569b666a345072a953d2809186bd4cb49555213": {
+    "postedAt": "2026-12-20T08:52:27.686Z",
+    "title": "PR and Brand Manager",
+    "company": "Almedia"
+  },
+  "cfbb385241216056fd33359eb981e6286efee3a4": {
+    "postedAt": "2026-12-20T08:52:27.686Z",
+    "title": "GTM Lead Germany",
+    "company": "Parallel"
+  },
+  "54fa7012df7af726a1566d810cc479c6b1385f25": {
+    "postedAt": "2026-12-20T08:52:27.687Z",
+    "title": "Product Designer",
+    "company": "Knowunity GmbH"
+  },
+  "602430480a2e51a86e8d8b1cddbe76f66d3f451f": {
+    "postedAt": "2026-12-20T08:52:27.687Z",
+    "title": "Solutions Architect",
+    "company": "Vmlenterprisesolutions"
+  },
+  "5467b028869a6c46e91061397d12b43804692d56": {
+    "postedAt": "2026-12-20T08:52:27.687Z",
+    "title": "Solutions Architect",
+    "company": "Vmlenterprisesolutions"
+  },
+  "60f6747c4ac484ae6cdb4ca3a9a6cc98ef869f92": {
+    "postedAt": "2026-12-20T08:52:27.687Z",
+    "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+    "company": "ecosio"
+  },
+  "8d183cd4d45c6bea846e5e2c2a018eb4c39a79dc": {
+    "postedAt": "2026-12-20T08:52:27.687Z",
+    "title": "Senior Marketing Specialist, EMEA Growth (Spanish speaking)",
+    "company": "opentable"
+  },
+  "308259d926393800f9d51043d2fa182acd5ed5eb": {
+    "postedAt": "2026-12-20T08:52:27.688Z",
+    "title": "Senior Professional Services Project Manager (EMEA)",
+    "company": "gitlab"
+  },
+  "df7cab335bcbe2029068f024ab71c8fd22d53fe5": {
+    "postedAt": "2026-12-20T08:52:27.688Z",
+    "title": "Regional Director - Public Sector, UK/I",
+    "company": "gitlab"
+  },
+  "a79b1aa5e2d36f25a73cf5430dff150a4c205b25": {
+    "postedAt": "2026-12-20T08:52:27.688Z",
+    "title": "Engineering Manager, SSCS: Supply Chain",
+    "company": "gitlab"
+  },
+  "103fbd2da8fa3769086b06b279327bbe5209738f": {
+    "postedAt": "2026-12-20T08:52:27.688Z",
+    "title": "Solutions Engineer",
+    "company": "incident.io"
+  },
+  "4a20c317dcc08fde673e6f25f1e9558273fc0f78": {
+    "postedAt": "2026-12-20T08:52:27.688Z",
+    "title": "Visual Designer",
+    "company": "Strava"
+  },
+  "c356af9963a2cadd76d8de67f34d8f45bbe373ad": {
+    "postedAt": "2026-12-20T08:52:27.689Z",
+    "title": "Legal Data Specialist",
+    "company": "Legora"
+  },
+  "a76b58526a49aa19d95b33926f0a31625551a085": {
+    "postedAt": "2026-12-20T08:52:27.689Z",
+    "title": "Legal Data Associate",
+    "company": "Legora"
+  },
+  "7fc1e3efc2a849671dc0b29c3123ca0bd8f0d0d5": {
+    "postedAt": "2026-12-20T08:52:27.689Z",
+    "title": "Engineering Manager - Product Engineering",
+    "company": "Legora"
+  },
+  "286286618e89fa55e6fea46d2845abeed600d62b": {
+    "postedAt": "2026-12-20T08:52:27.689Z",
+    "title": "Senior Campaign Manager (Temp Contract)",
+    "company": "Pleo"
+  },
+  "3a1066edb926ff0775aa761f7147cfb7681db077": {
+    "postedAt": "2026-12-20T08:52:27.689Z",
+    "title": "Product manager, energy management",
+    "company": "Watershed"
+  },
+  "0896cef5cbaff59929058e659e5b4485285827ad": {
+    "postedAt": "2026-12-20T08:52:27.690Z",
+    "title": "Sales Manager - Enterprise",
+    "company": "Wordsmith"
+  },
+  "782c7d519661d9783df34cd94717c391aff7b161": {
+    "postedAt": "2026-12-20T08:52:27.690Z",
+    "title": "Head of Capital",
+    "company": "Relay"
+  },
+  "8fa05f3b364fddb859e9268e4ec5fb82e12e67ac": {
+    "postedAt": "2026-12-20T08:52:27.690Z",
+    "title": "Staff AI Engineer, Grafana AI/ML | United Kingdom | Remote",
+    "company": "grafanalabs"
+  },
+  "01a16df05b2488bec488dec2656b49a8277b6280": {
+    "postedAt": "2026-12-20T08:52:27.690Z",
+    "title": "Senior AI Engineer",
+    "company": "Map"
+  },
+  "87bda4d06c341f9771fdb6116c537d73a81e5b62": {
+    "postedAt": "2026-12-20T08:52:27.690Z",
+    "title": "Senior Business Development Manager - FSI",
+    "company": "Nexgencloud"
+  },
+  "b408ae5a6ecd7b88d6f86400a66021cb6028386b": {
+    "postedAt": "2026-12-20T08:52:27.691Z",
+    "title": "Head of Sales - AI Natives",
+    "company": "Nexgencloud"
+  },
+  "fc697227a43649b577ed127f0127cd10b8d79ac7": {
+    "postedAt": "2026-12-20T08:52:27.691Z",
+    "title": "Technical Recruiter",
+    "company": "intercom"
+  },
+  "28f9a61374d56c99a10c9a0baff24d787f972b16": {
+    "postedAt": "2026-12-20T08:52:27.691Z",
+    "title": "Solutions Architect",
+    "company": "intercom"
+  },
+  "c97805aaf6328daab660a881d9c6f1def94e6fba": {
+    "postedAt": "2026-12-20T08:52:27.691Z",
+    "title": "Senior Customer Education Manager, Live Programs",
+    "company": "intercom"
+  },
+  "1554445ecce4cc4445030066d3413ab35cc5eca3": {
+    "postedAt": "2026-12-20T08:52:27.691Z",
+    "title": "Senior Application Security Engineer",
+    "company": "intercom"
+  },
+  "b78ffcf3a2b6ba3b7c32581e96ee0885be4ca9ba": {
+    "postedAt": "2026-12-20T08:52:27.691Z",
+    "title": "Principal Consultant - Technical Implementations",
+    "company": "onetrust"
+  },
+  "7e2b7cca94b46418421ef26aa45a16f85d78ff66": {
+    "postedAt": "2026-12-20T08:52:27.692Z",
+    "title": "Solutions Engineer - Pre Sales",
+    "company": "hyperexponential"
+  },
+  "92348b05767da66490939020c2069474105201c8": {
+    "postedAt": "2026-12-20T08:52:27.692Z",
+    "title": "Lead Data Scientist",
+    "company": "Faculty"
+  },
+  "c2d935334e856d79344b7dd14284e129317fbb43": {
+    "postedAt": "2026-12-20T08:52:27.692Z",
+    "title": "Senior Data Scientist",
+    "company": "Faculty"
+  },
+  "ef3c580e59d08016c158fc99c40490488ded6f84": {
+    "postedAt": "2026-12-20T08:52:27.692Z",
+    "title": "Senior Bids Manager",
+    "company": "Faculty"
+  },
+  "8956b7835caf8502a40d5cdadb3f335cdd5a9410": {
+    "postedAt": "2026-12-20T08:52:27.692Z",
+    "title": "Sales Director",
+    "company": "Faculty"
+  },
+  "27cf31054b882243654ffb789afb9c836d41a9d8": {
+    "postedAt": "2026-12-20T08:52:27.693Z",
+    "title": "Senior Product Manager, Software Delivery",
+    "company": "Comind"
+  },
+  "1115a207e323ff59efff2b219fcd2de3661c906b": {
+    "postedAt": "2026-12-20T08:52:27.693Z",
+    "title": "Founding Engineer",
+    "company": "True Talent Solutions Partners"
+  },
+  "0f6164a5f73417df0a5eebdcb80a4bc16d91528e": {
+    "postedAt": "2026-12-20T08:52:27.693Z",
+    "title": "Technical Support Engineer (EMEA)",
+    "company": "LangChain"
+  },
+  "69e06e507f9a99657527727521feeb00c0de6f70": {
+    "postedAt": "2026-12-20T08:52:27.693Z",
+    "title": "Senior Sales & Renewals Specialist (German Speaker)",
+    "company": "Gettyimages"
+  },
+  "4935cb272a2587666213d082ecc16829798fd3b1": {
+    "postedAt": "2026-12-20T08:52:27.693Z",
+    "title": "Director, Global Field Operations",
+    "company": "Sonarsource"
+  },
+  "8fd51c36069eb90c609330aabf1904746bd2a3c7": {
+    "postedAt": "2026-12-20T08:52:27.694Z",
+    "title": "Principal Software Engineer",
+    "company": "Legend"
+  },
+  "be7c06de59042648468347336bcb3dd9fe4e5d93": {
+    "postedAt": "2026-12-20T08:52:27.694Z",
+    "title": "Senior System Engineer (Storage Virtualization Team)",
+    "company": "Nebius"
+  },
+  "5d9c174461f5cd0e98885a20f801b01092902913": {
+    "postedAt": "2026-12-20T08:52:27.694Z",
+    "title": "Lead Software Engineer (YDB Team)",
+    "company": "Nebius"
+  },
+  "9785b4ff03edc30e2fda1c00e764e32c30f61509": {
+    "postedAt": "2026-12-20T08:52:27.694Z",
+    "title": "Senior Manager, Product Strategy & Operations, DashOS",
+    "company": "Deliveroo"
+  },
+  "b81ec9608a7adf51b1996be5b85303655eec7830": {
+    "postedAt": "2026-12-20T08:52:27.694Z",
+    "title": "Enterprise Account Executive",
+    "company": "Kernel"
+  },
+  "47bee1da09b82cb523a1bc875bc59bd3ff7e42eb": {
+    "postedAt": "2026-12-20T08:52:27.695Z",
+    "title": "Mid-Market Account Executive",
+    "company": "Kernel"
+  },
+  "61987eef345a581f1a935c2f7f93e0c2b1f80e6b": {
+    "postedAt": "2026-12-20T08:52:27.695Z",
+    "title": "Senior People Partner – Product & Functions",
+    "company": "M Kopa"
+  },
+  "0fa18ec346e9f3a7b1344fe71e2b2688439e90b4": {
+    "postedAt": "2026-12-20T08:52:27.695Z",
+    "title": "Head of Engineering - Optimisation & Control",
+    "company": "Kraken"
+  },
+  "91d0f2322f533a8a9d3bdfe07814d5538edbfc56": {
+    "postedAt": "2026-12-20T08:52:27.695Z",
+    "title": "Director of Operations",
+    "company": "Freetrade"
+  },
+  "44641e5fc42fb93231a948b2735ca663620cf631": {
+    "postedAt": "2026-12-20T08:52:27.695Z",
+    "title": "Account Executive (Inbound)",
+    "company": "Fundingcircle"
+  },
+  "128d6400adfabca8df604ad0a391ea029f234b22": {
+    "postedAt": "2026-12-20T08:52:27.696Z",
+    "title": "Account Executive",
+    "company": "9Fin"
+  },
+  "b8b670b28d48e87b694e6140b332dcd4112b52b7": {
+    "postedAt": "2026-12-20T08:52:27.696Z",
+    "title": "Security Engineer - AppSec and IAM",
+    "company": "shifttechnology"
+  },
+  "14af7fbeaeddc42aca07eb74d8d7f8e82b1d45d9": {
+    "postedAt": "2026-12-20T08:52:27.696Z",
+    "title": "Partnership Associate (Intern)",
+    "company": "Strava"
+  },
+  "5477b64b031fc0e7f99b3e110c85539c10963654": {
+    "postedAt": "2026-12-20T08:52:27.696Z",
+    "title": "Bid & Tender Manager",
+    "company": "Alan"
+  },
+  "5708c80c27ba1f7557af30dc0e0fc2b784616b87": {
+    "postedAt": "2026-12-20T08:52:27.696Z",
+    "title": "Sales Team Lead (BDR / Small / Mid-market)",
+    "company": "Alan"
+  },
+  "04f79da7e9f1cc10712fee977dd2441114094cf6": {
+    "postedAt": "2026-12-20T08:52:27.696Z",
+    "title": "Sales Team Lead (BDR / Small / Mid-market)",
+    "company": "Alan"
+  },
+  "e2cddb31680374c8382ff8377533e9356e9c146c": {
+    "postedAt": "2026-12-20T08:52:27.697Z",
+    "title": "Senior accountant",
+    "company": "Alan"
+  },
+  "ec1fa5904146cb281e43955984245e00cab2dd25": {
+    "postedAt": "2026-12-20T08:52:27.697Z",
+    "title": "Legal & Compliance Ops",
+    "company": "Alan"
+  },
+  "f5126d62b8f78525449e015a051df95681bb9bf0": {
+    "postedAt": "2026-12-20T08:52:27.697Z",
+    "title": "Médecin Généraliste - Alan Précision 🩸",
+    "company": "Alan"
+  },
+  "66e0c9eb857e39dec0c30692edd7f9910fe79d69": {
+    "postedAt": "2026-12-20T08:52:27.697Z",
+    "title": "STAGE - Juriste - droit des affaires -  Avril 2027 H/F",
+    "company": "FLEURY MICHON"
+  },
+  "aa603244dd4e5fe6623093ae47a4e120a8ebb320": {
+    "postedAt": "2026-12-20T08:52:27.697Z",
+    "title": "Product Owner – Trust Services (eIDAS2, EUDI Wallet & Trust Platform) (f/m/d)",
+    "company": "idnow"
+  },
+  "93a72674b81ae3339371365131c3a92ffef6fe16": {
+    "postedAt": "2026-12-20T08:52:27.697Z",
+    "title": "Senior Forward Deployed Engineer",
+    "company": "Owkin"
+  },
+  "19c3c3fe2a475ef1d09f4ccc7aba155140f1c2d0": {
+    "postedAt": "2026-12-20T08:52:27.698Z",
+    "title": "Ingénieur Agronome /nouvelle aquitaine",
+    "company": "NEXORIA TALENT"
+  },
+  "c68973bbedda4cba9ff8762421b03b9fbd4130b0": {
+    "postedAt": "2026-12-20T08:52:27.698Z",
+    "title": "Ingénieur Agronome /pays de la loire",
+    "company": "NEXORIA TALENT"
+  },
+  "d24a697b459ff6bc1865fe9719cd562d92605e5a": {
+    "postedAt": "2026-12-20T08:52:27.698Z",
+    "title": "ingénieur agronome /angers",
+    "company": "NEXORIA TALENT"
+  },
+  "9f65f3a4a9c0790d6c6079eaeb467572b6e2905a": {
+    "postedAt": "2026-12-20T08:52:27.698Z",
+    "title": "Director of Agronomy",
+    "company": "GENOMINES"
+  },
+  "802a24004e2923e7b6e1c27dcc975ba5ad4d50b6": {
+    "postedAt": "2026-12-20T08:52:27.698Z",
+    "title": "Engineering Manager - Anti-Fraud & Compliance",
+    "company": "Brevo"
+  },
+  "c00e779aaad5f4d7d9bc0022cb975bbc48115811": {
+    "postedAt": "2026-12-20T08:52:27.698Z",
+    "title": "Key Account Manager - Secteur Home Art De La Table - CDI (F/H/X)",
+    "company": "Veepee"
+  },
+  "b9788de31604ac4a922bb6159f30c33a0515c1a0": {
+    "postedAt": "2026-12-20T08:52:27.699Z",
+    "title": "Group Financial Controller",
+    "company": "Ami"
+  },
+  "fd950cc76fcee413f53fc39facca42635db660de": {
+    "postedAt": "2026-12-20T08:52:27.699Z",
+    "title": "Machine Learning Engineer Intern",
+    "company": "Noialabs"
+  },
+  "93244c4533dd703749bc7bec65f0a0dd7a04a217": {
+    "postedAt": "2026-12-20T08:52:27.699Z",
+    "title": "Product Designer",
+    "company": "Parallel"
+  },
+  "ac99a55850b518b82efbd821306727010a29b8f9": {
+    "postedAt": "2026-12-20T08:52:27.699Z",
+    "title": "Engineering Manager",
+    "company": "Parallel"
+  },
+  "ce752d822de02bea18322deda732f495247cad10": {
+    "postedAt": "2026-12-20T08:52:27.699Z",
+    "title": "Ingénieur Fabrication / Adjoint Responsable Fabrication – Chaudronnerie Nucléaire (H/F)",
+    "company": "EXOCETH CONSULTING"
+  },
+  "e55ddb5ba13bbcdd487cee3534b55e07fc1a77b2": {
+    "postedAt": "2026-12-20T08:52:27.700Z",
+    "title": "Senior Site Reliability Engineer - Code Security",
+    "company": "Sonarsource"
+  },
+  "dd766da0f571c6303d50a05dcf930eee5fde9ac6": {
+    "postedAt": "2026-12-20T08:52:27.700Z",
+    "title": "Mid-Market Account Executive - France",
+    "company": "Sonarsource"
+  },
+  "007c06310d1fab8a3c95b6f99fbb97a308084cc1": {
+    "postedAt": "2026-12-20T08:52:27.700Z",
+    "title": "Engineering Manager - Code Security",
+    "company": "Sonarsource"
+  },
+  "e6854d21c699f7990d046dc417446e382aff9503": {
+    "postedAt": "2026-12-20T08:52:27.700Z",
+    "title": "Lead Software Engineer (YDB Team)",
+    "company": "Nebius"
+  },
+  "68f8ea5df079e192204f676676bb343d487c6b95": {
+    "postedAt": "2026-12-20T08:52:27.700Z",
+    "title": "Senior Product Manager, Sovereign & Hybrid Deployments",
+    "company": "planetlabs"
+  },
+  "ce6836018b5e829f63f272f54860b9e0a24d1745": {
+    "postedAt": "2026-12-20T08:52:27.701Z",
+    "title": "Python Backend Engineer",
+    "company": "Teampicnic"
+  },
+  "d76e7fdf913e7627f7325af89287fa3af7c8aec0": {
+    "postedAt": "2026-12-20T08:52:27.701Z",
+    "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
+    "company": "Nebius"
+  },
+  "47cf6ab5846bbe805706acde6cb7e95353d4dfaa": {
+    "postedAt": "2026-12-20T08:52:27.701Z",
+    "title": "Senior Systems Software Engineer, GPU Compute",
+    "company": "Nebius"
+  },
+  "6750d9a8074063b94914383fcd4f8ed906c0e2b6": {
+    "postedAt": "2026-12-20T08:52:27.701Z",
+    "title": "Senior System Engineer (Storage Virtualization Team)",
+    "company": "Nebius"
+  },
+  "30f135333f33dfa2fa82b2b2d8f8f4fa0cc18219": {
+    "postedAt": "2026-12-20T08:52:27.701Z",
+    "title": "Lead Software Engineer (YDB Team)",
+    "company": "Nebius"
+  },
+  "edc089be00c1ec58b479c697e94276f2b258e370": {
+    "postedAt": "2026-12-20T08:52:27.702Z",
+    "title": "Afstudeerstage Systems & Control - Slimme wisselverwarming",
+    "company": "Movares"
+  },
+  "8a755bbe703881475faae4bc0c64905270ba3775": {
+    "postedAt": "2026-12-20T08:52:27.702Z",
+    "title": "Senior Regulatory Affairs Engineer",
+    "company": "Luke Recruitment"
+  },
+  "53e72224f8a9798f1cef8fd25279885bc9b98f21": {
+    "postedAt": "2026-12-20T08:52:27.702Z",
+    "title": "Principal Software Security Architect",
+    "company": "BeyondTrust"
+  },
+  "9c5435b2c4794d31e15fc528dc883d6f3601d039": {
+    "postedAt": "2026-12-20T08:52:27.702Z",
+    "title": "Senior Manager, Network Medical Economics",
+    "company": "Oscar Health"
+  },
+  "dcc1196dcc8b4fcb874108d8e5045ef0792ec67f": {
+    "postedAt": "2026-12-20T08:52:27.703Z",
+    "title": "Senior Commercial Account Manager",
+    "company": "Salesloft"
+  },
+  "681570f8985173276ff8249159a76736d99d9ac8": {
+    "postedAt": "2026-12-20T08:52:27.703Z",
+    "title": "Senior Product Builder - Talent Pool",
+    "company": "Wrike"
+  },
+  "3978ae8a0ca5d66b228fc046265f1bc125f8dcd1": {
+    "postedAt": "2026-12-20T08:52:27.703Z",
+    "title": "Growth Engineer",
+    "company": "Ritual"
+  },
+  "0c74721ef98827a9520c22f11be548d51cd33e2e": {
+    "postedAt": "2026-12-20T08:52:27.703Z",
+    "title": "Frontend Engineer",
+    "company": "Ritual"
+  },
+  "fd29d82d00c5a40feed9e9d27165ee3aaa751cad": {
+    "postedAt": "2026-12-20T08:52:27.703Z",
+    "title": "Software Engineer II - Full Stack (Remote Eligible)",
+    "company": "Smartsheet"
   }
 }
