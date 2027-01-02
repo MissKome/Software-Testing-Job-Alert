@@ -1,659 +1,4 @@
 {
-  "839a1183c9e2dbee7b57c2c27a52b25da45f889c": {
-    "title": "Software Developer (m/w/d)",
-    "company": "freedos IT GmbH",
-    "locationRaw": "Karlsruhe",
-    "url": "https://www.arbeitnow.com/jobs/companies/freedos-it-gmbh/software-developer-karlsruhe-482349",
-    "categories": [
-      "Onsite",
-      "Mid-level",
-      "DevOps",
-      "Mobile",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T11:00:46.000Z"
-  },
-  "64235f43fc8cd8c6b87bd2b05df27a4f7bdba243": {
-    "title": "Praktikum/Werkstudium - Design (m/w/d)",
-    "company": "prepmymeal GmbH",
-    "locationRaw": "Frankfurt am Main",
-    "url": "https://www.arbeitnow.com/jobs/companies/prepmymeal-gmbh/praktikum-werkstudium-design-frankfurt-am-main-82430",
-    "categories": [
-      "Onsite",
-      "Mid-level",
-      "Product / Design"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T10:30:58.000Z"
-  },
-  "8ef0e681e8aaac6dc15beaf4e35079c749f7b3c5": {
-    "title": "Senior Product Developer APP (m/w/d)",
-    "company": "TEVEO GmbH",
-    "locationRaw": "Ansbach",
-    "url": "https://www.arbeitnow.com/jobs/companies/teveo-gmbh/senior-product-developer-app-ansbach-143536",
-    "categories": [
-      "Onsite",
-      "Junior",
-      "Mid-level",
-      "Senior",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T10:30:57.000Z"
-  },
-  "2c33930258ef02f9696eebdd5d61122940e93fdd": {
-    "title": "Data Engineer (m/f/d)",
-    "company": "Superchat",
-    "locationRaw": "Berlin",
-    "url": "https://www.arbeitnow.com/jobs/companies/superchat/data-engineer-berlin-308621",
-    "categories": [
-      "Onsite",
-      "Mid-level",
-      "QA / Testing",
-      "Data / Analytics",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T10:30:57.000Z"
-  },
-  "85fc231dad78f93296524fb505744c3b923f60f6": {
-    "title": "KI-Spezialist (m/w/d) - Prompt Engineering & ChatGPT, 100 % remote",
-    "company": "Mentify Learn GmbH",
-    "locationRaw": "Landshut",
-    "url": "https://www.arbeitnow.com/jobs/companies/mentify-learn-gmbh/ki-spezialist-prompt-engineering-chatgpt-100-remote-landshut-296909",
-    "categories": [
-      "Remote",
-      "Europe",
-      "Mid-level",
-      "Data / Analytics"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T10:30:57.000Z"
-  },
-  "8c2d76aa79fd0a49594c5bd528a861d0ffd75638": {
-    "title": "Senior Android Engineer - Kotlin (m|w|d)",
-    "company": "idealo internet GmbH",
-    "locationRaw": "Berlin",
-    "url": "https://www.arbeitnow.com/jobs/companies/idealo-internet-gmbh/senior-android-engineer-kotlin-mwd-berlin-125503",
-    "categories": [
-      "Onsite",
-      "Senior",
-      "Frontend",
-      "Backend",
-      "Mobile",
-      "Product / Design",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T10:20:10.000Z"
-  },
-  "94d128b00579aad702b293dc0dcac7b1b63e9fdb": {
-    "title": "Data Architect (m/w/d)",
-    "company": "True Talent Solutions Partners",
-    "locationRaw": "Sankt Georgen im Schwarzwald",
-    "url": "https://www.arbeitnow.com/jobs/companies/true-talent-solutions-partners/data-architect-sankt-georgen-im-schwarzwald-246484",
-    "categories": [
-      "Hybrid",
-      "Europe",
-      "Mid-level",
-      "Data / Analytics"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:40:13.000Z"
-  },
-  "93b3f39f64a7bbe5f26240df0db7e66081f3c21e": {
-    "title": "IT-Systemadministrator (m/w/d)",
-    "company": "Mars Holding GmbH",
-    "locationRaw": "Nürnberg, Bayern, Deutschland",
-    "url": "https://www.arbeitnow.com/jobs/companies/mars-holding-gmbh/it-systemadministrator-nurnberg-58315",
-    "categories": [
-      "Remote",
-      "Mid-level",
-      "Mobile"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:31:33.000Z"
-  },
-  "31901179eb9756240aeaf86cf66a54af36f6a6da": {
-    "title": "Agentic AI Software Engineer",
-    "company": "Machine Learning Reply",
-    "locationRaw": "Munich, Bayern, Germany",
-    "url": "https://www.arbeitnow.com/jobs/companies/machine-learning-reply/agentic-ai-software-engineer-munich-404140",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Senior",
-      "QA / Testing",
-      "Backend",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:31:28.000Z"
-  },
-  "5cbfa97a0bc5798cd68bcdf928bb5970df8d5d9a": {
-    "title": "Machine Learning Consultant (m/w/d)",
-    "company": "Machine Learning Reply",
-    "locationRaw": "Munich, Bayern, Germany",
-    "url": "https://www.arbeitnow.com/jobs/companies/machine-learning-reply/machine-learning-consultant-munich-422779",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Mid-level",
-      "QA / Testing",
-      "Data / Analytics"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:31:28.000Z"
-  },
-  "fd7fbfd28b99518db4a8a18218a388e5191c9732": {
-    "title": "Senior Media Buyer (m/f/d) - Meta Ads",
-    "company": "We Love X GmbH",
-    "locationRaw": "Berlin",
-    "url": "https://www.arbeitnow.com/jobs/companies/we-love-x-gmbh/senior-media-buyer-meta-ads-berlin-449395",
-    "categories": [
-      "Onsite",
-      "Senior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:30:54.000Z"
-  },
-  "4c72a550ead02c77b018a88c185705abe87bd8c3": {
-    "title": "Senior Paid Social Manager / Media Buyer (Meta & TikTok) (m/f/d)",
-    "company": "We Love X GmbH",
-    "locationRaw": "Berlin",
-    "url": "https://www.arbeitnow.com/jobs/companies/we-love-x-gmbh/senior-paid-social-manager-media-buyer-meta-tiktok-berlin-181704",
-    "categories": [
-      "Onsite",
-      "Senior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:30:54.000Z"
-  },
-  "ca57300dc17976bfbeae9b4af1b4db2fdf555d8f": {
-    "title": "Werkstudent (m/w/d) Computer Vision & Machine Learning",
-    "company": "Sightwise GmbH",
-    "locationRaw": "Hanover",
-    "url": "https://www.arbeitnow.com/jobs/companies/sightwise-gmbh/werkstudent-computer-vision-machine-learning-hanover-155631",
-    "categories": [
-      "Remote",
-      "Hybrid",
-      "Europe",
-      "Mid-level",
-      "Full-stack",
-      "Data / Analytics"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:01:04.000Z"
-  },
-  "bd7bfa301d1f2a9ffcc521bb284c2c62d22c495e": {
-    "title": "Senior Software Entwickler/in (m/w/d) - Finance",
-    "company": "Polarstern Experts",
-    "locationRaw": "Hanover",
-    "url": "https://www.arbeitnow.com/jobs/companies/polarstern-experts/senior-software-entwickler-in-finance-hanover-105038",
-    "categories": [
-      "Remote",
-      "Senior",
-      "Frontend",
-      "Full-stack"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T08:31:02.000Z"
-  },
-  "05fb09ce5d8af2b6e43540c83718e91cd85a57a0": {
-    "title": "Unity Entwickler (m/w/d)",
-    "company": "Quantumfrog GmbH",
-    "locationRaw": "Oldenburg",
-    "url": "https://www.arbeitnow.com/jobs/companies/quantumfrog-gmbh/unity-entwickler-oldenburg-11210",
-    "categories": [
-      "Onsite",
-      "Mid-level",
-      "Product / Design"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T08:30:59.000Z"
-  },
-  "79e38481e5655a2aaf573931de33f583fa851822": {
-    "title": "Product Designer UX/UI (m/w/d), Teil- oder Vollzeit, Remote",
-    "company": "AZAV Pilot",
-    "locationRaw": "Berlin",
-    "url": "https://www.arbeitnow.com/jobs/companies/azav-pilot/product-designer-ux-ui-teil-oder-vollzeit-remote-berlin-492788",
-    "categories": [
-      "Remote",
-      "Mid-level",
-      "Product / Design"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T08:30:59.000Z"
-  },
-  "0b89dbfb836d2d4e598d085a54760a14e8b3e962": {
-    "title": "Design Engineer (m/w/d), Teil- oder Vollzeit, Remote",
-    "company": "AZAV Pilot",
-    "locationRaw": "Berlin",
-    "url": "https://www.arbeitnow.com/jobs/companies/azav-pilot/design-engineer-teil-oder-vollzeit-remote-berlin-52039",
-    "categories": [
-      "Remote",
-      "Mid-level",
-      "Frontend",
-      "Backend",
-      "Product / Design",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T08:30:59.000Z"
-  },
-  "817d280ef370350b70f4d3c668e03a4affa91139": {
-    "title": "Compliance and Quality Coordinator (FTC)",
-    "company": "Clark Germany GmbH",
-    "locationRaw": "Bristol",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/clark-germany-gmbh/compliance-and-quality-coordinator-ftc-bristol-66137",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Senior",
-      "QA / Testing"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T11:00:45.000Z"
-  },
-  "b6461e25efdca28e6b95bb741ab2ce2f8eff87d4": {
-    "title": "Sr. Infrastructure Security Engineer",
-    "company": "Xai",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/xai/sr-infrastructure-security-engineer-london-32574",
-    "categories": [
-      "Hybrid",
-      "UK",
-      "Senior",
-      "IT / Security",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:55:20.000Z"
-  },
-  "07d4ddeff84eab44a66f8f310f59bf2b5a1eeda0": {
-    "title": "Software Engineer II - Athlete Performance",
-    "company": "Hudl",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/hudl/software-engineer-ii-athlete-performance-london-261812",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Mid-level",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:55:19.000Z"
-  },
-  "c70a3e561135e82a0fbc54881830173b19abe87c": {
-    "title": "Senior Software Engineer, Training & Experimentation",
-    "company": "Lightningai",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/lightningai/senior-software-engineer-training-experimentation-london-105969",
-    "categories": [
-      "Onsite",
-      "UK",
-      "USA",
-      "Senior",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:55:18.000Z"
-  },
-  "908ce18ca66cd92ded779a6729abdfd9d473472f": {
-    "title": "Senior Software Engineer, Agents",
-    "company": "Lightningai",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/lightningai/senior-software-engineer-agents-london-486517",
-    "categories": [
-      "Onsite",
-      "UK",
-      "USA",
-      "Senior",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:55:18.000Z"
-  },
-  "5b8e708a670fd3f6ddbe7809052ea3ac376fbb10": {
-    "title": "Product Engineer",
-    "company": "Lightningai",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/lightningai/product-engineer-london-57190",
-    "categories": [
-      "Onsite",
-      "UK",
-      "USA",
-      "Mid-level",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:55:18.000Z"
-  },
-  "0726a05cb837eccc53fb6a5b8c6d4bc916555353": {
-    "title": "Infrastructure Engineer (Storage)",
-    "company": "Lightningai",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/lightningai/infrastructure-engineer-storage-london-54874",
-    "categories": [
-      "Onsite",
-      "UK",
-      "USA",
-      "Mid-level",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:55:18.000Z"
-  },
-  "7faecb6485e9eb911484d6c0ed925870a2795f18": {
-    "title": "Infrastructure Engineer (GPU & Compute)",
-    "company": "Lightningai",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/lightningai/infrastructure-engineer-gpu-compute-london-156132",
-    "categories": [
-      "Onsite",
-      "UK",
-      "USA",
-      "Mid-level",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:55:18.000Z"
-  },
-  "34e2753017a5d8e4ddabe78e0fbae2b2eac3f7f6": {
-    "title": "Backend Engineer",
-    "company": "Lightningai",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/lightningai/backend-engineer-london-128921",
-    "categories": [
-      "Onsite",
-      "UK",
-      "USA",
-      "Mid-level",
-      "Backend",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:55:18.000Z"
-  },
-  "f922fe7669afbf17d1ed60ec5edd4a40cdaf0798": {
-    "title": "Graduate / Junior Data Scientist",
-    "company": "Thgingenuity",
-    "locationRaw": "Manchester",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/thgingenuity/graduate-junior-data-scientist-manchester-193556",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Junior",
-      "Data / Analytics"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:55:18.000Z"
-  },
-  "1aba53127227d93af5ea603a4100a24dd4389a27": {
-    "title": "Technical Product Manager",
-    "company": "Dex",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/dex/technical-product-manager-london-145256",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Senior",
-      "Product / Design"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:40:13.000Z"
-  },
-  "b54014ca2fce00bb84e259755f969923a5ca2209": {
-    "title": "Senior Quality Engineer",
-    "company": "Freetrade",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/freetrade/senior-quality-engineer-london-270862",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Senior",
-      "QA / Testing",
-      "Mobile",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:40:12.000Z"
-  },
-  "6905a3f7a863d5231f20f0240ef7732d51505186": {
-    "title": "Data Architect",
-    "company": "Quantum",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/data-architect-london-391640",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Senior",
-      "Full-stack"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:40:12.000Z"
-  },
-  "f18c83d701770b662435f19589648b010d0587f8": {
-    "title": "Lead Platform Engineer",
-    "company": "Quantum",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/lead-platform-engineer-london-32476",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Senior",
-      "Full-stack",
-      "DevOps",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:40:12.000Z"
-  },
-  "d4f07dd3d7d0b4092c311f91dfb50753bb5477d3": {
-    "title": "Customer Service Executive",
-    "company": "Quantum",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/customer-service-executive-london-311147",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Mid-level",
-      "Full-stack"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:40:12.000Z"
-  },
-  "6fadab948b236732c22bcc08a8954473a9a9557b": {
-    "title": "Management Accountant",
-    "company": "Quantum",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/management-accountant-london-268123",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Mid-level",
-      "Full-stack"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:40:12.000Z"
-  },
-  "42086c4df2db5b9a2666a00fba1405ec9b263b91": {
-    "title": "Graduate Commercial Insights Analyst",
-    "company": "Quantum",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/graduate-commercial-insights-analyst-london-295555",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Junior",
-      "Senior",
-      "Full-stack"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:40:12.000Z"
-  },
-  "e432ed41d92eada030cd338e221f3f77fed99344": {
-    "title": "Data Scientist",
-    "company": "Faculty",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/data-scientist-london-146618",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Senior",
-      "Data / Analytics"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:40:12.000Z"
-  },
-  "773975163de818e4d0e30f726a93852d2c30445e": {
-    "title": "Research & Data Analyst",
-    "company": "Legal 500",
-    "locationRaw": "Leeds",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/research-data-analyst-leeds-243196",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Junior",
-      "Data / Analytics"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:40:12.000Z"
-  },
-  "591d11d302df17459b213cf9881af395c4f66739": {
-    "title": "Legal Solutions Engineer",
-    "company": "Wordsmith",
-    "locationRaw": "Edinburgh",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/wordsmith/legal-solutions-engineer-edinburgh-91246",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Europe",
-      "Senior",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:40:11.000Z"
-  },
-  "61c0070938761d6952aac0e57c9713c6527ac28b": {
-    "title": "Software Engineer (C++/C#)",
-    "company": "Databento",
-    "locationRaw": "London, England, United Kingdom",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/databento/software-engineer-c-c-london-231062",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Mid-level",
-      "Senior",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T08:45:29.000Z"
-  },
-  "4ea375e7fee2ada614d7a58aae686c1df06cd2de": {
-    "title": "Software Engineer (C++/Java)",
-    "company": "Databento",
-    "locationRaw": "London, England, United Kingdom",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/databento/software-engineer-c-java-london-375154",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Mid-level",
-      "Senior",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T08:45:29.000Z"
-  },
-  "3bf6340040abed6a01529b57547a2d168ae796f4": {
-    "title": "Financial Data Sales Associate, EMEA",
-    "company": "Databento",
-    "locationRaw": "London, London, United Kingdom",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/databento/financial-data-sales-associate-emea-london-80861",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Junior",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T08:45:29.000Z"
-  },
-  "aee502b780614ea68fd93f1c92498f7c70eb443d": {
-    "title": "Stage - Microfabrication et procédés de fabrication de puces microfluidiques",
-    "company": "Maison MGA",
-    "locationRaw": "Mably",
-    "url": "https://www.arbeitnow.fr/jobs/companies/maison-mga/stage-microfabrication-et-procedes-de-fabrication-de-puces-microfluidiques-mably-16927",
-    "categories": [
-      "Onsite",
-      "Mid-level",
-      "Frontend"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T10:01:20.000Z"
-  },
-  "980528313570b334d5c75c89103115a3b133e88a": {
-    "title": "Account Executive DATA H/F",
-    "company": "PIXALIONE",
-    "locationRaw": "Paris, Île-de-France, France",
-    "url": "https://www.arbeitnow.fr/jobs/companies/pixalione/account-executive-data-h-f-paris-122622",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Mid-level",
-      "Product / Design"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:31:34.000Z"
-  },
-  "0a36714df9079400caad47f876c3caaab980524e": {
-    "title": "German Speaking Netflix Customer Experts - Work Remote In Greece",
-    "company": "Patrique Mercier Recruitment Fr",
-    "locationRaw": "Switzerland",
-    "url": "https://www.arbeitnow.ch/jobs/companies/patrique-mercier-recruitment-fr/german-speaking-netflix-customer-experts-work-remote-in-greece-switzerland-460533",
-    "categories": [
-      "Remote",
-      "Europe",
-      "Mid-level",
-      "QA / Testing"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:20:14.000Z"
-  },
-  "083a2ccfae9fce54b5a4632bbdede691d3156c8a": {
-    "title": "Senior Dynamics 365 Finance Functional Consultant 6 to 12 Months Contract",
-    "company": "Belmont Lavan Ltd",
-    "locationRaw": "Amsterdam, Netherlands",
-    "url": "https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/senior-dynamics-365-finance-functional-consultant-6-to-12-months-contract-amsterdam-225072",
-    "categories": [
-      "Onsite",
-      "Europe",
-      "Senior",
-      "QA / Testing"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T10:20:16.000Z"
-  },
-  "e9325fc913df065d916e002d7fa48b270b9c13f1": {
-    "title": "Audiobook QA Expert, Dutch",
-    "company": "True Talent Solutions Partners",
-    "locationRaw": "Netherlands",
-    "url": "https://www.arbeitnow.nl/jobs/companies/true-talent-solutions-partners/audiobook-qa-expert-dutch-netherlands-303546",
-    "categories": [
-      "Remote",
-      "Europe",
-      "Mid-level",
-      "QA / Testing"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T09:40:13.000Z"
-  },
   "5c8a36c8ff410579ff3fe9530aca8b52e8b7a417": {
     "title": "Social Media Marketing Manager:in (m/w/d) Paid Ads",
     "company": "Performance Marketing Agentur firststars GmbH",
@@ -819,48 +164,6 @@
     ],
     "source": "arbeitnow",
     "postedAt": "2026-11-18T15:40:13.000Z"
-  },
-  "f9eb42ce5c18cfc89fe9b28831f23c35ddc24113": {
-    "title": "Test Engineer / Test Automation Engineer (m/w/d) Schwerpunkt API-Testing",
-    "company": "Nelta GmbH",
-    "locationRaw": "Frankfurt am Main",
-    "url": "https://www.arbeitnow.com/jobs/companies/nelta-gmbh/test-engineer-test-automation-engineer-schwerpunkt-api-testing-frankfurt-am-main-300918",
-    "categories": [
-      "Onsite",
-      "Mid-level",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T13:31:03.000Z"
-  },
-  "fcca650ea1d56592a1955a38831c6210cdea82fb": {
-    "title": "Social Media Manager (m/w/d) – Schwerpunkt Meta Ads & Performance Marketing",
-    "company": "Horn Druck & Verlag KG",
-    "locationRaw": "Berlin",
-    "url": "https://www.arbeitnow.com/jobs/companies/horn-druck-verlag-kg/social-media-manager-schwerpunkt-meta-ads-performance-marketing-berlin-365267",
-    "categories": [
-      "Onsite",
-      "Mid-level",
-      "QA / Testing"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T13:31:03.000Z"
-  },
-  "497055f5767c0ae90ca4e3cdc0254d3dc1619a56": {
-    "title": "Staff Product Designer",
-    "company": "Superhuman",
-    "locationRaw": "Hub - Berlin",
-    "url": "https://www.arbeitnow.com/jobs/companies/superhuman/staff-product-designer-berlin-81013",
-    "categories": [
-      "Hybrid",
-      "USA",
-      "Europe",
-      "Senior",
-      "Product / Design"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:40:15.000Z"
   },
   "d8e58e8a05831b75617d802d3b87eae2c9ea85ef": {
     "title": "Cyber Essentials Plus Lead Assessor (IASME licensed)",
@@ -1068,150 +371,6 @@
     "source": "arbeitnow",
     "postedAt": "2026-11-18T15:40:13.000Z"
   },
-  "076562f5548ecd548727d275db7a20581cedbec8": {
-    "title": "Staff Software Engineer, Inference",
-    "company": "Coreweaveu",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweaveu/staff-software-engineer-inference-london-418081",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Senior",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:55:19.000Z"
-  },
-  "b2cab9e190f14f7e199ba1249609cf2a4e670a8a": {
-    "title": "Senior Director, ML Software",
-    "company": "Graphcore",
-    "locationRaw": "Bristol",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-director-ml-software-bristol-192826",
-    "categories": [
-      "Onsite",
-      "Senior",
-      "QA / Testing",
-      "Data / Analytics"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:55:18.000Z"
-  },
-  "edcfc7d94877248698a36fbbb512ec533c8fb9b0": {
-    "title": "Staff Platform Engineer, Infrastructure - Core UK & Ireland",
-    "company": "Fanaticsfbg",
-    "locationRaw": "Leeds; London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/staff-platform-engineer-infrastructure-core-uk-ireland-leeds-london-433614",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Senior",
-      "DevOps",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:55:17.000Z"
-  },
-  "d2772ab518c835b8c920cf92a9151313a4e3c04f": {
-    "title": "Software Engineer - EMS (London based)",
-    "company": "Elwoodtechnologies",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/elwoodtechnologies/software-engineer-ems-london-based-368558",
-    "categories": [
-      "Hybrid",
-      "UK",
-      "Mid-level",
-      "Senior",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:55:16.000Z"
-  },
-  "1c5497da8808f9f08daf4ac9564f8067ef315021": {
-    "title": "Marketing Automation Engineer",
-    "company": "Hrtechx",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/marketing-automation-engineer-london-283385",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Mid-level",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:55:16.000Z"
-  },
-  "bbf4f89049830817e40bddacbe93bf35a5a05d41": {
-    "title": "Go-To-Market Engineer",
-    "company": "Hrtechx",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-engineer-london-213569",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Mid-level",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:55:16.000Z"
-  },
-  "38f7bb43d513f15d1a67d2df7ab428e7bd080767": {
-    "title": "AI Engineer, Growth",
-    "company": "Hrtechx",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/ai-engineer-growth-london-133604",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Mid-level",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:55:16.000Z"
-  },
-  "f348009bbdc4125aaaa91a09d2a1716e5aac4c20": {
-    "title": "AI Engineer",
-    "company": "Hrtechx",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/ai-engineer-london-243052",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Mid-level",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:55:16.000Z"
-  },
-  "0a0e3dc842c8b166a06134c7afe52ae7f587c437": {
-    "title": "AI Automation Engineer",
-    "company": "Hrtechx",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/ai-automation-engineer-london-266673",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Mid-level",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:55:16.000Z"
-  },
-  "d8eef63375123461a60c9838fb78923e0124617e": {
-    "title": "Agentic Marketing Engineer",
-    "company": "Hrtechx",
-    "locationRaw": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/agentic-marketing-engineer-london-321034",
-    "categories": [
-      "Onsite",
-      "UK",
-      "Mid-level",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:55:16.000Z"
-  },
   "1e7b045d04922a6dcd84ba1c1f1771a9c625fb21": {
     "title": "GTM Product Marketing Manager EMEA",
     "company": "Catonetworks",
@@ -1267,36 +426,6 @@
     ],
     "source": "arbeitnow",
     "postedAt": "2026-11-18T15:31:25.000Z"
-  },
-  "fdadf1cbc1767be63a24318ccc5347a590b0f22e": {
-    "title": "Signal Processing Engineer (Radar)",
-    "company": "Signal Processing Engineer (RF Processing & Analytics)",
-    "locationRaw": "Paris",
-    "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/signal-processing-engineer-radar-paris-455008",
-    "categories": [
-      "Onsite",
-      "Mid-level",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:40:16.000Z"
-  },
-  "8c7ac0b582e44d1cf2233ee5f05101207b1fa24a": {
-    "title": "Data Engineer",
-    "company": "Alan",
-    "locationRaw": "Paris, France",
-    "url": "https://www.arbeitnow.fr/jobs/companies/alan/data-engineer-paris-france-145398",
-    "categories": [
-      "Onsite",
-      "Canada",
-      "Europe",
-      "Mid-level",
-      "Data / Analytics",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:40:15.000Z"
   },
   "e6bbc5aa90de8ea5963ef8324d03569a9765ed22": {
     "title": "Fullstack Web Developer",
@@ -1364,47 +493,6 @@
     ],
     "source": "arbeitnow",
     "postedAt": "2026-11-18T15:01:29.000Z"
-  },
-  "7ec6bb102e75c893bbd0e2277cea2538d0449fd7": {
-    "title": "Senior Workplace Engineer (Windows & macOS)",
-    "company": "Coopers Group AG",
-    "locationRaw": "Zürich",
-    "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-workplace-engineer-windows-macos-zurich-384396",
-    "categories": [
-      "Onsite",
-      "Senior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T14:31:16.000Z"
-  },
-  "721f1d82225f6db7fd4e6610d8b9260bdb758f4d": {
-    "title": "FPGA Engineer Intern",
-    "company": "Harmattan Ai",
-    "locationRaw": "Lausanne",
-    "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/fpga-engineer-intern-lausanne-413687",
-    "categories": [
-      "Onsite",
-      "Internship",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:40:16.000Z"
-  },
-  "e80924c968c68bff1e21014f8649b31f52575838": {
-    "title": "Senior Engineer I, Electrical Engineering",
-    "company": "Asm",
-    "locationRaw": "",
-    "url": "https://www.arbeitnow.nl/jobs/companies/asm/senior-engineer-i-electrical-engineering-76845",
-    "categories": [
-      "Onsite",
-      "Senior",
-      "Engineering"
-    ],
-    "source": "arbeitnow",
-    "postedAt": "2026-11-18T12:55:17.000Z"
   },
   "146da373216955d608b065bbae407100af088e03": {
     "title": "DevSecOps / Security Engineer (M/F/*)",
@@ -57789,19 +56877,6 @@
     "source": "arbeitnow",
     "postedAt": "2026-12-08T12:40:23.000Z"
   },
-  "9c3a2a2e4951c5828cac6607aaa70f9696352fe0": {
-    "title": "Software Engineer II",
-    "company": "G-P",
-    "locationRaw": "Remote",
-    "url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "categories": [
-      "Remote",
-      "Mid-level",
-      "Engineering"
-    ],
-    "source": "weworkremotely",
-    "postedAt": "2026-11-18T11:31:09.000Z"
-  },
   "21325c7e6cd6f5c28f3224c7f4db258124bfe07c": {
     "title": "Paid Media Specialist",
     "company": "Noventra Group Europe",
@@ -59382,20 +58457,6 @@
     ],
     "source": "arbeitnow",
     "postedAt": "2026-12-09T06:31:09.000Z"
-  },
-  "59167007200b4d93d7af3ea05284a958b2570f02": {
-    "title": "NOC Engineer",
-    "company": "Cato Networks",
-    "locationRaw": "Remote",
-    "url": "https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "categories": [
-      "Remote",
-      "Mid-level",
-      "IT / Security",
-      "Engineering"
-    ],
-    "source": "weworkremotely",
-    "postedAt": "2026-11-18T11:31:11.000Z"
   },
   "8917dc4b8161ec6e87abdef90f28fdbd25560605": {
     "title": "Technical Assistant - Food Advisory",
@@ -63564,64 +62625,6 @@
     ],
     "source": "weworkremotely",
     "postedAt": "2026-11-19T06:01:00.000Z"
-  },
-  "8252e73f00a2d59717017f7e96fced2dca25a2ba": {
-    "title": "Network Administrator (Remote)",
-    "company": "Intelligent Technical Solutions",
-    "locationRaw": "Remote",
-    "url": "https://weworkremotely.com/remote-jobs/intelligent-technical-solutions-network-administrator-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "categories": [
-      "Remote",
-      "USA",
-      "Senior",
-      "IT / Security"
-    ],
-    "source": "weworkremotely",
-    "postedAt": "2026-11-18T11:31:34.000Z"
-  },
-  "607c97c3ce1578153d6f1fca5999d5ad3c7b52f0": {
-    "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
-    "company": "Volga Partners",
-    "locationRaw": "Remote",
-    "url": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "categories": [
-      "Remote",
-      "Mid-level",
-      "Senior",
-      "Backend",
-      "Data / Analytics",
-      "Engineering"
-    ],
-    "source": "weworkremotely",
-    "postedAt": "2026-11-18T11:31:31.000Z"
-  },
-  "1ff73bcf7896a0b666bec263491d0ad772cc6446": {
-    "title": "Senior ServiceNow Developer",
-    "company": "ProArch",
-    "locationRaw": "Remote",
-    "url": "https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "categories": [
-      "Remote",
-      "Senior",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "weworkremotely",
-    "postedAt": "2026-11-18T11:31:21.000Z"
-  },
-  "b30fe249b458d564ab856624d40c8e59efd73abd": {
-    "title": "Growth Marketing Engineer",
-    "company": "Pipe17",
-    "locationRaw": "Remote",
-    "url": "https://weworkremotely.com/remote-jobs/pipe17-growth-marketing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "categories": [
-      "Remote",
-      "Mid-level",
-      "QA / Testing",
-      "Engineering"
-    ],
-    "source": "weworkremotely",
-    "postedAt": "2026-11-18T11:31:19.000Z"
   },
   "5c75f7cf151e39c7ad0ca0ac7032fe86d35e0d03": {
     "title": "Senior/Tech Lead Backend Engineer (Managed Kubernetes)",
@@ -121805,5 +120808,1302 @@
     ],
     "source": "weworkremotely",
     "postedAt": "2026-12-04T06:01:32.000Z"
+  },
+  "f2936f0bec511406d7d2b7594feddd0b224d877d": {
+    "title": "Platform & Reliability Engineer (m/w/d) – DevSecOps",
+    "company": "VanSprint GmbH",
+    "locationRaw": "Darmstadt",
+    "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/platform-reliability-engineer-devsecops-darmstadt-246396",
+    "categories": [
+      "Onsite",
+      "Mid-level",
+      "DevOps",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T13:30:59.000Z"
+  },
+  "ee8beeb163c91c73bf98588bab149265ffab211b": {
+    "title": "C++ Software Engineer (m/f/d) Platform Infrastructure",
+    "company": "Agilerobotsse",
+    "locationRaw": "Munich, Bavaria",
+    "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/c-software-engineer-platform-infrastructure-munich-bavaria-268595",
+    "categories": [
+      "Onsite",
+      "Mid-level",
+      "QA / Testing",
+      "Backend",
+      "DevOps",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:25.000Z"
+  },
+  "7ea9832b39445e7fd713a2b9a317e13533d39054": {
+    "title": "Senior Flight Dynamics Engineer, Orbits R&D",
+    "company": "planetlabs",
+    "locationRaw": "Berlin",
+    "url": "https://www.arbeitnow.com/jobs/companies/planetlabs/senior-flight-dynamics-engineer-orbits-rd-berlin-336789",
+    "categories": [
+      "Onsite",
+      "USA",
+      "Europe",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "98db67152d53a90ac9d371980731f63fcf7b1f88": {
+    "title": "Senior Software Engineer - Query Engine & Database Systems",
+    "company": "celonis",
+    "locationRaw": "Munich",
+    "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-software-engineer-query-engine-database-systems-munich-17085",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "2554b29dea0722940d0fbd9e105590b0bd23acca": {
+    "title": "Senior Software Engineer - Engine Orchestration",
+    "company": "celonis",
+    "locationRaw": "Munich",
+    "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-software-engineer-engine-orchestration-munich-475649",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "0daaeed13837196ee486d0f20e980da264d7559d": {
+    "title": "Softwaretester Online Spiele (m/w/d)",
+    "company": "CipSoft GmbH",
+    "locationRaw": "Regensburg, Bayern, Deutschland",
+    "url": "https://www.arbeitnow.com/jobs/companies/cipsoft-gmbh/softwaretester-online-spiele-regensburg-193740",
+    "categories": [
+      "Onsite",
+      "Mid-level",
+      "QA / Testing"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:51:42.000Z"
+  },
+  "60cd73e6156de822db0e439040bde40bf5f63852": {
+    "title": "Technical Product Trainer & Enablement Specialist",
+    "company": "Parloa",
+    "locationRaw": "Berlin",
+    "url": "https://www.arbeitnow.com/jobs/companies/parloa/technical-product-trainer-enablement-specialist-berlin-47997",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "QA / Testing"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:40:13.000Z"
+  },
+  "0db5ebc5f9465ae95e08fe7e451c63e8192b8ae1": {
+    "title": "Principal Product Manager - AI/ML",
+    "company": "Clickhouse",
+    "locationRaw": "Germany",
+    "url": "https://www.arbeitnow.com/jobs/companies/clickhouse/principal-product-manager-ai-ml-berlin-42199",
+    "categories": [
+      "Remote",
+      "Europe",
+      "Senior",
+      "Product / Design",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T09:40:13.000Z"
+  },
+  "825ea51a76af0b852d15d050dfb7e535ed696abe": {
+    "title": "Forward Deployed Engineer (f/m/d)",
+    "company": "remberg",
+    "locationRaw": "Munich Office",
+    "url": "https://www.arbeitnow.com/jobs/companies/remberg/forward-deployed-engineer-munich-439721",
+    "categories": [
+      "Hybrid",
+      "Mid-level",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T09:40:12.000Z"
+  },
+  "be151178be62eacdfac35e6aebcf70cfa02d49b9": {
+    "title": "Senior Software Engineer",
+    "company": "Hexa",
+    "locationRaw": "Remote",
+    "url": "https://www.arbeitnow.com/jobs/companies/hexa/remote-senior-software-engineer-39372",
+    "categories": [
+      "Remote",
+      "Europe",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T09:40:11.000Z"
+  },
+  "156bdd830a60d181356c3fa209e155380c51546c": {
+    "title": "Growth Marketing Manager, AI Inference",
+    "company": "Nebius",
+    "locationRaw": "Berlin",
+    "url": "https://www.arbeitnow.com/jobs/companies/nebius/growth-marketing-manager-ai-inference-berlin-21128",
+    "categories": [
+      "Remote",
+      "UK",
+      "Europe",
+      "Senior",
+      "QA / Testing",
+      "Full-stack"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:55:18.000Z"
+  },
+  "91a3eb89779a3de696021115dc8dc43a18894a78": {
+    "title": "Senior Sales Engineer, Enterprise",
+    "company": "Fivetran",
+    "locationRaw": "Remote",
+    "url": "https://www.arbeitnow.com/jobs/companies/fivetran/remote-senior-sales-engineer-enterprise-289438",
+    "categories": [
+      "Remote",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:55:14.000Z"
+  },
+  "d3f6175ec896abee888235280e94cba348a51a03": {
+    "title": "Senior Product Engineer (m/f/x)",
+    "company": "Makersite GmbH",
+    "locationRaw": "Remote job",
+    "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-108121",
+    "categories": [
+      "Remote",
+      "UK",
+      "Europe",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:51:49.000Z"
+  },
+  "58ff8a87f951fd5764a5a84b733b56f083511a7d": {
+    "title": "Senior Backend Engineer - Search Features & APIs (SABR)",
+    "company": "Constructor",
+    "locationRaw": "Remote",
+    "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-backend-engineer-search-features-apis-sabr-munich-70359",
+    "categories": [
+      "Remote",
+      "Senior",
+      "Backend",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:24.000Z"
+  },
+  "bb2cb2742bfb7328556238a1995f9bade9928840": {
+    "title": "ECLSS V&V Engineer Intern",
+    "company": "The Exploration Company",
+    "locationRaw": "Munich",
+    "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/eclss-vv-engineer-intern-munich-467750",
+    "categories": [
+      "Onsite",
+      "Internship",
+      "QA / Testing",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "e102bc92a00069ac658eaeecde08631b23e899a9": {
+    "title": "Working Student - Data Science (f/m/d)",
+    "company": "adjoe",
+    "locationRaw": "Hamburg",
+    "url": "https://www.arbeitnow.com/jobs/companies/adjoe/working-student-data-science-hamburg-267897",
+    "categories": [
+      "Onsite",
+      "Mid-level",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "ebd39bbda69720bfeb468ed3e8b3e02420d47cf8": {
+    "title": "Information Security Engineer - Application Security",
+    "company": "Camunda",
+    "locationRaw": "Remote",
+    "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-information-security-engineer-application-security-60610",
+    "categories": [
+      "Remote",
+      "Mid-level",
+      "IT / Security",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:14.000Z"
+  },
+  "fdf09c312cefa52a63e7175dc1871269a6085e73": {
+    "title": "Senior AI Deployment Strategist",
+    "company": "Mistral.ai",
+    "locationRaw": "Munich",
+    "url": "https://www.arbeitnow.com/jobs/companies/mistralai/senior-ai-deployment-strategist-munich-437798",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Senior",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:13.000Z"
+  },
+  "d7bc6054599cfaf04dd7ff1f26273271e700d1c5": {
+    "title": "Senior Software Engineer (Frontend focus)",
+    "company": "Ecosia",
+    "locationRaw": "Berlin / fully remote",
+    "url": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-berlin-122443",
+    "categories": [
+      "Remote",
+      "Senior",
+      "QA / Testing",
+      "Frontend",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:13.000Z"
+  },
+  "b646d1ca27236f30659bfceabefde62260d35761": {
+    "title": "Senior Software Engineer (Frontend focus, Parental cover)",
+    "company": "Ecosia",
+    "locationRaw": "Berlin / fully remote",
+    "url": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-parental-cover-berlin-295986",
+    "categories": [
+      "Remote",
+      "Senior",
+      "QA / Testing",
+      "Frontend",
+      "Backend",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:13.000Z"
+  },
+  "018a3ab4b24f8587bece34e50796abc837364dab": {
+    "title": "Threat Research Engineer, Security Factory: Threat Research",
+    "company": "gitlab",
+    "locationRaw": "Remote",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-threat-research-engineer-security-factory-threat-research-480662",
+    "categories": [
+      "Remote",
+      "Mid-level",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:25.000Z"
+  },
+  "460edfbe3e6c27f67d1c4c7bb6029d57c9b85ce1": {
+    "title": "Product Engineer II – ArcGIS Arcade",
+    "company": "esri",
+    "locationRaw": "Cardiff",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/esri/product-engineer-ii-arcgis-arcade-cardiff-267596",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Mid-level",
+      "QA / Testing",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:22.000Z"
+  },
+  "d9a860bade975d61a63b6f45087d229a6af1bbfe": {
+    "title": "Senior Value Engineer",
+    "company": "celonis",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/celonis/senior-value-engineer-london-486642",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "7e28a254f310bf50c0f317d9e3d4c1a5bdb5abec": {
+    "title": "Senior Applied Value Engineer - AI Process Optimisation & Pre-Sales",
+    "company": "celonis",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/celonis/senior-applied-value-engineer-ai-process-optimisation-pre-sales-london-139962",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "c907654bfe67be814860b5c089b5910426533189": {
+    "title": "Staff Backend Engineer - Operations Tech Team",
+    "company": "iwoca",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/staff-backend-engineer-operations-tech-team-london-55996",
+    "categories": [
+      "Hybrid",
+      "UK",
+      "Senior",
+      "Backend",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:40:16.000Z"
+  },
+  "c7c92e78b15cbe3281c7fd1492955186a2dd351a": {
+    "title": "Staff/Lead Backend Engineer (Node.js, multiple teams)",
+    "company": "Mimica",
+    "locationRaw": "United Kingdom",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/mimica/staff-lead-backend-engineer-nodejs-multiple-teams-london-101261",
+    "categories": [
+      "Remote",
+      "UK",
+      "Senior",
+      "Backend",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:40:12.000Z"
+  },
+  "6fefd251f06f79f0f8932eaacd899366712ba6c4": {
+    "title": "Senior Field Performance Partner, AI",
+    "company": "1Password",
+    "locationRaw": "London, UK",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/1password/senior-field-performance-partner-ai-london-428274",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Senior",
+      "IT / Security"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T09:40:16.000Z"
+  },
+  "8361ebe356bd8fcb8e8c06520d3697eb5a70a079": {
+    "title": "Legal Engineer, Custom Solutions",
+    "company": "Harvey",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/harvey/legal-engineer-custom-solutions-london-371575",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T09:40:12.000Z"
+  },
+  "5c7104e92227ec85f8954b22a855b48a806a7540": {
+    "title": "Technical Engineering Manager",
+    "company": "Carwow",
+    "locationRaw": "United Kingdom - Remote",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/carwow/remote-technical-engineering-manager-352026",
+    "categories": [
+      "Remote",
+      "UK",
+      "Europe",
+      "Senior",
+      "Product / Design"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T09:40:11.000Z"
+  },
+  "a35012ba1927d61cb4071b640da495d65425750e": {
+    "title": "Senior Technical Program Manager – GPU & Cloud Capacity Planning (Agentic Search)",
+    "company": "Nebius",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-technical-program-manager-gpu-cloud-capacity-planning-agentic-search-london-366214",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Europe",
+      "Senior",
+      "Full-stack",
+      "DevOps"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:55:18.000Z"
+  },
+  "e96211be683e8474dc77fdc5a8662ed9ce7d0191": {
+    "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
+    "company": "Nebius",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-machine-learning-engineer-llm-inference-optimization-london-1342",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Europe",
+      "Senior",
+      "Full-stack",
+      "Data / Analytics",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:55:18.000Z"
+  },
+  "53396c3b4cf0b5a8ce484a0dd6ba4f3991fa6f1e": {
+    "title": "Growth Marketing Manager, AI Inference",
+    "company": "Nebius",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/growth-marketing-manager-ai-inference-london-349472",
+    "categories": [
+      "Remote",
+      "UK",
+      "Europe",
+      "Senior",
+      "QA / Testing",
+      "Full-stack"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:55:18.000Z"
+  },
+  "3b80f483a16e5e6fe729a91e01cff0d1d8b7a973": {
+    "title": "Capacity Manager (Agentic Search)",
+    "company": "Nebius",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/capacity-manager-agentic-search-london-46834",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Europe",
+      "Senior",
+      "Full-stack"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:55:18.000Z"
+  },
+  "c5be56cd914093389b2e5118124568e2c8afe15b": {
+    "title": "Software Engineer",
+    "company": "Janestreet",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/software-engineer-london-39880",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Internship",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:55:17.000Z"
+  },
+  "5f9c7cf089ed8d5fd3a33dbf6c41d877373507a4": {
+    "title": "Machine Learning Engineer",
+    "company": "Janestreet",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/machine-learning-engineer-london-494250",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Internship",
+      "Data / Analytics",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:55:17.000Z"
+  },
+  "a30d805bcb0572f8bf959215548e6b282a957f96": {
+    "title": "Senior Software Development Engineer in Test (SDET)",
+    "company": "capco",
+    "locationRaw": "",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-software-development-engineer-in-test-sdet-387756",
+    "categories": [
+      "Hybrid",
+      "UK",
+      "Senior",
+      "QA / Testing",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:55:15.000Z"
+  },
+  "22e04d1d0699109a90d8988d4dbde741a8cb0b1b": {
+    "title": "Delivery Lead",
+    "company": "hyperexponential",
+    "locationRaw": "London (hybrid)",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/delivery-lead-london-376066",
+    "categories": [
+      "Hybrid",
+      "UK",
+      "Europe",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:18.000Z"
+  },
+  "3596d6573f99b6db4a0eb36955998321793fac1a": {
+    "title": "Delivery Engineer",
+    "company": "hyperexponential",
+    "locationRaw": "London (hybrid)",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/delivery-engineer-london-8294",
+    "categories": [
+      "Hybrid",
+      "UK",
+      "Europe",
+      "Mid-level",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:18.000Z"
+  },
+  "ffd4dafd2dfe110e2054fd24d80e5596518da8ef": {
+    "title": "Associate Project Manager",
+    "company": "hyperexponential",
+    "locationRaw": "London (hybrid)",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/associate-project-manager-london-34840",
+    "categories": [
+      "Hybrid",
+      "UK",
+      "Europe",
+      "Junior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:18.000Z"
+  },
+  "37e6dbe1640a6c5c5d45351ad31ec0e8765ea1a2": {
+    "title": "Product Security Engineer",
+    "company": "Orbital",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/orbital/product-security-engineer-london-337593",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Mid-level",
+      "IT / Security",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:18.000Z"
+  },
+  "b77b9066135d6a6e34d9eb48d89088c71c2a17f1": {
+    "title": "Digital Marketing Manager",
+    "company": "The Flex",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/the-flex/digital-marketing-manager-london-418174",
+    "categories": [
+      "Remote",
+      "UK",
+      "Europe",
+      "Senior",
+      "QA / Testing"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:16.000Z"
+  },
+  "df2a0e9ee2e62911c2ac36a224068e81caa324de": {
+    "title": "Head of Growth",
+    "company": "The Flex",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/the-flex/head-of-growth-london-265664",
+    "categories": [
+      "Remote",
+      "UK",
+      "Europe",
+      "Senior",
+      "QA / Testing"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:16.000Z"
+  },
+  "de277960aea40156b45bebc19933ab90a4dc23c4": {
+    "title": "Growth Marketing Manager",
+    "company": "The Flex",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/the-flex/growth-marketing-manager-london-166402",
+    "categories": [
+      "Remote",
+      "UK",
+      "Europe",
+      "Senior",
+      "QA / Testing"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:16.000Z"
+  },
+  "0dcc7f657e8504dc60daba98ad9df895104275e8": {
+    "title": "Growth Engineer",
+    "company": "Neko Health",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/neko-health/growth-engineer-london-34880",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Senior",
+      "Backend",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:16.000Z"
+  },
+  "9f92ed0744480bb721cad218488b1030bfd44c2b": {
+    "title": "Senior Product Marketing Manager, Growth",
+    "company": "Mistral.ai",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/senior-product-marketing-manager-growth-london-172063",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Europe",
+      "Senior",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "d1ee41f040df26cae342de4cee0eb981cbfe0691": {
+    "title": "Associate AI Deployment Strategist",
+    "company": "Mistral.ai",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/associate-ai-deployment-strategist-london-407027",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Europe",
+      "Junior",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "88f51c54a654bd3d3384e8fa32546cb9c2af47ed": {
+    "title": "Senior AI Deployment Strategist",
+    "company": "Mistral.ai",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/senior-ai-deployment-strategist-london-194915",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Europe",
+      "Senior",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "e084b64155867c46c69a5bec06b51657584cd7ee": {
+    "title": "Account Executive, Digital Natives",
+    "company": "Mistral.ai",
+    "locationRaw": "London",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/account-executive-digital-natives-london-497251",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Europe",
+      "Mid-level",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "32c63f72cc0aa0457aacf25791b04f1ec66ea20b": {
+    "title": "Senior Professional Services Project Manager, Paris",
+    "company": "gitlab",
+    "locationRaw": "Remote",
+    "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-senior-professional-services-project-manager-paris-232284",
+    "categories": [
+      "Remote",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:25.000Z"
+  },
+  "aaccafa73880094ab92f5abac24a1165d9c010d7": {
+    "title": "Senior Value Consultant - FSI",
+    "company": "celonis",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-value-consultant-fsi-paris-490062",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "ff4a614150479a52a44c32c04f6a4bc614027399": {
+    "title": "Senior Value Consultant Automotive & Manufacturing",
+    "company": "celonis",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-value-consultant-automotive-manufacturing-paris-30042",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "71ff720d16f23be92dfbc55ad736a88f54c86b04": {
+    "title": "Senior Transformation Consultant - FSI",
+    "company": "celonis",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-transformation-consultant-fsi-paris-443259",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "8876a368edc61ce84399a26ea88de0bbc0fd4d49": {
+    "title": "Senior Solution Engineer - FSI",
+    "company": "celonis",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-solution-engineer-fsi-paris-25044",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "8befffaa3cf85df2ecc94c63e5ea91d44b69953f": {
+    "title": "Senior Solution Engineer Automotive & Manufacturing",
+    "company": "celonis",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-solution-engineer-automotive-manufacturing-paris-173326",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "b62499ca109187bcf1ae9f7b0301b6aa8b2f3e5f": {
+    "title": "Senior Process Intelligence and Supply Chain Transformation Consultant",
+    "company": "celonis",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-process-intelligence-and-supply-chain-transformation-consultant-paris-467908",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "cdc6b588da0df6192a02ea37ea768333bfe7039e": {
+    "title": "Senior Management & Technology Consultant - Supply Chain",
+    "company": "celonis",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-management-technology-consultant-supply-chain-paris-251616",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "afa312445fbf665486c7b306d74097340b8a7ba5": {
+    "title": "Senior Digital Transformation & Process Optimisation Consultant",
+    "company": "celonis",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-digital-transformation-process-optimisation-consultant-paris-159064",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "c01de5f7bf464e0bc5e0ab01713070092dab1725": {
+    "title": "Senior Business Transformation Consultant - Automotive & Manufacturing",
+    "company": "celonis",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-business-transformation-consultant-automotive-manufacturing-paris-37766",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:21.000Z"
+  },
+  "89d56f05f93fa37eb9eeb5982123a21fd6c1562c": {
+    "title": "Stage: Développeur Logiciel (F/H)",
+    "company": "HEMERIA",
+    "locationRaw": "16000 Angoulême, Nouvelle-Aquitaine, France",
+    "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpeur-logiciel-f-h-16000-angouleme-73767",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Mid-level",
+      "QA / Testing"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:51:42.000Z"
+  },
+  "00ba82b2b3e5ddfbdb6fcb44f833d13994266488": {
+    "title": "Solution Engineer (f/m/d)",
+    "company": "idnow",
+    "locationRaw": "Rennes, Ille-et-Vilaine",
+    "url": "https://www.arbeitnow.fr/jobs/companies/idnow/solution-engineer-rennes-ille-et-vilaine-15708",
+    "categories": [
+      "Onsite",
+      "UK",
+      "Europe",
+      "Mid-level",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T09:55:23.000Z"
+  },
+  "ca757d7dd3f1a6f208a36065b25886a9ebac2feb": {
+    "title": "Stage - Assistant.e Chef de Produit PAP Maille et Jersey H/F",
+    "company": "AMI PARIS",
+    "locationRaw": "Paris, Île-de-France, France",
+    "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-chef-de-produit-pap-maille-et-jersey-h-f-paris-234359",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Mid-level",
+      "Frontend"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:51:43.000Z"
+  },
+  "ae700eb50c65fd6138a032ea17346e15aceaa808": {
+    "title": "Cloud Engineer",
+    "company": "The Exploration Company",
+    "locationRaw": "Bordeaux",
+    "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/cloud-engineer-bordeaux-7385",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Mid-level",
+      "QA / Testing",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:17.000Z"
+  },
+  "ba5b6c43655407a66e120a8bc5349813decd80b5": {
+    "title": "Combustion Engineer",
+    "company": "The Exploration Company",
+    "locationRaw": "Bordeaux",
+    "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/combustion-engineer-bordeaux-305259",
+    "categories": [
+      "Onsite",
+      "Mid-level",
+      "QA / Testing",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:17.000Z"
+  },
+  "e86b4917331f549844dd261f957448973565af31": {
+    "title": "VP, Production Platform",
+    "company": "Mistral.ai",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/vp-production-platform-paris-434665",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Senior",
+      "Full-stack",
+      "DevOps",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "f5c3735e6df9c5e95543696b9a8140856898c878": {
+    "title": "Product Support & Enablement Lead",
+    "company": "Mistral.ai",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/product-support-enablement-lead-paris-18891",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Senior",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "33484a27b2e42a9e352fbd3ef9a7c63fb30b9c7f": {
+    "title": "Associate AI Deployment Strategist",
+    "company": "Mistral.ai",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/associate-ai-deployment-strategist-paris-498476",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Junior",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "1f549c50d4f1a48104473797f978429024c7d111": {
+    "title": "Senior AI Deployment Strategist",
+    "company": "Mistral.ai",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/senior-ai-deployment-strategist-paris-298022",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Senior",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "3a4e08259eb9ac422d18a68e7eddd7e64ca941d4": {
+    "title": "AI Scientist - Agentic Engineering",
+    "company": "Mistral.ai",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-agentic-engineering-paris-146022",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Mid-level",
+      "Full-stack",
+      "Data / Analytics",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "19327361dbb0ee01ce010d3ac55e7b298a8f58fc": {
+    "title": "Technical Program Manager, Cloud",
+    "company": "Mistral.ai",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/technical-program-manager-cloud-paris-139001",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Mid-level",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "2aed648b6c45ecb95ea65099c6997108731dd95c": {
+    "title": "Research Engineer - Tokenizer & Protocols",
+    "company": "Mistral.ai",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/research-engineer-tokenizer-protocols-paris-194",
+    "categories": [
+      "Remote",
+      "Europe",
+      "Mid-level",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "a14d494ceda4188727bdf4bd38a5263b6317f834": {
+    "title": "Site Reliability Engineer",
+    "company": "Mistral.ai",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/site-reliability-engineer-paris-282845",
+    "categories": [
+      "Remote",
+      "Europe",
+      "Mid-level",
+      "Full-stack",
+      "DevOps",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "575d87d6790638a290c4b06dd2941aefd464caef": {
+    "title": "Engineering Manager, Sandbox",
+    "company": "Mistral.ai",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/engineering-manager-sandbox-paris-495439",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Senior",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "efb087d5faffc69b85b9fe99ea512df44c7c7ea2": {
+    "title": "Engineering Manager, Fleet Delivery",
+    "company": "Mistral.ai",
+    "locationRaw": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/engineering-manager-fleet-delivery-paris-417561",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Senior",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "eb7fee39c63226c2601847882ad501800c25f809": {
+    "title": "Avaloq-Developer Credit and IT Core Banking Processes",
+    "company": "coni+partner AG",
+    "locationRaw": "Zürich",
+    "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/avaloq-developer-credit-and-it-core-banking-processes-zurich-111516",
+    "categories": [
+      "Onsite",
+      "Mid-level",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T07:30:46.000Z"
+  },
+  "0f316554353561bdcd4a0f169d74b05c8169f404": {
+    "title": "Commercial Account Executive, Belux",
+    "company": "gitlab",
+    "locationRaw": "Remote",
+    "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-commercial-account-executive-belux-415562",
+    "categories": [
+      "Remote",
+      "Europe",
+      "Mid-level",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:55:25.000Z"
+  },
+  "8a848284f8258900eb3ade2bf0bd3aaa60bf743a": {
+    "title": "Meewerkstage: Werkvoorbereding (WVB)",
+    "company": "Voortman Steel Machinery",
+    "locationRaw": "Rijssen, Overijssel, Nederland",
+    "url": "https://www.arbeitnow.nl/jobs/companies/voortman-steel-machinery/meewerkstage-werkvoorbereding-wvb-rijssen-140568",
+    "categories": [
+      "Onsite",
+      "Mid-level",
+      "QA / Testing"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:51:40.000Z"
+  },
+  "9198532c06b2b49a043c9e5ff08d8b8f3800df09": {
+    "title": "Senior Product Manager LogicSteel",
+    "company": "Voortman Steel Machinery",
+    "locationRaw": "Rijssen, Overijssel, Nederland",
+    "url": "https://www.arbeitnow.nl/jobs/companies/voortman-steel-machinery/senior-product-manager-logicsteel-rijssen-138469",
+    "categories": [
+      "Onsite",
+      "Senior",
+      "Product / Design"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T12:51:40.000Z"
+  },
+  "b304c15ae149b1b1543c553b150217f82230d57c": {
+    "title": "Senior Cyber Security Specialist",
+    "company": "Prosus",
+    "locationRaw": "Amsterdam",
+    "url": "https://www.arbeitnow.nl/jobs/companies/prosus/senior-cyber-security-specialist-amsterdam-369051",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Senior",
+      "QA / Testing",
+      "DevOps",
+      "IT / Security"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T09:40:15.000Z"
+  },
+  "31ba13d243e04e511831a36cf3ce6919b9131251": {
+    "title": "Senior Cloud Engineer - Product Metrics (EMEA Remote)",
+    "company": "Clickhouse",
+    "locationRaw": "The Netherlands",
+    "url": "https://www.arbeitnow.nl/jobs/companies/clickhouse/senior-cloud-engineer-product-metrics-emea-remote-amsterdam-475416",
+    "categories": [
+      "Remote",
+      "Europe",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T09:40:13.000Z"
+  },
+  "fa8438c55c0e043d3a07c8868c8a4329098d42f1": {
+    "title": "Growth Marketing Manager, AI Inference",
+    "company": "Nebius",
+    "locationRaw": "Amsterdam",
+    "url": "https://www.arbeitnow.nl/jobs/companies/nebius/growth-marketing-manager-ai-inference-amsterdam-349990",
+    "categories": [
+      "Remote",
+      "UK",
+      "Europe",
+      "Senior",
+      "QA / Testing",
+      "Full-stack"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:55:18.000Z"
+  },
+  "4fca55065d4ec8a63fdaecbb2fb0712fec05bdee": {
+    "title": "Staff Android Engineer",
+    "company": "DNA.inc",
+    "locationRaw": "Remote job",
+    "url": "https://www.arbeitnow.nl/jobs/companies/dnainc/remote-staff-android-engineer-amsterdam-223056",
+    "categories": [
+      "Remote",
+      "Senior",
+      "QA / Testing",
+      "Backend",
+      "Mobile",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:51:48.000Z"
+  },
+  "f73a47c3f5cc4fce19f57cb4aa8a12f8d622c729": {
+    "title": "Infrastructure Solution Architect, Amsterdam",
+    "company": "Mistral.ai",
+    "locationRaw": "Amsterdam",
+    "url": "https://www.arbeitnow.nl/jobs/companies/mistralai/infrastructure-solution-architect-amsterdam-253583",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Mid-level",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "527acff205a84e9175dee458bd45dc7b17eb8a89": {
+    "title": "Enterprise Success Manager, NL (EMEA)",
+    "company": "Mistral.ai",
+    "locationRaw": "Amsterdam",
+    "url": "https://www.arbeitnow.nl/jobs/companies/mistralai/enterprise-success-manager-nl-emea-amsterdam-208195",
+    "categories": [
+      "Onsite",
+      "Europe",
+      "Mid-level",
+      "Full-stack",
+      "Engineering"
+    ],
+    "source": "arbeitnow",
+    "postedAt": "2027-01-02T06:40:15.000Z"
+  },
+  "7b8c7b290607466c84081b47abef7045a7f2c6a9": {
+    "title": "Senior .NET Developer",
+    "company": "Lemon.io",
+    "locationRaw": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "categories": [
+      "Remote",
+      "USA",
+      "Europe",
+      "Senior",
+      "Frontend",
+      "Engineering"
+    ],
+    "source": "weworkremotely",
+    "postedAt": "2026-12-04T12:49:47.000Z"
+  },
+  "d6d2dc18321b6879980a67d647f02b519e67e2bf": {
+    "title": "Data Platform Engineer",
+    "company": "Climavision",
+    "locationRaw": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "categories": [
+      "Remote",
+      "USA",
+      "Mid-level",
+      "Backend",
+      "DevOps",
+      "Engineering"
+    ],
+    "source": "weworkremotely",
+    "postedAt": "2026-12-04T16:20:08.000Z"
+  },
+  "aa4752d91e356289f1fc1b8f8577701d4c0bfcfd": {
+    "title": "Langfuse - Product Designer",
+    "company": "ClickHouse",
+    "locationRaw": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/clickhouse-langfuse-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "categories": [
+      "Remote",
+      "Europe",
+      "Mid-level",
+      "Product / Design"
+    ],
+    "source": "weworkremotely",
+    "postedAt": "2026-12-04T10:20:23.000Z"
+  },
+  "6d919fc7bb535e2039c90e974774123d8578ec57": {
+    "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
+    "company": "ClickHouse",
+    "locationRaw": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "categories": [
+      "Remote",
+      "USA",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "weworkremotely",
+    "postedAt": "2026-12-04T10:00:05.000Z"
+  },
+  "678fedb1cb50ddd5e96b60236e37a5f98a2099f8": {
+    "title": "Sr. Software Engineer - Control Plane Platform",
+    "company": "ClickHouse",
+    "locationRaw": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "categories": [
+      "Remote",
+      "USA",
+      "Senior",
+      "QA / Testing",
+      "Engineering"
+    ],
+    "source": "weworkremotely",
+    "postedAt": "2026-12-04T09:40:04.000Z"
+  },
+  "0c0f688639effa834f21f68fbe377c18bda414cb": {
+    "title": "Lead IT Systems Engineer - REMOTE",
+    "company": "Reflect Health",
+    "locationRaw": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/reflect-health-lead-it-systems-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "categories": [
+      "Remote",
+      "USA",
+      "Senior",
+      "Engineering"
+    ],
+    "source": "weworkremotely",
+    "postedAt": "2026-12-04T09:00:08.000Z"
   }
 }
